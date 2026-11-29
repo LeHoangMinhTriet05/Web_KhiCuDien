@@ -5034,19 +5034,19 @@
 
                 <!-- Lưới truy cập nhanh (Động: Tự đổi theo Danh mục -> Hãng -> Dòng Series) -->
                 <div class="dashboard-section-title" id="dashboardSectionHeader">
-                    <div class="dash-title-left">
-                        <span id="dashboardSectionTitleText">MÔ HÌNH TỦ PLC KIT 3D TƯƠNG TÁC</span>
-                        <small id="dashboardSectionHint">Kéo để xoay • Cuộn để phóng to • Click trực tiếp vào từng khí cụ để xem Hãng &amp; Dòng</small>
+                    <div class="dash-title-left" id="dashboardTitleLeft" style="display: none;">
+                        <span id="dashboardSectionTitleText"></span>
+                        <small id="dashboardSectionHint"></small>
                     </div>
                     <!-- [MỚI THÊM - MÔ HÌNH 3D PLC KIT] Nút chuyển đổi giữa chế độ Tủ 3D và Lưới thẻ 2D -->
                     <div class="dash-view-switch" id="dashboardViewSwitch">
                         <button type="button" class="dash-view-btn active" id="btnDashMode3D" onclick="setDashboardRootMode('3d')">
                             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
-                            Tủ PLC Kit 3D
+                            PLC Kit
                         </button>
                         <button type="button" class="dash-view-btn" id="btnDashMode2D" onclick="setDashboardRootMode('2d')">
                             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
-                            Danh sách thẻ 2D
+                            Danh sách khí cụ
                         </button>
                     </div>
                 </div>
@@ -5059,8 +5059,12 @@
                             <span>Chọn khí cụ trực tiếp trên tủ 3D</span>
                         </div>
                         <div class="plc3d-actions">
-                            <button type="button" class="plc3d-ctrl-btn active" id="btnPlc3dEdges" title="Bật/tắt đường viền kỹ thuật kiểu CAD">Viền CAD: Bật</button>
-                            <button type="button" class="plc3d-ctrl-btn" id="btnPlc3dReset" title="Đưa góc nhìn về mặc định">Reset góc nhìn</button>
+                            <button type="button" class="plc3d-ctrl-btn plc3d-icon-btn" id="btnPlc3dReset" title="Đưa góc nhìn về mặc định" aria-label="Đưa góc nhìn về mặc định">
+                                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M3 10.5L12 3l9 7.5"></path>
+                                    <path d="M5 9.5V20a1 1 0 0 0 1 1h4.5v-6h3v6H18a1 1 0 0 0 1-1V9.5"></path>
+                                </svg>
+                            </button>
                         </div>
                     </div>
 
@@ -5668,17 +5672,14 @@
 
                 // Chỉ áp dụng ẩn/hiện 3D khi đang ở màn hình gốc (chưa drill-down vào danh mục)
                 if (drillDownHistory.length === 0) {
+                    const titleLeft = document.getElementById('dashboardTitleLeft');
+                    if (titleLeft) titleLeft.style.display = 'none';
                     if (wrapper3d) wrapper3d.style.display = (dashboardRootMode === '3d') ? 'flex' : 'none';
                     if (grid) grid.style.display = (dashboardRootMode === '2d') ? 'grid' : 'none';
-                    if (sectionTitle) {
-                        sectionTitle.textContent = (dashboardRootMode === '3d')
-                            ? 'MÔ HÌNH TỦ PLC KIT 3D TƯƠNG TÁC'
-                            : 'TRUY CẬP NHANH THEO DANH MỤC THIẾT BỊ';
-                    }
+                    if (sectionTitle) sectionTitle.textContent = '';
                     if (sectionHint) {
-                        sectionHint.textContent = (dashboardRootMode === '3d')
-                            ? 'Kéo để xoay • Cuộn để phóng to • Click trực tiếp vào từng khí cụ để xem Hãng & Dòng'
-                            : 'Bấm vào thẻ bất kỳ để khám phá chi tiết';
+                        sectionHint.textContent = '';
+                        sectionHint.style.display = 'none';
                     }
                     if (dashboardRootMode === '3d' && window.plc3dResize) {
                         requestAnimationFrame(() => window.plc3dResize());
@@ -5709,9 +5710,13 @@
                 const wrapper3d = document.getElementById('plc3dViewportWrapper');
                 const viewSwitch = document.getElementById('dashboardViewSwitch');
                 const gridEl = document.getElementById('dashboardCategoryGrid');
+                const titleLeftEl = document.getElementById('dashboardTitleLeft');
+                const hintEl = document.getElementById('dashboardSectionHint');
                 if (wrapper3d) wrapper3d.style.display = 'none';
                 if (viewSwitch) viewSwitch.style.display = 'none';
                 if (gridEl) gridEl.style.display = 'grid';
+                if (titleLeftEl) titleLeftEl.style.display = 'flex';
+                if (hintEl) hintEl.style.display = '';
 
                 const summaryText = (detailsEl.querySelector(':scope > summary') || {}).textContent || '';
                 const cleanTitle = summaryText.trim();
@@ -6130,7 +6135,7 @@
         </script>
 
         <!-- [MỚI THÊM - MÔ HÌNH 3D PLC KIT] Module Three.js điều khiển mô hình 3D tương tác -->
-        <script type="module" src="plc3d-viewer.js?v=6"></script>
+        <script type="module" src="plc3d-viewer.js?v=8"></script>
 
     </body>
     <style>
@@ -7348,6 +7353,15 @@
             background: #0f766e;
             border-color: #0f766e;
             color: #ffffff;
+        }
+        .plc3d-icon-btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 34px;
+            height: 34px;
+            padding: 0;
+            border-radius: 10px;
         }
 
         .plc3d-loader {
