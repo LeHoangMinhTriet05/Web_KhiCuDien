@@ -11,6 +11,7 @@ import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
 import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
 import { DRACOLoader } from 'three/addons/loaders/DRACOLoader.js';
 import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
+import { mergeGeometries } from 'three/addons/utils/BufferGeometryUtils.js';
 
 // -----------------------------------------------------------------------------------------
 // 1. BẢNG ÁNH XẠ TÊN NODE TRONG FILE Assembly1_Draco.glb -> DANH MỤC TRÊN WEB
@@ -76,57 +77,71 @@ function initPlc3DViewer() {
 
     const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true, powerPreference: 'high-performance' });
     renderer.setSize(width, height);
-    renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+    renderer.setPixelRatio(Math.min(window.devicePixelRatio, 1.5));
     renderer.outputColorSpace = THREE.SRGBColorSpace;
     renderer.toneMapping = THREE.ACESFilmicToneMapping;
     renderer.toneMappingExposure = 1.05;
-    renderer.shadowMap.enabled = true;
-    renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+    // Tắt shadowMap realtime trên 800+ mesh CAD để tăng tốc độ xoay lên gấp nhiều lần
+    renderer.shadowMap.enabled = false;
     host.appendChild(renderer.domElement);
 
     // Môi trường phản xạ nhẹ (giúp bề mặt kim loại & nhựa công nghiệp có chiều sâu)
     const pmremGenerator = new THREE.PMREMGenerator(renderer);
     scene.environment = pmremGenerator.fromScene(new RoomEnvironment(), 0.04).texture;
     scene.environmentIntensity = 0.55;
+    pmremGenerator.dispose();
 
     // Hệ thống ánh sáng 3 điểm (Key + Fill + Rim)
-    const hemiLight = new THREE.HemisphereLight(0xffffff, 0xcbd5e1, 0.85);
+    const hemiLight = new THREE.HemisphereLight(0xffffff, 0xcbd5e1, 0.9);
     scene.add(hemiLight);
 
     const keyLight = new THREE.DirectionalLight(0xffffff, 1.35);
     keyLight.position.set(4, 7, 6);
-    keyLight.castShadow = true;
-    keyLight.shadow.mapSize.set(2048, 2048);
-    keyLight.shadow.bias = -0.0005;
     scene.add(keyLight);
 
-    const fillLight = new THREE.DirectionalLight(0xe0f2fe, 0.55);
+    const fillLight = new THREE.DirectionalLight(0xe0f2fe, 0.6);
     fillLight.position.set(-5, 3, 4);
     scene.add(fillLight);
 
-    const rimLight = new THREE.DirectionalLight(0xffffff, 0.4);
+    const rimLight = new THREE.DirectionalLight(0xffffff, 0.45);
     rimLight.position.set(0, 4, -6);
     scene.add(rimLight);
 
     // OrbitControls xoay / zoom mượt
     const controls = new OrbitControls(camera, renderer.domElement);
     controls.enableDamping = true;
-    controls.dampingFactor = 0.07;
-    controls.rotateSpeed = 0.75;
-    controls.zoomSpeed = 0.9;
+    controls.dampingFactor = 0.09;
+    controls.rotateSpeed = 0.85;
+    controls.zoomSpeed = 1.0;
     controls.maxPolarAngle = Math.PI * 0.85;
 
     // Lưu trạng thái góc nhìn mặc định để Reset
-    let defaultCamPos = new THREE.Vector3(1.5, 1.2, 1.8);
-    let defaultTarget = new THREE.Vector3(0, 0, 0);
+    let defaultCamPos = new THREE.Vector3(-2.25, 1.45, 2.85);
+    let defaultTarget = new THREE.Vector3(0, 0.05, 0);
 
-    // Quản lý tương tác & viền CAD
+    // Quản lý tương tác & viền CAD (gộp toàn bộ viền CAD vào 1 object duy nhất để giảm draw calls)
     const interactiveMeshes = [];
     const groupMeshesMap = new Map(); // groupNode -> [mesh, ...]
-    const cadEdgeLines = [];
+    let mergedCadEdgesObj = null;
     let cadEdgesVisible = true;
     let hoveredGroup = null;
     let hoveredRule = null;
+    let needsRender = true;
+    let isOrbiting = false;
+
+    function requestRender() {
+        needsRender = true;
+    }
+
+    controls.addEventListener('start', () => {
+        isOrbiting = true;
+        requestRender();
+    });
+    controls.addEventListener('change', requestRender);
+    controls.addEventListener('end', () => {
+        isOrbiting = false;
+        requestRender();
+    });
 
     const HIGHLIGHT_COLOR = new THREE.Color(0x0ea5e9);
 
@@ -203,32 +218,33 @@ function initPlc3DViewer() {
             );
             root.updateMatrixWorld(true);
 
-            // Đặt góc nhìn chéo 3/4 giống góc hiển thị trong phần mềm CAD
-            defaultTarget.set(0, 0, 0);
-            defaultCamPos.set(-2.05, 1.35, 2.55);
+            // Đặt góc nhìn chéo 3/4 giống góc hiển thị trong phần mềm CAD (căn vừa khung hình)
+            defaultTarget.set(0, 0.05, 0);
+            defaultCamPos.set(-2.25, 1.45, 2.85);
             camera.position.copy(defaultCamPos);
             controls.target.copy(defaultTarget);
             controls.minDistance = 0.8;
             controls.maxDistance = 8.0;
             controls.update();
 
-            // Duyệt toàn bộ mesh để bật đổ bóng, kẻ viền CAD và gắn sự kiện tương tác
+            // Duyệt toàn bộ mesh để gom đường viền CAD (1 draw call duy nhất!) và gắn sự kiện tương tác
             const meshesToProcess = [];
             root.traverse((child) => {
                 if (child.isMesh) meshesToProcess.push(child);
             });
 
-            for (const mesh of meshesToProcess) {
-                mesh.castShadow = true;
-                mesh.receiveShadow = true;
+            const edgeGeometries = [];
 
-                // Tự động tạo đường viền cạnh CAD (threshold 28 độ) để tách khối cực rõ
+            for (const mesh of meshesToProcess) {
+                // Tạo đường viền cạnh CAD (ngưỡng 32 độ) và quy đổi về tọa độ world để gộp thành 1 lưới duy nhất
                 if (mesh.geometry) {
-                    const edgesGeo = new THREE.EdgesGeometry(mesh.geometry, 28);
-                    const line = new THREE.LineSegments(edgesGeo, edgeMaterial);
-                    line.raycast = () => {}; // Không chặn raycast khi rê chuột vào mesh
-                    mesh.add(line);
-                    cadEdgeLines.push(line);
+                    const edgesGeo = new THREE.EdgesGeometry(mesh.geometry, 32);
+                    if (edgesGeo.attributes.position && edgesGeo.attributes.position.count > 0) {
+                        edgesGeo.applyMatrix4(mesh.matrixWorld);
+                        edgeGeometries.push(edgesGeo);
+                    } else {
+                        edgesGeo.dispose();
+                    }
                 }
 
                 // Kiểm tra xem mesh này có thuộc khí cụ tương tác nào không
@@ -251,8 +267,21 @@ function initPlc3DViewer() {
                 }
             }
 
-            // Ẩn màn hình loading
+            // Gộp toàn bộ đường viền CAD thành 1 LineSegments duy nhất (giảm từ ~800 draw calls xuống 1!)
+            if (edgeGeometries.length > 0) {
+                const mergedGeo = mergeGeometries(edgeGeometries, false);
+                edgeGeometries.forEach((g) => g.dispose());
+                if (mergedGeo) {
+                    mergedCadEdgesObj = new THREE.LineSegments(mergedGeo, edgeMaterial);
+                    mergedCadEdgesObj.raycast = () => {};
+                    mergedCadEdgesObj.visible = cadEdgesVisible;
+                    scene.add(mergedCadEdgesObj);
+                }
+            }
+
+            // Ẩn màn hình loading và vẽ khung hình đầu tiên
             if (loaderEl) loaderEl.classList.add('hidden');
+            requestRender();
     };
 
     const onModelProgress = (xhr) => {
@@ -310,6 +339,7 @@ function initPlc3DViewer() {
                 hoveredGroup = groupNode;
                 hoveredRule = rule;
                 setGroupHighlight(hoveredGroup, true);
+                requestRender();
             }
 
             host.classList.add('hovering-part');
@@ -334,16 +364,21 @@ function initPlc3DViewer() {
             setGroupHighlight(hoveredGroup, false);
             hoveredGroup = null;
             hoveredRule = null;
+            requestRender();
         }
         host.classList.remove('hovering-part');
         if (tooltipEl) tooltipEl.classList.remove('visible');
     }
 
+    let lastHoverTime = 0;
     renderer.domElement.addEventListener('pointermove', (e) => {
-        if (e.buttons !== 0) {
+        if (e.buttons !== 0 || isOrbiting) {
             clearHover();
             return;
         }
+        const now = performance.now();
+        if (now - lastHoverTime < 40) return; // Giới hạn raycast 25 lần/giây cho mượt CPU
+        lastHoverTime = now;
         updateHover(e.clientX, e.clientY);
     });
 
@@ -374,11 +409,12 @@ function initPlc3DViewer() {
     if (btnEdges) {
         btnEdges.addEventListener('click', () => {
             cadEdgesVisible = !cadEdgesVisible;
-            for (const line of cadEdgeLines) {
-                line.visible = cadEdgesVisible;
+            if (mergedCadEdgesObj) {
+                mergedCadEdgesObj.visible = cadEdgesVisible;
             }
             btnEdges.classList.toggle('active', cadEdgesVisible);
             btnEdges.textContent = cadEdgesVisible ? 'Viền CAD: Bật' : 'Viền CAD: Tắt';
+            requestRender();
         });
     }
 
@@ -387,11 +423,12 @@ function initPlc3DViewer() {
             camera.position.copy(defaultCamPos);
             controls.target.copy(defaultTarget);
             controls.update();
+            requestRender();
         });
     }
 
     // -------------------------------------------------------------------------------------
-    // 6. TỰ ĐỘNG CO GIÃN KHUNG 3D & VÒNG LẶP RENDER
+    // 6. TỰ ĐỘNG CO GIÃN KHUNG 3D & VÒNG LẶP RENDER (CHỈ VẼ KHI CÓ THAY ĐỔI -> SIÊU MƯỢT)
     // -------------------------------------------------------------------------------------
     function resizeViewer() {
         const w = host.clientWidth;
@@ -400,6 +437,7 @@ function initPlc3DViewer() {
         camera.aspect = w / h;
         camera.updateProjectionMatrix();
         renderer.setSize(w, h);
+        requestRender();
     }
 
     window.plc3dResize = resizeViewer;
@@ -413,10 +451,12 @@ function initPlc3DViewer() {
 
     function animate() {
         requestAnimationFrame(animate);
-        // Chỉ render khi khung 3D đang hiển thị để tiết kiệm GPU/pin
         if (wrapper.style.display === 'none') return;
-        controls.update();
-        renderer.render(scene, camera);
+        const dampingActive = controls.update();
+        if (needsRender || dampingActive || isOrbiting) {
+            renderer.render(scene, camera);
+            needsRender = false;
+        }
     }
     animate();
 }
