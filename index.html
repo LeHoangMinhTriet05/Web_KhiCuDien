@@ -42,6 +42,16 @@
         <link rel="preconnect" href="https://fonts.googleapis.com">
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
         <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+        <!-- [MỚI THÊM - MÔ HÌNH 3D PLC KIT] Importmap nạp thư viện Three.js (ES Module) từ CDN -->
+        <script type="importmap">
+        {
+            "imports": {
+                "three": "https://cdn.jsdelivr.net/npm/three@0.168.0/build/three.module.js",
+                "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.168.0/examples/jsm/"
+            }
+        }
+        </script>
     </head>
     <body>
         <div class="sidebar">
@@ -5024,10 +5034,58 @@
 
                 <!-- Lưới truy cập nhanh (Động: Tự đổi theo Danh mục -> Hãng -> Dòng Series) -->
                 <div class="dashboard-section-title" id="dashboardSectionHeader">
-                    <span id="dashboardSectionTitleText">TRUY CẬP NHANH THEO DANH MỤC THIẾT BỊ</span>
-                    <small id="dashboardSectionHint">Bấm vào thẻ bất kỳ để khám phá chi tiết</small>
+                    <div class="dash-title-left">
+                        <span id="dashboardSectionTitleText">MÔ HÌNH TỦ PLC KIT 3D TƯƠNG TÁC</span>
+                        <small id="dashboardSectionHint">Kéo để xoay • Cuộn để phóng to • Click trực tiếp vào từng khí cụ để xem Hãng &amp; Dòng</small>
+                    </div>
+                    <!-- [MỚI THÊM - MÔ HÌNH 3D PLC KIT] Nút chuyển đổi giữa chế độ Tủ 3D và Lưới thẻ 2D -->
+                    <div class="dash-view-switch" id="dashboardViewSwitch">
+                        <button type="button" class="dash-view-btn active" id="btnDashMode3D" onclick="setDashboardRootMode('3d')">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+                            Tủ PLC Kit 3D
+                        </button>
+                        <button type="button" class="dash-view-btn" id="btnDashMode2D" onclick="setDashboardRootMode('2d')">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
+                            Danh sách thẻ 2D
+                        </button>
+                    </div>
                 </div>
-                <div class="category-cards-grid" id="dashboardCategoryGrid">
+
+                <!-- [MỚI THÊM - MÔ HÌNH 3D PLC KIT] Khung hiển thị & tương tác 3D -->
+                <div class="plc3d-wrapper" id="plc3dViewportWrapper">
+                    <div class="plc3d-toolbar">
+                        <div class="plc3d-badge-info">
+                            <span class="plc3d-dot"></span>
+                            <span>Chọn khí cụ trực tiếp trên tủ 3D</span>
+                        </div>
+                        <div class="plc3d-actions">
+                            <button type="button" class="plc3d-ctrl-btn active" id="btnPlc3dEdges" title="Bật/tắt đường viền kỹ thuật kiểu CAD">Viền CAD: Bật</button>
+                            <button type="button" class="plc3d-ctrl-btn" id="btnPlc3dReset" title="Đưa góc nhìn về mặc định">Reset góc nhìn</button>
+                        </div>
+                    </div>
+
+                    <div class="plc3d-canvas-host" id="plc3dCanvasHost"></div>
+
+                    <!-- Màn hình chờ đang tải file Assembly1_Draco.glb -->
+                    <div class="plc3d-loader" id="plc3dLoader">
+                        <div class="plc3d-spinner"></div>
+                        <div class="plc3d-loader-text" id="plc3dLoaderText">Đang tải mô hình PLC Kit 3D...</div>
+                    </div>
+
+                    <!-- Tooltip nổi bám theo con trỏ chuột khi rê vào khí cụ -->
+                    <div class="plc3d-tooltip" id="plc3dTooltip">
+                        <div class="plc3d-tooltip-title" id="plc3dTooltipTitle"></div>
+                        <div class="plc3d-tooltip-sub">Click để xem các Hãng &amp; Dòng sản phẩm</div>
+                    </div>
+
+                    <!-- Thanh chú thích nhanh các khí cụ không có trên tủ 3D -->
+                    <div class="plc3d-footer-bar">
+                        <span class="plc3d-footer-note">Mẹo: Nhấn chuột trái kéo để xoay, chuột phải để di chuyển, con lăn để zoom.</span>
+                        <button type="button" class="plc3d-link-2d" onclick="setDashboardRootMode('2d')">Xem thêm RCCB, RCBO, Lưu lượng, Encoder (2D) →</button>
+                    </div>
+                </div>
+
+                <div class="category-cards-grid" id="dashboardCategoryGrid" style="display: none;">
                     <div class="cat-card" onclick="openCategoryFromDashboard('PLC')">
                         <div class="cat-img-box">
                             <img src="Picture/PLC/Siemens/S7-1200/CPU (1211C, 1212C, 1214C, 1215C...)/3RK7243-2AA30-0XB0.jpg" alt="PLC">
@@ -5593,18 +5651,52 @@
                 items.forEach(el => el.classList.remove('active-item'));
             }
 
+            // [MỚI THÊM - MÔ HÌNH 3D PLC KIT] Trạng thái chế độ hiển thị trang chủ ('3d' hoặc '2d')
+            let dashboardRootMode = '3d';
+
+            function setDashboardRootMode(mode) {
+                dashboardRootMode = (mode === '2d') ? '2d' : '3d';
+                const wrapper3d = document.getElementById('plc3dViewportWrapper');
+                const grid = document.getElementById('dashboardCategoryGrid');
+                const btn3d = document.getElementById('btnDashMode3D');
+                const btn2d = document.getElementById('btnDashMode2D');
+                const sectionTitle = document.getElementById('dashboardSectionTitleText');
+                const sectionHint = document.getElementById('dashboardSectionHint');
+
+                if (btn3d) btn3d.classList.toggle('active', dashboardRootMode === '3d');
+                if (btn2d) btn2d.classList.toggle('active', dashboardRootMode === '2d');
+
+                // Chỉ áp dụng ẩn/hiện 3D khi đang ở màn hình gốc (chưa drill-down vào danh mục)
+                if (drillDownHistory.length === 0) {
+                    if (wrapper3d) wrapper3d.style.display = (dashboardRootMode === '3d') ? 'flex' : 'none';
+                    if (grid) grid.style.display = (dashboardRootMode === '2d') ? 'grid' : 'none';
+                    if (sectionTitle) {
+                        sectionTitle.textContent = (dashboardRootMode === '3d')
+                            ? 'MÔ HÌNH TỦ PLC KIT 3D TƯƠNG TÁC'
+                            : 'TRUY CẬP NHANH THEO DANH MỤC THIẾT BỊ';
+                    }
+                    if (sectionHint) {
+                        sectionHint.textContent = (dashboardRootMode === '3d')
+                            ? 'Kéo để xoay • Cuộn để phóng to • Click trực tiếp vào từng khí cụ để xem Hãng & Dòng'
+                            : 'Bấm vào thẻ bất kỳ để khám phá chi tiết';
+                    }
+                    if (dashboardRootMode === '3d' && window.plc3dResize) {
+                        requestAnimationFrame(() => window.plc3dResize());
+                    }
+                }
+            }
+
             function resetToRootDashboard() {
                 drillDownHistory = [];
                 const navBar = document.getElementById('dashboardNavBar');
                 if (navBar) navBar.style.display = 'none';
-                const sectionTitle = document.getElementById('dashboardSectionTitleText');
-                const sectionHint = document.getElementById('dashboardSectionHint');
-                if (sectionTitle) sectionTitle.textContent = 'TRUY CẬP NHANH THEO DANH MỤC THIẾT BỊ';
-                if (sectionHint) sectionHint.textContent = 'Bấm vào thẻ bất kỳ để khám phá chi tiết';
+                const viewSwitch = document.getElementById('dashboardViewSwitch');
+                if (viewSwitch) viewSwitch.style.display = 'inline-flex';
                 const grid = document.getElementById('dashboardCategoryGrid');
                 if (grid && initialRootGridHTML) {
                     grid.innerHTML = initialRootGridHTML;
                 }
+                setDashboardRootMode(dashboardRootMode);
                 document.body.classList.remove('has-active');
                 items.forEach(el => el.classList.remove('active-item'));
             }
@@ -5612,6 +5704,14 @@
             function drillDownToDetails(detailsEl, pushHistory = true) {
                 if (!detailsEl) return;
                 showWelcomeDashboard();
+
+                // [MỚI THÊM - MÔ HÌNH 3D PLC KIT] Ẩn khung 3D và hiện lưới thẻ Hãng/Dòng khi đã chọn 1 danh mục
+                const wrapper3d = document.getElementById('plc3dViewportWrapper');
+                const viewSwitch = document.getElementById('dashboardViewSwitch');
+                const gridEl = document.getElementById('dashboardCategoryGrid');
+                if (wrapper3d) wrapper3d.style.display = 'none';
+                if (viewSwitch) viewSwitch.style.display = 'none';
+                if (gridEl) gridEl.style.display = 'grid';
 
                 const summaryText = (detailsEl.querySelector(':scope > summary') || {}).textContent || '';
                 const cleanTitle = summaryText.trim();
@@ -6028,6 +6128,9 @@
                 }
             });
         </script>
+
+        <!-- [MỚI THÊM - MÔ HÌNH 3D PLC KIT] Module Three.js điều khiển mô hình 3D tương tác -->
+        <script type="module" src="plc3d-viewer.js"></script>
 
     </body>
     <style>
@@ -7112,6 +7215,231 @@
             .spec-box {
                 max-height: none;
             }
+        }
+
+        /* =========================================================================
+           6. [MỚI THÊM - MÔ HÌNH 3D PLC KIT] STYLE KHUNG 3D & NÚT CHUYỂN CHẾ ĐỘ 3D/2D
+           ========================================================================= */
+        #dashboardSectionHeader {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .dash-title-left {
+            display: flex;
+            flex-direction: column;
+            gap: 2px;
+        }
+        .dash-view-switch {
+            display: inline-flex;
+            align-items: center;
+            background: #e2e8f0;
+            padding: 3px;
+            border-radius: 10px;
+            gap: 4px;
+        }
+        .dash-view-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            border: none;
+            background: transparent;
+            color: #475569;
+            font-family: inherit;
+            font-size: 12.5px;
+            font-weight: 600;
+            padding: 6px 12px;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: all 0.18s ease;
+        }
+        .dash-view-btn:hover {
+            color: #0f172a;
+        }
+        .dash-view-btn.active {
+            background: #0f766e;
+            color: #ffffff;
+            box-shadow: 0 2px 6px rgba(15, 118, 110, 0.28);
+        }
+
+        .plc3d-wrapper {
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            width: 100%;
+            height: clamp(460px, 64vh, 660px);
+            background: radial-gradient(circle at 50% 35%, #f8fafc 0%, #e2e8f0 100%);
+            border: 1px solid #cbd5e1;
+            border-radius: 14px;
+            overflow: hidden;
+            box-shadow: 0 10px 28px rgba(15, 23, 42, 0.08);
+        }
+        .plc3d-canvas-host {
+            flex: 1;
+            width: 100%;
+            height: 100%;
+            min-height: 0;
+            cursor: grab;
+        }
+        .plc3d-canvas-host:active {
+            cursor: grabbing;
+        }
+        .plc3d-canvas-host.hovering-part {
+            cursor: pointer;
+        }
+
+        .plc3d-toolbar {
+            position: absolute;
+            top: 12px;
+            left: 14px;
+            right: 14px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 10px;
+            pointer-events: none;
+            z-index: 5;
+        }
+        .plc3d-badge-info {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: rgba(15, 23, 42, 0.82);
+            color: #f8fafc;
+            font-size: 12px;
+            font-weight: 600;
+            padding: 6px 12px;
+            border-radius: 999px;
+            backdrop-filter: blur(6px);
+            pointer-events: auto;
+        }
+        .plc3d-dot {
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background: #10b981;
+            box-shadow: 0 0 8px #10b981;
+        }
+        .plc3d-actions {
+            display: inline-flex;
+            gap: 8px;
+            pointer-events: auto;
+        }
+        .plc3d-ctrl-btn {
+            font-family: inherit;
+            font-size: 12px;
+            font-weight: 600;
+            padding: 6px 12px;
+            border-radius: 8px;
+            border: 1px solid #cbd5e1;
+            background: rgba(255, 255, 255, 0.92);
+            color: #1e293b;
+            cursor: pointer;
+            box-shadow: 0 2px 6px rgba(15, 23, 42, 0.08);
+            transition: all 0.16s ease;
+        }
+        .plc3d-ctrl-btn:hover {
+            background: #ffffff;
+            border-color: #0f766e;
+            color: #0f766e;
+        }
+        .plc3d-ctrl-btn.active {
+            background: #0f766e;
+            border-color: #0f766e;
+            color: #ffffff;
+        }
+
+        .plc3d-loader {
+            position: absolute;
+            inset: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
+            background: rgba(241, 245, 249, 0.92);
+            z-index: 10;
+            transition: opacity 0.25s ease;
+        }
+        .plc3d-loader.hidden {
+            opacity: 0;
+            pointer-events: none;
+        }
+        .plc3d-spinner {
+            width: 36px;
+            height: 36px;
+            border: 3.5px solid #cbd5e1;
+            border-top-color: #0f766e;
+            border-radius: 50%;
+            animation: plc3dSpin 0.8s linear infinite;
+        }
+        @keyframes plc3dSpin {
+            to { transform: rotate(360deg); }
+        }
+        .plc3d-loader-text {
+            font-size: 13px;
+            font-weight: 600;
+            color: #334155;
+        }
+
+        .plc3d-tooltip {
+            position: absolute;
+            top: 0;
+            left: 0;
+            pointer-events: none;
+            background: rgba(15, 23, 42, 0.94);
+            color: #ffffff;
+            padding: 8px 12px;
+            border-radius: 10px;
+            border-left: 3.5px solid #10b981;
+            box-shadow: 0 10px 24px rgba(15, 23, 42, 0.25);
+            z-index: 15;
+            opacity: 0;
+            transform: translate3d(-9999px, -9999px, 0);
+            transition: opacity 0.12s ease;
+            white-space: nowrap;
+        }
+        .plc3d-tooltip.visible {
+            opacity: 1;
+        }
+        .plc3d-tooltip-title {
+            font-size: 13px;
+            font-weight: 700;
+            color: #ffffff;
+        }
+        .plc3d-tooltip-sub {
+            font-size: 11px;
+            color: #6ee7b7;
+            margin-top: 2px;
+        }
+
+        .plc3d-footer-bar {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 8px;
+            padding: 8px 14px;
+            background: rgba(255, 255, 255, 0.92);
+            border-top: 1px solid #e2e8f0;
+            font-size: 12px;
+            color: #475569;
+            z-index: 5;
+        }
+        .plc3d-link-2d {
+            border: none;
+            background: transparent;
+            color: #0f766e;
+            font-family: inherit;
+            font-size: 12px;
+            font-weight: 700;
+            cursor: pointer;
+            padding: 2px 4px;
+        }
+        .plc3d-link-2d:hover {
+            text-decoration: underline;
         }
     </style>
 </html>
