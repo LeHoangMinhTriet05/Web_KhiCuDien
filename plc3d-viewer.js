@@ -50,7 +50,7 @@ const NODE_TO_CATEGORY_RULES = [
     { match: /XB7NA3331/i, category: 'Nút nhấn (Push)', label: 'Nút nhấn công nghiệp (Push Button)' },
 ];
 
-const MODEL_URL = 'Layout3d/Assembly1_Draco.glb';
+const MODEL_URLS = ['Layout3d/Assembly1_Draco.glb', 'Assembly1_Draco.glb'];
 const DRACO_DECODER_URL = 'https://www.gstatic.com/draco/versioned/decoders/1.5.7/';
 
 function initPlc3DViewer() {
@@ -184,9 +184,7 @@ function initPlc3DViewer() {
         opacity: 0.42
     });
 
-    gltfLoader.load(
-        MODEL_URL,
-        (gltf) => {
+    const onModelLoaded = (gltf) => {
             const root = gltf.scene;
             scene.add(root);
 
@@ -255,21 +253,35 @@ function initPlc3DViewer() {
 
             // Ẩn màn hình loading
             if (loaderEl) loaderEl.classList.add('hidden');
-        },
-        (xhr) => {
-            if (loaderTextEl && xhr.total > 0) {
-                const pct = Math.min(100, Math.round((xhr.loaded / xhr.total) * 100));
-                loaderTextEl.textContent = `Đang tải mô hình PLC Kit 3D... (${pct}%)`;
-            }
-        },
-        (err) => {
-            console.error('Lỗi tải mô hình 3D:', err);
+    };
+
+    const onModelProgress = (xhr) => {
+        if (loaderTextEl && xhr.total > 0) {
+            const pct = Math.min(100, Math.round((xhr.loaded / xhr.total) * 100));
+            loaderTextEl.textContent = `Đang tải mô hình PLC Kit 3D... (${pct}%)`;
+        }
+    };
+
+    function loadModelWithFallback(index = 0) {
+        if (index >= MODEL_URLS.length) {
             if (loaderTextEl) {
                 loaderTextEl.innerHTML =
-                    'Không tải được mô hình 3D.<br><small>Hãy mở web qua XAMPP (localhost) hoặc chuyển sang chế độ Danh sách thẻ 2D.</small>';
+                    'Không tải được mô hình 3D.<br><small>Hãy kiểm tra lại file Assembly1_Draco.glb hoặc chuyển sang chế độ Danh sách thẻ 2D.</small>';
             }
+            return;
         }
-    );
+        gltfLoader.load(
+            MODEL_URLS[index],
+            onModelLoaded,
+            onModelProgress,
+            (err) => {
+                console.warn(`Không tìm thấy tại "${MODEL_URLS[index]}", thử đường dẫn dự phòng...`, err);
+                loadModelWithFallback(index + 1);
+            }
+        );
+    }
+
+    loadModelWithFallback(0);
 
     // -------------------------------------------------------------------------------------
     // 4. BẮT SỰ KIỆN RÊ CHUỘT (HOVER) & CLICK CHỌN TỪNG KHÍ CỤ (RAYCASTING)
