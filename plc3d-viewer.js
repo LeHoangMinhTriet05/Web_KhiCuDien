@@ -10,7 +10,6 @@ import * as THREE from 'three';
 import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
 import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
 import { DRACOLoader } from 'three/addons/loaders/DRACOLoader.js';
-import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
 import { mergeGeometries } from 'three/addons/utils/BufferGeometryUtils.js';
 
 // -----------------------------------------------------------------------------------------
@@ -70,40 +69,37 @@ function initPlc3DViewer() {
     // 2. KHỞI TẠO SCENE, CAMERA, RENDERER & ÁNH SÁNG STUDIO
     // -------------------------------------------------------------------------------------
     const scene = new THREE.Scene();
+    // Dùng nền đặc trực tiếp trong WebGL (alpha: false) để Chrome không phải blend trong suốt cả triệu pixel mỗi frame
+    scene.background = new THREE.Color(0xeef2f6);
 
     const width = host.clientWidth || 800;
     const height = host.clientHeight || 540;
     const camera = new THREE.PerspectiveCamera(36, width / height, 0.01, 500);
 
-    const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true, powerPreference: 'high-performance' });
+    const sharpPixelRatio = Math.min(window.devicePixelRatio || 1, 1.5);
+    const dragPixelRatio = 0.85;
+
+    const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: false, powerPreference: 'high-performance' });
     renderer.setSize(width, height);
-    renderer.setPixelRatio(Math.min(window.devicePixelRatio, 1.5));
+    renderer.setPixelRatio(sharpPixelRatio);
     renderer.outputColorSpace = THREE.SRGBColorSpace;
-    renderer.toneMapping = THREE.ACESFilmicToneMapping;
-    renderer.toneMappingExposure = 1.05;
-    // Tắt shadowMap realtime trên 800+ mesh CAD để tăng tốc độ xoay lên gấp nhiều lần
+    renderer.toneMapping = THREE.NoToneMapping;
     renderer.shadowMap.enabled = false;
     host.appendChild(renderer.domElement);
 
-    // Môi trường phản xạ nhẹ (giúp bề mặt kim loại & nhựa công nghiệp có chiều sâu)
-    const pmremGenerator = new THREE.PMREMGenerator(renderer);
-    scene.environment = pmremGenerator.fromScene(new RoomEnvironment(), 0.04).texture;
-    scene.environmentIntensity = 0.55;
-    pmremGenerator.dispose();
-
-    // Hệ thống ánh sáng 3 điểm (Key + Fill + Rim)
-    const hemiLight = new THREE.HemisphereLight(0xffffff, 0xcbd5e1, 0.9);
+    // Hệ thống ánh sáng CAD 3 điểm nhẹ GPU (không cần RoomEnvironment PBR hay ShadowMap)
+    const hemiLight = new THREE.HemisphereLight(0xffffff, 0xcbd5e1, 1.05);
     scene.add(hemiLight);
 
-    const keyLight = new THREE.DirectionalLight(0xffffff, 1.35);
+    const keyLight = new THREE.DirectionalLight(0xffffff, 1.25);
     keyLight.position.set(4, 7, 6);
     scene.add(keyLight);
 
-    const fillLight = new THREE.DirectionalLight(0xe0f2fe, 0.6);
+    const fillLight = new THREE.DirectionalLight(0xe0f2fe, 0.55);
     fillLight.position.set(-5, 3, 4);
     scene.add(fillLight);
 
-    const rimLight = new THREE.DirectionalLight(0xffffff, 0.45);
+    const rimLight = new THREE.DirectionalLight(0xffffff, 0.4);
     rimLight.position.set(0, 4, -6);
     scene.add(rimLight);
 
@@ -135,11 +131,19 @@ function initPlc3DViewer() {
 
     controls.addEventListener('start', () => {
         isOrbiting = true;
+        // Hạ nhẹ độ phân giải lúc đang kéo xoay (kỹ thuật của Sketchfab/Autodesk) để mượt trên màn hình lớn
+        if (renderer.getPixelRatio() !== dragPixelRatio) {
+            renderer.setPixelRatio(dragPixelRatio);
+        }
         requestRender();
     });
     controls.addEventListener('change', requestRender);
     controls.addEventListener('end', () => {
         isOrbiting = false;
+        // Thả chuột ra lập tức trả về độ phân giải sắc nét
+        if (renderer.getPixelRatio() !== sharpPixelRatio) {
+            renderer.setPixelRatio(sharpPixelRatio);
+        }
         requestRender();
     });
 
@@ -199,9 +203,62 @@ function initPlc3DViewer() {
         opacity: 0.42
     });
 
+    // Chuyển đổi vật liệu PBR nặng (đặc biệt KHR_materials_transmission gây vẽ gấp đôi cả scene!)
+    // sang MeshLambertMaterial siêu nhẹ chuẩn phong cách CAD
+    function toFastCadMaterial(srcMat) {
+        const color = (srcMat && srcMat.color) ? srcMat.color.clone() : new THREE.Color(0xd1d5db);
+        const hasMap = Boolean(srcMat && srcMat.map);
+        const isTransparent = Boolean(srcMat && (srcMat.transparent || (srcMat.transmission && srcMat.transmission > 0.1)));
+        const opacity = (srcMat && srcMat.transmission && srcMat.transmission > 0.1)
+            ? 0.45
+            : (srcMat && typeof srcMat.opacity === 'number' ? srcMat.opacity : 1);
+
+        return new THREE.MeshLambertMaterial({
+            color,
+            map: hasMap ? srcMat.map : null,
+            transparent: isTransparent,
+            opacity,
+            side: (srcMat && srcMat.side !== undefined) ? srcMat.side : THREE.FrontSide
+        });
+    }
+
+    function getMaterialBucketKey(srcMat) {
+        if (!srcMat) return 'default';
+        const c = srcMat.color ? srcMat.color.getHexString() : 'd1d5db';
+        const m = srcMat.map ? srcMat.map.uuid : 'nomap';
+        const t = (srcMat.transparent || (srcMat.transmission && srcMat.transmission > 0.1)) ? 'tr' : 'op';
+        const o = Math.round(((srcMat.opacity ?? 1) * 100));
+        return `${c}_${m}_${t}_${o}`;
+    }
+
+    function prepareGeoForMerge(rawGeo, worldMatrix, keepUv) {
+        // Giữ nguyên Indexed Geometry (không dùng toNonIndexed) để không nhân 3 số lượng đỉnh GPU!
+        const g = rawGeo.clone();
+        g.applyMatrix4(worldMatrix);
+        if (!g.attributes.normal) {
+            g.computeVertexNormals();
+        }
+        if (!g.index) {
+            const count = g.attributes.position.count;
+            const indices = new Uint32Array(count);
+            for (let i = 0; i < count; i++) indices[i] = i;
+            g.setIndex(new THREE.BufferAttribute(indices, 1));
+        }
+        // Chuẩn hóa chỉ giữ lại đúng các thuộc tính khớp nhau để mergeGeometries không lỗi
+        for (const attrName of Object.keys(g.attributes)) {
+            if (attrName === 'position' || attrName === 'normal') continue;
+            if (keepUv && attrName === 'uv') continue;
+            g.deleteAttribute(attrName);
+        }
+        if (keepUv && !g.attributes.uv) {
+            const count = g.attributes.position.count;
+            g.setAttribute('uv', new THREE.BufferAttribute(new Float32Array(count * 2), 2));
+        }
+        return g;
+    }
+
     const onModelLoaded = (gltf) => {
             const root = gltf.scene;
-            scene.add(root);
 
             // Căn giữa mô hình vào gốc tọa độ (0,0,0) và chuẩn hóa kích thước
             const box = new THREE.Box3().setFromObject(root);
@@ -227,47 +284,78 @@ function initPlc3DViewer() {
             controls.maxDistance = 8.0;
             controls.update();
 
-            // Duyệt toàn bộ mesh để gom đường viền CAD (1 draw call duy nhất!) và gắn sự kiện tương tác
-            const meshesToProcess = [];
-            root.traverse((child) => {
-                if (child.isMesh) meshesToProcess.push(child);
-            });
-
+            // Gom nhóm để gộp ~810 mesh lẻ thành ~40-60 mesh duy nhất (giảm draw calls gấp 15-20 lần!)
+            const staticBuckets = new Map();       // matKey -> { srcMat, geos: [] }
+            const interactiveBuckets = new Map();  // groupNode -> Map(matKey -> { srcMat, rule, geos: [] })
             const edgeGeometries = [];
 
-            for (const mesh of meshesToProcess) {
-                // Tạo đường viền cạnh CAD (ngưỡng 32 độ) và quy đổi về tọa độ world để gộp thành 1 lưới duy nhất
-                if (mesh.geometry) {
-                    const edgesGeo = new THREE.EdgesGeometry(mesh.geometry, 32);
-                    if (edgesGeo.attributes.position && edgesGeo.attributes.position.count > 0) {
-                        edgesGeo.applyMatrix4(mesh.matrixWorld);
-                        edgeGeometries.push(edgesGeo);
-                    } else {
-                        edgesGeo.dispose();
-                    }
+            root.traverse((child) => {
+                if (!child.isMesh || !child.geometry) return;
+                // Bỏ qua multi-material phức tạp hiếm gặp -> lấy material đầu tiên
+                const srcMat = Array.isArray(child.material) ? child.material[0] : child.material;
+                const matKey = getMaterialBucketKey(srcMat);
+                const keepUv = Boolean(srcMat && srcMat.map);
+
+                // Tạo đường viền cạnh CAD (ngưỡng 35 độ) để gộp vào 1 object duy nhất
+                const edgesGeo = new THREE.EdgesGeometry(child.geometry, 35);
+                if (edgesGeo.attributes.position && edgesGeo.attributes.position.count > 0) {
+                    edgesGeo.applyMatrix4(child.matrixWorld);
+                    edgeGeometries.push(edgesGeo);
+                } else {
+                    edgesGeo.dispose();
                 }
 
-                // Kiểm tra xem mesh này có thuộc khí cụ tương tác nào không
-                const matched = findMatchingRuleAndGroup(mesh);
+                const preparedGeo = prepareGeoForMerge(child.geometry, child.matrixWorld, keepUv);
+                const matched = findMatchingRuleAndGroup(child);
+
                 if (matched) {
-                    // Clone material riêng để highlight khí cụ này không làm sáng nhầm khí cụ khác
-                    if (Array.isArray(mesh.material)) {
-                        mesh.material = mesh.material.map((m) => (m ? m.clone() : m));
-                    } else if (mesh.material) {
-                        mesh.material = mesh.material.clone();
+                    if (!interactiveBuckets.has(matched.groupNode)) {
+                        interactiveBuckets.set(matched.groupNode, new Map());
                     }
-                    mesh.userData.plc3dGroup = matched.groupNode;
-                    mesh.userData.plc3dRule = matched.rule;
-                    interactiveMeshes.push(mesh);
-
-                    if (!groupMeshesMap.has(matched.groupNode)) {
-                        groupMeshesMap.set(matched.groupNode, []);
+                    const groupMap = interactiveBuckets.get(matched.groupNode);
+                    if (!groupMap.has(matKey)) {
+                        groupMap.set(matKey, { srcMat, rule: matched.rule, geos: [] });
                     }
-                    groupMeshesMap.get(matched.groupNode).push(mesh);
+                    groupMap.get(matKey).geos.push(preparedGeo);
+                } else {
+                    if (!staticBuckets.has(matKey)) {
+                        staticBuckets.set(matKey, { srcMat, geos: [] });
+                    }
+                    staticBuckets.get(matKey).geos.push(preparedGeo);
                 }
+            });
+
+            const optimizedRoot = new THREE.Group();
+
+            // 1) Tạo các mesh tĩnh đã gộp (khung tủ, máng dây, thanh DIN, domino...)
+            for (const bucket of staticBuckets.values()) {
+                const merged = mergeGeometries(bucket.geos, false);
+                bucket.geos.forEach((g) => g.dispose());
+                if (!merged) continue;
+                const mesh = new THREE.Mesh(merged, toFastCadMaterial(bucket.srcMat));
+                optimizedRoot.add(mesh);
             }
 
-            // Gộp toàn bộ đường viền CAD thành 1 LineSegments duy nhất (giảm từ ~800 draw calls xuống 1!)
+            // 2) Tạo các mesh khí cụ tương tác đã gộp theo từng khí cụ (VD: 120 mesh Contactor -> ~3 mesh!)
+            for (const [groupNode, groupMap] of interactiveBuckets.entries()) {
+                const groupMeshList = [];
+                for (const bucket of groupMap.values()) {
+                    const merged = mergeGeometries(bucket.geos, false);
+                    bucket.geos.forEach((g) => g.dispose());
+                    if (!merged) continue;
+                    const mesh = new THREE.Mesh(merged, toFastCadMaterial(bucket.srcMat));
+                    mesh.userData.plc3dGroup = groupNode;
+                    mesh.userData.plc3dRule = bucket.rule;
+                    optimizedRoot.add(mesh);
+                    interactiveMeshes.push(mesh);
+                    groupMeshList.push(mesh);
+                }
+                groupMeshesMap.set(groupNode, groupMeshList);
+            }
+
+            scene.add(optimizedRoot);
+
+            // 3) Gộp toàn bộ đường viền CAD thành 1 LineSegments duy nhất
             if (edgeGeometries.length > 0) {
                 const mergedGeo = mergeGeometries(edgeGeometries, false);
                 edgeGeometries.forEach((g) => g.dispose());
