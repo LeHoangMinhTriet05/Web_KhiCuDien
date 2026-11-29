@@ -1,0 +1,416 @@
+// =========================================================================================
+// [MỚI THÊM - MÔ HÌNH 3D PLC KIT] MODULE THREE.JS HIỂN THỊ & TƯƠNG TÁC TỦ PLC KIT 3D
+// - Đọc trực tiếp file Layout3d/Assembly1_Draco.glb (có giải nén Draco)
+// - Tự động vẽ đường viền kỹ thuật kiểu CAD (EdgesGeometry) giúp mô hình sắc nét
+// - Rê chuột (Hover) làm sáng toàn bộ khối khí cụ + hiện tooltip tên khí cụ
+// - Click vào từng khí cụ sẽ gọi openCategoryFromDashboard(...) để mở Hãng & Dòng sản phẩm
+// =========================================================================================
+
+import * as THREE from 'three';
+import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
+import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
+import { DRACOLoader } from 'three/addons/loaders/DRACOLoader.js';
+import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
+
+// -----------------------------------------------------------------------------------------
+// 1. BẢNG ÁNH XẠ TÊN NODE TRONG FILE Assembly1_Draco.glb -> DANH MỤC TRÊN WEB
+//    Lưu ý: Three.js GLTFLoader tự xóa dấu ":" và đổi dấu cách thành "_" khi load node
+//    (VD: "Relay:1" -> "Relay1", "NXC-06-16-AC Contactor" -> "NXC-06-16-AC_Contactor"),
+//    nên dùng RegExp (match) để khớp chính xác cả tên gốc lẫn tên sau khi Three.js chuẩn hóa.
+// -----------------------------------------------------------------------------------------
+const NODE_TO_CATEGORY_RULES = [
+    // Tách riêng Contactor & Rơ-le nhiệt (cả 2 đều nằm trong contactor_TH:1..3)
+    { match: /^NXC-06-16-AC/i, category: 'Contactor', label: 'Contactor' },
+    { match: /^NXR-12-Thermal/i, category: 'Relay nhiệt', label: 'Relay nhiệt' },
+
+    // Bộ điều khiển & giám sát
+    { match: /fx5u-32m_a/i, category: 'PLC', label: 'PLC - Bộ điều khiển lập trình' },
+    { match: /DOP-103BQ-103WQ/i, category: 'HMI', label: 'HMI - Màn hình giao diện' },
+    { match: /e820-0_1k_a/i, category: 'Biến tần', label: 'Biến tần (Inverter)' },
+
+    // Servo & Động cơ
+    { match: /mr-j4-10arja_asm/i, category: 'Servo', label: 'Bộ điều khiển Servo (Driver)' },
+    { match: /hk-kt053w_/i, category: 'Servo', label: 'Động cơ Servo' },
+    { match: /2ik6a-sw2/i, category: 'Biến tần', label: 'Động cơ AC (Điều khiển qua Biến tần)' },
+
+    // Đóng cắt & Bảo vệ
+    { match: /EZC100B3060/i, category: 'MCCB', label: 'MCCB' },
+    { match: /NXB-125/i, category: 'MCB', label: 'MCB' },
+
+    // Điều khiển trung gian & thời gian (khớp cả thân + đế cắm)
+    { match: /^Relay:?\d+$/i, category: 'Relay trung gian', label: 'Relay trung gian' },
+    { match: /^Timer:?\d+$/i, category: 'Timer', label: 'Timer' },
+
+    // Cảm biến
+    { match: /CR18-8AO_CR18-8AC/i, category: 'Cảm biến tiệm cận', label: 'Cảm biến tiệm cận' },
+
+    // Nút nhấn, Đèn báo, Dừng khẩn cấp & Công tắc xoay trên mặt tủ
+    { match: /MCADID0005479/i, category: 'Công tắc (Selector)', label: 'Công tắc xoay (Selector Switch)' },
+    { match: /SPRECHER-SCHUH-D7/i, category: 'Nút nhấn (Push)', label: 'Nút nhấn dừng khẩn cấp (E-Stop)' },
+    { match: /XB7NA3331/i, category: 'Nút nhấn (Push)', label: 'Nút nhấn công nghiệp (Push Button)' },
+];
+
+const MODEL_URL = 'Layout3d/Assembly1_Draco.glb';
+const DRACO_DECODER_URL = 'https://www.gstatic.com/draco/versioned/decoders/1.5.7/';
+
+function initPlc3DViewer() {
+    const host = document.getElementById('plc3dCanvasHost');
+    const wrapper = document.getElementById('plc3dViewportWrapper');
+    const loaderEl = document.getElementById('plc3dLoader');
+    const loaderTextEl = document.getElementById('plc3dLoaderText');
+    const tooltipEl = document.getElementById('plc3dTooltip');
+    const tooltipTitleEl = document.getElementById('plc3dTooltipTitle');
+    const btnEdges = document.getElementById('btnPlc3dEdges');
+    const btnReset = document.getElementById('btnPlc3dReset');
+
+    if (!host || !wrapper) return;
+
+    // -------------------------------------------------------------------------------------
+    // 2. KHỞI TẠO SCENE, CAMERA, RENDERER & ÁNH SÁNG STUDIO
+    // -------------------------------------------------------------------------------------
+    const scene = new THREE.Scene();
+
+    const width = host.clientWidth || 800;
+    const height = host.clientHeight || 540;
+    const camera = new THREE.PerspectiveCamera(36, width / height, 0.01, 500);
+
+    const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true, powerPreference: 'high-performance' });
+    renderer.setSize(width, height);
+    renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+    renderer.outputColorSpace = THREE.SRGBColorSpace;
+    renderer.toneMapping = THREE.ACESFilmicToneMapping;
+    renderer.toneMappingExposure = 1.05;
+    renderer.shadowMap.enabled = true;
+    renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+    host.appendChild(renderer.domElement);
+
+    // Môi trường phản xạ nhẹ (giúp bề mặt kim loại & nhựa công nghiệp có chiều sâu)
+    const pmremGenerator = new THREE.PMREMGenerator(renderer);
+    scene.environment = pmremGenerator.fromScene(new RoomEnvironment(), 0.04).texture;
+    scene.environmentIntensity = 0.55;
+
+    // Hệ thống ánh sáng 3 điểm (Key + Fill + Rim)
+    const hemiLight = new THREE.HemisphereLight(0xffffff, 0xcbd5e1, 0.85);
+    scene.add(hemiLight);
+
+    const keyLight = new THREE.DirectionalLight(0xffffff, 1.35);
+    keyLight.position.set(4, 7, 6);
+    keyLight.castShadow = true;
+    keyLight.shadow.mapSize.set(2048, 2048);
+    keyLight.shadow.bias = -0.0005;
+    scene.add(keyLight);
+
+    const fillLight = new THREE.DirectionalLight(0xe0f2fe, 0.55);
+    fillLight.position.set(-5, 3, 4);
+    scene.add(fillLight);
+
+    const rimLight = new THREE.DirectionalLight(0xffffff, 0.4);
+    rimLight.position.set(0, 4, -6);
+    scene.add(rimLight);
+
+    // OrbitControls xoay / zoom mượt
+    const controls = new OrbitControls(camera, renderer.domElement);
+    controls.enableDamping = true;
+    controls.dampingFactor = 0.07;
+    controls.rotateSpeed = 0.75;
+    controls.zoomSpeed = 0.9;
+    controls.maxPolarAngle = Math.PI * 0.85;
+
+    // Lưu trạng thái góc nhìn mặc định để Reset
+    let defaultCamPos = new THREE.Vector3(1.5, 1.2, 1.8);
+    let defaultTarget = new THREE.Vector3(0, 0, 0);
+
+    // Quản lý tương tác & viền CAD
+    const interactiveMeshes = [];
+    const groupMeshesMap = new Map(); // groupNode -> [mesh, ...]
+    const cadEdgeLines = [];
+    let cadEdgesVisible = true;
+    let hoveredGroup = null;
+    let hoveredRule = null;
+
+    const HIGHLIGHT_COLOR = new THREE.Color(0x0ea5e9);
+
+    function findMatchingRuleAndGroup(obj) {
+        let curr = obj;
+        while (curr) {
+            const name = curr.name || '';
+            for (const rule of NODE_TO_CATEGORY_RULES) {
+                const isMatch = (rule.match instanceof RegExp)
+                    ? rule.match.test(name)
+                    : name.includes(rule.match);
+                if (isMatch) {
+                    return { groupNode: curr, rule };
+                }
+            }
+            curr = curr.parent;
+        }
+        return null;
+    }
+
+    function setGroupHighlight(groupNode, enabled) {
+        if (!groupNode) return;
+        const meshes = groupMeshesMap.get(groupNode) || [];
+        for (const mesh of meshes) {
+            const mats = Array.isArray(mesh.material) ? mesh.material : [mesh.material];
+            for (const mat of mats) {
+                if (!mat || !('emissive' in mat)) continue;
+                if (enabled) {
+                    if (!mat.userData._origEmissive) {
+                        mat.userData._origEmissive = mat.emissive.clone();
+                        mat.userData._origEmissiveIntensity = mat.emissiveIntensity ?? 1;
+                    }
+                    mat.emissive.copy(HIGHLIGHT_COLOR);
+                    mat.emissiveIntensity = 0.38;
+                } else if (mat.userData._origEmissive) {
+                    mat.emissive.copy(mat.userData._origEmissive);
+                    mat.emissiveIntensity = mat.userData._origEmissiveIntensity;
+                }
+            }
+        }
+    }
+
+    // -------------------------------------------------------------------------------------
+    // 3. TẢI FILE Assembly1_Draco.glb & TỰ ĐỘNG VẼ VIỀN KỸ THUẬT KIỂU CAD
+    // -------------------------------------------------------------------------------------
+    const dracoLoader = new DRACOLoader();
+    dracoLoader.setDecoderPath(DRACO_DECODER_URL);
+
+    const gltfLoader = new GLTFLoader();
+    gltfLoader.setDRACOLoader(dracoLoader);
+
+    const edgeMaterial = new THREE.LineBasicMaterial({
+        color: 0x1e293b,
+        transparent: true,
+        opacity: 0.42
+    });
+
+    gltfLoader.load(
+        MODEL_URL,
+        (gltf) => {
+            const root = gltf.scene;
+            scene.add(root);
+
+            // Căn giữa mô hình vào gốc tọa độ (0,0,0) và chuẩn hóa kích thước
+            const box = new THREE.Box3().setFromObject(root);
+            const size = box.getSize(new THREE.Vector3());
+            const center = box.getCenter(new THREE.Vector3());
+            const maxDim = Math.max(size.x, size.y, size.z) || 1;
+            const scaleFactor = 2.2 / maxDim;
+
+            root.scale.setScalar(scaleFactor);
+            root.position.set(
+                -center.x * scaleFactor,
+                -center.y * scaleFactor,
+                -center.z * scaleFactor
+            );
+            root.updateMatrixWorld(true);
+
+            // Đặt góc nhìn chéo 3/4 giống góc hiển thị trong phần mềm CAD
+            defaultTarget.set(0, 0, 0);
+            defaultCamPos.set(-2.05, 1.35, 2.55);
+            camera.position.copy(defaultCamPos);
+            controls.target.copy(defaultTarget);
+            controls.minDistance = 0.8;
+            controls.maxDistance = 8.0;
+            controls.update();
+
+            // Duyệt toàn bộ mesh để bật đổ bóng, kẻ viền CAD và gắn sự kiện tương tác
+            const meshesToProcess = [];
+            root.traverse((child) => {
+                if (child.isMesh) meshesToProcess.push(child);
+            });
+
+            for (const mesh of meshesToProcess) {
+                mesh.castShadow = true;
+                mesh.receiveShadow = true;
+
+                // Tự động tạo đường viền cạnh CAD (threshold 28 độ) để tách khối cực rõ
+                if (mesh.geometry) {
+                    const edgesGeo = new THREE.EdgesGeometry(mesh.geometry, 28);
+                    const line = new THREE.LineSegments(edgesGeo, edgeMaterial);
+                    line.raycast = () => {}; // Không chặn raycast khi rê chuột vào mesh
+                    mesh.add(line);
+                    cadEdgeLines.push(line);
+                }
+
+                // Kiểm tra xem mesh này có thuộc khí cụ tương tác nào không
+                const matched = findMatchingRuleAndGroup(mesh);
+                if (matched) {
+                    // Clone material riêng để highlight khí cụ này không làm sáng nhầm khí cụ khác
+                    if (Array.isArray(mesh.material)) {
+                        mesh.material = mesh.material.map((m) => (m ? m.clone() : m));
+                    } else if (mesh.material) {
+                        mesh.material = mesh.material.clone();
+                    }
+                    mesh.userData.plc3dGroup = matched.groupNode;
+                    mesh.userData.plc3dRule = matched.rule;
+                    interactiveMeshes.push(mesh);
+
+                    if (!groupMeshesMap.has(matched.groupNode)) {
+                        groupMeshesMap.set(matched.groupNode, []);
+                    }
+                    groupMeshesMap.get(matched.groupNode).push(mesh);
+                }
+            }
+
+            // Ẩn màn hình loading
+            if (loaderEl) loaderEl.classList.add('hidden');
+        },
+        (xhr) => {
+            if (loaderTextEl && xhr.total > 0) {
+                const pct = Math.min(100, Math.round((xhr.loaded / xhr.total) * 100));
+                loaderTextEl.textContent = `Đang tải mô hình PLC Kit 3D... (${pct}%)`;
+            }
+        },
+        (err) => {
+            console.error('Lỗi tải mô hình 3D:', err);
+            if (loaderTextEl) {
+                loaderTextEl.innerHTML =
+                    'Không tải được mô hình 3D.<br><small>Hãy mở web qua XAMPP (localhost) hoặc chuyển sang chế độ Danh sách thẻ 2D.</small>';
+            }
+        }
+    );
+
+    // -------------------------------------------------------------------------------------
+    // 4. BẮT SỰ KIỆN RÊ CHUỘT (HOVER) & CLICK CHỌN TỪNG KHÍ CỤ (RAYCASTING)
+    // -------------------------------------------------------------------------------------
+    const raycaster = new THREE.Raycaster();
+    const pointer = new THREE.Vector2();
+    let pointerDownPos = { x: 0, y: 0 };
+
+    function updateHover(clientX, clientY) {
+        const rect = renderer.domElement.getBoundingClientRect();
+        if (rect.width === 0 || rect.height === 0) return;
+
+        pointer.x = ((clientX - rect.left) / rect.width) * 2 - 1;
+        pointer.y = -((clientY - rect.top) / rect.height) * 2 + 1;
+
+        raycaster.setFromCamera(pointer, camera);
+        const hits = raycaster.intersectObjects(interactiveMeshes, false);
+
+        if (hits.length > 0) {
+            const hitMesh = hits[0].object;
+            const groupNode = hitMesh.userData.plc3dGroup;
+            const rule = hitMesh.userData.plc3dRule;
+
+            if (hoveredGroup !== groupNode) {
+                setGroupHighlight(hoveredGroup, false);
+                hoveredGroup = groupNode;
+                hoveredRule = rule;
+                setGroupHighlight(hoveredGroup, true);
+            }
+
+            host.classList.add('hovering-part');
+            if (tooltipEl && tooltipTitleEl && rule) {
+                tooltipTitleEl.textContent = rule.label;
+                const wrapRect = wrapper.getBoundingClientRect();
+                let tx = clientX - wrapRect.left + 16;
+                let ty = clientY - wrapRect.top - 12;
+                // Tránh tràn mép phải
+                if (tx + 240 > wrapRect.width) tx = clientX - wrapRect.left - 240;
+                if (ty < 48) ty = 48;
+                tooltipEl.style.transform = `translate3d(${tx}px, ${ty}px, 0)`;
+                tooltipEl.classList.add('visible');
+            }
+        } else {
+            clearHover();
+        }
+    }
+
+    function clearHover() {
+        if (hoveredGroup) {
+            setGroupHighlight(hoveredGroup, false);
+            hoveredGroup = null;
+            hoveredRule = null;
+        }
+        host.classList.remove('hovering-part');
+        if (tooltipEl) tooltipEl.classList.remove('visible');
+    }
+
+    renderer.domElement.addEventListener('pointermove', (e) => {
+        if (e.buttons !== 0) {
+            clearHover();
+            return;
+        }
+        updateHover(e.clientX, e.clientY);
+    });
+
+    renderer.domElement.addEventListener('pointerleave', clearHover);
+
+    renderer.domElement.addEventListener('pointerdown', (e) => {
+        pointerDownPos = { x: e.clientX, y: e.clientY };
+    });
+
+    renderer.domElement.addEventListener('pointerup', (e) => {
+        if (e.button !== 0) return;
+        const dx = e.clientX - pointerDownPos.x;
+        const dy = e.clientY - pointerDownPos.y;
+        // Chỉ xem là Click chọn khí cụ nếu chuột di chuyển < 6px (không phải thao tác kéo xoay)
+        if (Math.hypot(dx, dy) > 6) return;
+
+        updateHover(e.clientX, e.clientY);
+        if (hoveredRule && typeof window.openCategoryFromDashboard === 'function') {
+            const targetCategory = hoveredRule.category;
+            clearHover();
+            window.openCategoryFromDashboard(targetCategory);
+        }
+    });
+
+    // -------------------------------------------------------------------------------------
+    // 5. NÚT ĐIỀU KHIỂN: BẬT/TẮT VIỀN CAD & RESET GÓC NHÌN
+    // -------------------------------------------------------------------------------------
+    if (btnEdges) {
+        btnEdges.addEventListener('click', () => {
+            cadEdgesVisible = !cadEdgesVisible;
+            for (const line of cadEdgeLines) {
+                line.visible = cadEdgesVisible;
+            }
+            btnEdges.classList.toggle('active', cadEdgesVisible);
+            btnEdges.textContent = cadEdgesVisible ? 'Viền CAD: Bật' : 'Viền CAD: Tắt';
+        });
+    }
+
+    if (btnReset) {
+        btnReset.addEventListener('click', () => {
+            camera.position.copy(defaultCamPos);
+            controls.target.copy(defaultTarget);
+            controls.update();
+        });
+    }
+
+    // -------------------------------------------------------------------------------------
+    // 6. TỰ ĐỘNG CO GIÃN KHUNG 3D & VÒNG LẶP RENDER
+    // -------------------------------------------------------------------------------------
+    function resizeViewer() {
+        const w = host.clientWidth;
+        const h = host.clientHeight;
+        if (w <= 0 || h <= 0) return;
+        camera.aspect = w / h;
+        camera.updateProjectionMatrix();
+        renderer.setSize(w, h);
+    }
+
+    window.plc3dResize = resizeViewer;
+
+    if (typeof ResizeObserver !== 'undefined') {
+        const ro = new ResizeObserver(resizeViewer);
+        ro.observe(host);
+    } else {
+        window.addEventListener('resize', resizeViewer);
+    }
+
+    function animate() {
+        requestAnimationFrame(animate);
+        // Chỉ render khi khung 3D đang hiển thị để tiết kiệm GPU/pin
+        if (wrapper.style.display === 'none') return;
+        controls.update();
+        renderer.render(scene, camera);
+    }
+    animate();
+}
+
+if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', initPlc3DViewer);
+} else {
+    initPlc3DViewer();
+}
