@@ -1,0 +1,1313 @@
+/* =========================================================================
+   1. BỐ CỤC CHUNG & GIAO DIỆN CÔNG NGHIỆP HIỆN ĐẠI (MODERN INDUSTRIAL UI)
+   [NÂNG CẤP - MỤC 1] Sử dụng tone màu Slate & Emerald/Sky chuyên nghiệp,
+   font chữ Be Vietnam Pro sắc nét, thanh cuộn mượt mà.
+   ========================================================================= */
+:root {
+    --bg-app: #f1f5f9;
+    --bg-card: #ffffff;
+    --primary-dark: #0f172a;
+    --primary-slate: #1e293b;
+    --accent-green: #10b981;
+    --accent-green-dark: #059669;
+    --accent-blue: #0284c7;
+    --border-light: #e2e8f0;
+    --text-main: #0f172a;
+    --text-muted: #64748b;
+    --shadow-card: 0 4px 20px -2px rgba(15, 23, 42, 0.08), 0 2px 6px -1px rgba(15, 23, 42, 0.04);
+}
+
+* {
+    box-sizing: border-box;
+}
+
+/* Tùy chỉnh thanh cuộn gọn đẹp */
+::-webkit-scrollbar {
+    width: 7px;
+    height: 7px;
+}
+::-webkit-scrollbar-track {
+    background: #f1f5f9;
+    border-radius: 8px;
+}
+::-webkit-scrollbar-thumb {
+    background: #cbd5e1;
+    border-radius: 8px;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: #94a3b8;
+}
+
+body {
+    margin: 0;
+    padding: clamp(10px, 1.2vw, 18px);
+    height: 100vh;
+    display: flex;
+    align-items: stretch;
+    gap: clamp(12px, 1.5vw, 20px);
+    background-color: var(--bg-app);
+    color: var(--text-main);
+    overflow: hidden;
+}
+
+/* Khung bọc cây thư mục bên trái */
+.sidebar {
+    flex: 0 0 max-content;
+    min-width: 320px;
+    max-width: 44vw;
+    background: var(--bg-card);
+    padding: 16px 22px 20px 16px;
+    border-radius: 8px;
+    border: 1px solid var(--border-light);
+    box-shadow: var(--shadow-card);
+    height: 100%;
+    overflow-y: auto;
+    overflow-x: hidden;
+}
+
+/* =========================================================================
+   [MỚI THÊM - MỤC 1 & MỤC 2] CSS HEADER SIDEBAR & Ô TÌM KIẾM NHANH
+   ========================================================================= */
+.sidebar-header {
+    position: sticky;
+    top: -16px;
+    z-index: 30;
+    background: var(--bg-card);
+    padding-top: 4px;
+    padding-bottom: 12px;
+    margin-bottom: 10px;
+    border-bottom: 1px solid var(--border-light);
+}
+
+.brand-logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 12px;
+    background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-bottom: 10px;
+    box-shadow: 0 4px 12px rgba(15, 23, 42, 0.15);
+    transition: transform 0.2s ease;
+}
+.brand-logo:hover {
+    transform: translateY(-1px);
+}
+.brand-icon {
+    font-size: 22px;
+    background: rgba(16, 185, 129, 0.2);
+    border: 1px solid rgba(16, 185, 129, 0.4);
+    width: 38px;
+    height: 38px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.brand-text h1 {
+    margin: 0;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 0.6px;
+    color: #34d399;
+}
+.brand-text p {
+    margin: 2px 0 0 0;
+    font-size: 12px;
+    color: #cbd5e1;
+}
+
+/* Ô tìm kiếm nhanh */
+.search-box-wrapper {
+    position: relative;
+    width: 100%;
+    margin-bottom: 8px;
+}
+.search-icon {
+    position: absolute;
+    left: 11px;
+    top: 50%;
+    transform: translateY(-50%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--text-muted);
+    pointer-events: none;
+}
+#treeSearchInput {
+    width: 100%;
+    padding: 9px 32px 9px 34px;
+    font-family: inherit;
+    font-size: 13px;
+    border: 1.5px solid #cbd5e1;
+    border-radius: 8px;
+    background-color: #f8fafc;
+    color: var(--text-main);
+    transition: all 0.2s ease;
+}
+#treeSearchInput:focus {
+    background-color: #ffffff;
+    border-color: var(--accent-green);
+    box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.15);
+}
+.clear-search-btn {
+    display: none;
+    position: absolute;
+    right: 8px;
+    top: 50%;
+    transform: translateY(-50%);
+    border: none;
+    background: #e2e8f0;
+    color: #475569;
+    width: 20px;
+    height: 20px;
+    border-radius: 8px;
+    font-size: 14px;
+    line-height: 1;
+    cursor: pointer;
+}
+.clear-search-btn:hover {
+    background: #cbd5e1;
+}
+
+/* Dropdown gợi ý kết quả tìm kiếm */
+.search-results-dropdown {
+    display: none;
+    position: absolute;
+    top: calc(100% + 6px);
+    left: 0;
+    right: 0;
+    max-height: 360px;
+    overflow-y: auto;
+    background: #ffffff;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    box-shadow: 0 12px 28px rgba(15, 23, 42, 0.18);
+    z-index: 100;
+    padding: 6px;
+}
+.search-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 8px 10px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.15s ease;
+    border-bottom: 1px solid #f1f5f9;
+}
+.search-item:last-child {
+    border-bottom: none;
+}
+.search-item:hover {
+    background-color: #ecfdf5;
+}
+.s-badge {
+    font-size: 10px;
+    font-weight: 700;
+    background: #e0f2fe;
+    color: #0369a1;
+    padding: 4px 6px;
+    border-radius: 4px;
+    flex-shrink: 0;
+}
+.s-thumb {
+    width: 38px;
+    height: 38px;
+    object-fit: contain;
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    flex-shrink: 0;
+}
+.s-info {
+    min-width: 0;
+    flex: 1;
+}
+.s-title {
+    font-size: 13px;
+    font-weight: 600;
+    color: #0f172a;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+.s-count {
+    font-weight: 500;
+    font-size: 11px;
+    color: #059669;
+}
+.s-path {
+    font-size: 11px;
+    color: #64748b;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+.search-empty {
+    padding: 14px;
+    text-align: center;
+    font-size: 13px;
+    color: #64748b;
+}
+
+/* Nút tiện ích nhanh trên Sidebar */
+.sidebar-quick-actions {
+    display: flex;
+    gap: 8px;
+}
+.quick-btn {
+    flex: 1;
+    padding: 6px 10px;
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 600;
+    color: #334155;
+    background: #f1f5f9;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.15s ease;
+}
+.quick-btn:hover {
+    background: #e2e8f0;
+    color: #0f172a;
+}
+
+/* =========================================================================
+   2. CSS CÂY THƯ MỤC PHÂN CẤP HIỆN ĐẠI & ĐƯỜNG DẪN NHÁNH CÂY (TREE-LINE)
+   [NÂNG CẤP - MỤC 1] Phân biệt màu sắc theo từng cấp độ sâu của thư mục
+   ========================================================================= */
+ul {
+    list-style: none;
+    padding-left: 16px;
+    margin: 4px 0 4px 10px;
+    /* Đường kẻ dẫn hướng nhánh cây thư mục */
+    border-left: 1.5px dashed #cbd5e1;
+}
+
+summary, li a {
+    border: 1.5px solid #cbd5e1;
+    border-radius: 8px;
+    padding: 6px 12px;
+    margin: 5px 0;
+    width: fit-content;
+    max-width: 100%;
+    font-size: clamp(13px, 1.05vw, 14.5px);
+    font-weight: 500;
+    line-height: 1.35;
+    white-space: normal;
+    word-break: break-word;
+    cursor: pointer;
+    background-color: #f8fafc;
+    color: #1e293b;
+    outline: none;
+    box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
+    transition: transform 0.18s ease, opacity 0.18s ease, background-color 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease;
+    transform-origin: left center;
+}
+
+/* Cấp gốc: KHÍ CỤ ĐIỆN */
+.sidebar > details > summary {
+    background: linear-gradient(135deg, #059669 0%, #10b981 100%);
+    color: #ffffff;
+    border-color: #047857;
+    font-weight: 700;
+    font-size: 15px;
+    letter-spacing: 0.4px;
+    padding: 8px 16px;
+    box-shadow: 0 3px 10px rgba(16, 185, 129, 0.25);
+}
+
+/* Cấp 1: 5 Nhóm lớn (BỘ ĐIỀU KHIỂN TRUNG TÂM, KHÍ CỤ ĐÓNG CẮT, KHÍ CỤ ĐIỀU KHIỂN...) */
+.sidebar > details > ul > li > details > summary {
+    background-color: #1e293b;
+    color: #f8fafc;
+    border-color: #0f172a;
+    font-weight: 600;
+    padding: 7px 14px;
+}
+
+/* Cấp 2: 17 Danh mục thiết bị (PLC, HMI, MCB, Biến tần, Contactor, Servo...) */
+.sidebar > details > ul > li > details > ul > li > details > summary {
+    background-color: #ecfdf5;
+    color: #065f46;
+    border-color: #6ee7b7;
+    font-weight: 600;
+}
+
+/* Cấp 3: Các hãng sản xuất (ABB, Siemens, Mitsubishi, Omron, Schneider...) */
+.sidebar > details > ul > li > details > ul > li > details > ul > li > details > summary {
+    background-color: #f0f9ff;
+    color: #075985;
+    border-color: #7dd3fc;
+    font-weight: 600;
+}
+
+/* Nút bấm cuối cùng: Cấu tạo & Thông số kỹ thuật */
+li a {
+    display: inline-block;
+    color: #0f766e;
+    background-color: #f0fdfa;
+    border-color: #5eead4;
+    font-weight: 600;
+    font-size: 13px;
+    text-decoration: none;
+    padding: 5px 11px;
+}
+
+summary:hover, li a:hover {
+    background-color: #d1fae5 !important;
+    color: #065f46 !important;
+    border-color: #10b981 !important;
+    transform: translateX(2px);
+}
+
+/* Làm mờ các nhánh không chọn khi đang tập trung vào 1 mục */
+body.has-active summary,
+body.has-active li a {
+    opacity: 0.48;
+}
+
+/* Mục đang chọn: Rõ nét 100%, phóng to nhẹ, nổi bật */
+body.has-active summary.active-item,
+body.has-active li a.active-item {
+    opacity: 1;
+    transform: scale(1.05);
+    background: linear-gradient(135deg, #10b981 0%, #059669 100%) !important;
+    color: #ffffff !important;
+    border-color: #047857 !important;
+    font-weight: 700;
+    box-shadow: 0 4px 12px rgba(16, 185, 129, 0.3);
+}
+
+/* Các mục con nằm trong mục đang chọn cũng hiện rõ 100% */
+body.has-active details:has(> summary.active-item) summary,
+body.has-active details:has(> summary.active-item) li a {
+    opacity: 1;
+}
+
+/* =========================================================================
+   [MỚI THÊM - MỤC 3] CSS MÀN HÌNH TRANG CHỦ TỔNG QUAN (WELCOME DASHBOARD)
+   ========================================================================= */
+.welcome-dashboard {
+    flex: 1;
+    min-width: 0;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    overflow-y: auto;
+    padding-right: 4px;
+}
+
+.dashboard-hero {
+    background: linear-gradient(135deg, #0f172a 0%, #1e293b 60%, #064e3b 100%);
+    color: #ffffff;
+    padding: clamp(18px, 2.2vw, 28px);
+    border-radius: 8px;
+    box-shadow: var(--shadow-card);
+}
+.hero-badge {
+    display: inline-block;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.8px;
+    background: rgba(16, 185, 129, 0.2);
+    color: #34d399;
+    border: 1px solid rgba(52, 211, 153, 0.35);
+    padding: 4px 10px;
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+.dashboard-hero h2 {
+    margin: 0 0 8px 0;
+    font-size: clamp(20px, 2vw, 26px);
+    font-weight: 700;
+}
+.dashboard-hero p {
+    margin: 0;
+    font-size: 13.5px;
+    color: #cbd5e1;
+    max-width: 780px;
+    line-height: 1.5;
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+}
+.stat-card {
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    backdrop-filter: blur(8px);
+    padding: 12px 14px;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+}
+.stat-value {
+    font-size: clamp(20px, 2vw, 26px);
+    font-weight: 700;
+    color: #34d399;
+}
+.stat-label {
+    font-size: 12px;
+    color: #e2e8f0;
+    margin-top: 3px;
+}
+
+.dashboard-section-title {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    padding: 0 4px;
+}
+.dashboard-section-title span {
+    font-size: 14px;
+    font-weight: 700;
+    color: #1e293b;
+    letter-spacing: 0.4px;
+}
+.dashboard-section-title small {
+    font-size: 12px;
+    color: #64748b;
+}
+
+/* Lưới 3 cột thẻ hình ảnh danh mục thiết bị theo mẫu CADIVI */
+.category-cards-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    padding-bottom: 18px;
+}
+.cat-card {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 4px;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    cursor: pointer;
+    box-shadow: 0 2px 8px rgba(15, 23, 42, 0.06);
+    transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
+    overflow: hidden;
+}
+.cat-card:hover {
+    transform: translateY(-4px);
+    border-color: var(--accent-green);
+    box-shadow: 0 10px 24px rgba(15, 23, 42, 0.14);
+}
+.cat-img-box {
+    width: 100%;
+    height: 185px;
+    background: linear-gradient(180deg, #f8fafc 0%, #ffffff 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 16px;
+    overflow: hidden;
+}
+.cat-img-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    transition: transform 0.3s ease;
+}
+.cat-card:hover .cat-img-box img {
+    transform: scale(1.07);
+}
+.cat-title-bar {
+    background: #efefef;
+    padding: 13px 10px;
+    text-align: center;
+    border-top: 1px solid #e2e8f0;
+    min-height: 48px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 3px;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+.cat-title-bar h4 {
+    margin: 0;
+    font-size: 13px;
+    font-weight: 700;
+    color: #1e293b;
+    text-transform: uppercase;
+    letter-spacing: 0.3px;
+    line-height: 1.35;
+}
+.cat-subtitle {
+    font-size: 11.5px;
+    color: #64748b;
+    font-weight: 500;
+}
+.cat-card:hover .cat-title-bar {
+    background: #10b981;
+}
+.cat-card:hover .cat-title-bar h4 {
+    color: #ffffff;
+}
+.cat-card:hover .cat-subtitle {
+    color: #ecfdf5;
+}
+
+/* Thanh điều hướng lùi / Breadcrumb trên Dashboard */
+.dashboard-nav-bar {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background: #ffffff;
+    padding: 10px 16px;
+    border-radius: 8px;
+    border: 1px solid var(--border-light);
+    box-shadow: 0 1px 3px rgba(15, 23, 42, 0.05);
+    flex-wrap: wrap;
+}
+.dash-back-btn {
+    display: inline-flex;
+    align-items: center;
+    padding: 6px 13px;
+    font-family: inherit;
+    font-size: 12.5px;
+    font-weight: 600;
+    color: #1e293b;
+    background: #f8fafc;
+    border: 1.5px solid #cbd5e1;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: all 0.15s ease;
+}
+.dash-back-btn:hover {
+    background: #e2e8f0;
+    color: #059669;
+    border-color: #10b981;
+}
+.mini-back-btn {
+    padding: 4px 10px;
+    font-size: 12px;
+    background: #ecfdf5;
+    color: #059669;
+    border-color: #6ee7b7;
+}
+.mini-back-btn:hover {
+    background: #10b981;
+    color: #ffffff;
+    border-color: #059669;
+}
+.dash-breadcrumb {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 6px;
+    font-size: 13px;
+}
+.dash-crumb-link {
+    cursor: pointer;
+    padding: 3px 8px;
+    border-radius: 6px;
+    color: #059669;
+    font-weight: 600;
+    background: #ecfdf5;
+    transition: background 0.15s;
+}
+.dash-crumb-link:hover {
+    background: #d1fae5;
+}
+.dash-crumb-sep {
+    color: #94a3b8;
+    font-weight: bold;
+}
+.dash-crumb-current {
+    font-weight: 700;
+    color: #0f172a;
+    padding: 3px 6px;
+}
+
+/* =========================================================================
+   3. CSS KHUNG NỘI DUNG BÊN PHẢI, BREADCRUMB, SLIDER & THUMBNAIL STRIP
+   [NÂNG CẤP - MỤC 2 & MỤC 4]
+   ========================================================================= */
+.main-content {
+    flex: 1;
+    min-width: 0;
+    height: 100%;
+    display: none; 
+    flex-direction: column;
+    gap: 12px;
+}
+
+/* Thanh công cụ đầu trang: Breadcrumb + Nút chuyển chế độ */
+.content-toolbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    background: var(--bg-card);
+    padding: 10px 16px;
+    border-radius: 8px;
+    border: 1px solid var(--border-light);
+    box-shadow: var(--shadow-card);
+    flex-wrap: wrap;
+}
+.breadcrumb-bar {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 6px;
+    font-size: 13px;
+    color: #475569;
+}
+.bc-home {
+    cursor: pointer;
+    font-weight: 600;
+    color: #059669;
+    padding: 3px 8px;
+    border-radius: 8px;
+    background: #ecfdf5;
+    transition: background-color 0.15s;
+}
+.bc-home:hover {
+    background: #d1fae5;
+}
+.bc-sep {
+    color: #94a3b8;
+    font-weight: bold;
+}
+.bc-item {
+    cursor: pointer;
+    padding: 3px 8px;
+    border-radius: 6px;
+    color: #475569;
+    font-weight: 500;
+    transition: background-color 0.15s ease, color 0.15s ease;
+}
+.bc-item:hover {
+    background: #ecfdf5;
+    color: #059669;
+}
+.bc-current {
+    color: #0f172a;
+    font-weight: 700;
+}
+
+.view-mode-actions {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+.mode-btn {
+    font-family: inherit;
+    font-size: 12.5px;
+    font-weight: 600;
+    padding: 6px 12px;
+    border-radius: 8px;
+    border: 1.5px solid #cbd5e1;
+    background: #f8fafc;
+    color: #334155;
+    cursor: pointer;
+    transition: all 0.18s ease;
+}
+.mode-btn:hover {
+    border-color: #10b981;
+    color: #059669;
+}
+.mode-btn.active {
+    background: #10b981;
+    color: #ffffff;
+    border-color: #059669;
+    box-shadow: 0 2px 8px rgba(16, 185, 129, 0.25);
+}
+.zoom-trigger-btn {
+    background: #f0f9ff;
+    color: #0369a1;
+    border-color: #bae6fd;
+}
+.zoom-trigger-btn:hover {
+    background: #e0f2fe;
+    border-color: #0284c7;
+    color: #075985;
+}
+
+/* Khung trình chiếu ảnh chính */
+.banner-slider {
+    position: relative;
+    width: 100%;
+    flex: 1;
+    min-height: 200px;
+    background: radial-gradient(circle at center, #ffffff 0%, #f8fafc 100%);
+    border-radius: 8px;
+    border: 1px solid var(--border-light);
+    box-shadow: var(--shadow-card);
+    overflow: hidden;
+}
+
+.slide-image-title {
+    position: absolute;
+    top: 14px;
+    left: 14px;
+    z-index: 10;
+    background-color: rgba(15, 23, 42, 0.88);
+    backdrop-filter: blur(6px);
+    border: 1.5px solid #10b981;
+    border-radius: 8px;
+    padding: 6px 14px;
+    font-size: clamp(12.5px, 1.1vw, 15px);
+    font-weight: 700;
+    color: #ffffff;
+    box-shadow: 0 4px 12px rgba(15, 23, 42, 0.2);
+    pointer-events: none;
+    max-width: calc(100% - 140px);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    display: none;
+}
+
+/* Bộ đếm số thứ tự ảnh góc phải trên */
+.slide-counter {
+    position: absolute;
+    top: 14px;
+    right: 14px;
+    z-index: 10;
+    background-color: rgba(255, 255, 255, 0.92);
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    padding: 5px 12px;
+    font-size: 12px;
+    font-weight: 700;
+    color: #334155;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+    pointer-events: none;
+}
+
+.slide {
+    display: none;
+    width: 100%;
+    height: 100%;
+}
+
+.slide img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    padding: 24px 55px 32px 55px;
+    box-sizing: border-box;
+    cursor: zoom-in;
+    transition: transform 0.25s ease;
+}
+
+/* Hai nút bấm qua lại (< >) */
+.prev, .next {
+    cursor: pointer;
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 40px;
+    height: 40px;
+    background-color: rgba(15, 23, 42, 0.45);
+    color: white;
+    font-weight: bold;
+    font-size: 18px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    user-select: none;
+    transition: all 0.2s ease;
+    z-index: 12;
+}
+.prev { left: 14px; }
+.next { right: 14px; }
+.prev:hover, .next:hover {
+    background-color: #10b981;
+    transform: translateY(-50%) scale(1.08);
+}
+
+/* Các dấu chấm bên dưới ảnh */
+.dots-container {
+    position: absolute;
+    bottom: 10px;
+    width: 100%;
+    text-align: center;
+    z-index: 10;
+}
+.dot {
+    cursor: pointer;
+    height: 7px;
+    width: 7px;
+    margin: 0 3px;
+    background-color: #cbd5e1;
+    border-radius: 4px;
+    display: inline-block;
+    transition: all 0.3s ease;
+}
+.dot.active {
+    width: 22px;
+    background-color: #10b981; 
+}
+
+/* [MỚI THÊM - MỤC 4] Dải ảnh thu nhỏ (Thumbnail Strip) */
+.thumbnail-strip-wrapper {
+    background: var(--bg-card);
+    border: 1px solid var(--border-light);
+    border-radius: 8px;
+    padding: 8px 10px;
+    box-shadow: var(--shadow-card);
+    flex-shrink: 0;
+}
+.thumbnail-strip {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    overflow-x: auto;
+    padding-bottom: 4px;
+}
+.thumb-item {
+    flex: 0 0 88px;
+    height: 64px;
+    border: 1.5px solid #e2e8f0;
+    border-radius: 8px;
+    background: #f8fafc;
+    padding: 4px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    cursor: pointer;
+    transition: all 0.18s ease;
+    overflow: hidden;
+}
+.thumb-item:hover {
+    border-color: #6ee7b7;
+    background: #ffffff;
+    transform: translateY(-1px);
+}
+.thumb-item.active {
+    border-color: #10b981;
+    background: #ecfdf5;
+    box-shadow: 0 0 0 2px rgba(16, 185, 129, 0.2);
+}
+.thumb-item img {
+    width: 100%;
+    height: 38px;
+    object-fit: contain;
+}
+.thumb-label {
+    font-size: 10px;
+    font-weight: 600;
+    color: #334155;
+    width: 100%;
+    text-align: center;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+.thumb-item.active .thumb-label {
+    color: #047857;
+    font-weight: 700;
+}
+
+/* =========================================================================
+   4. CSS KHUNG BẢNG THÔNG SỐ KỸ THUẬT
+   ========================================================================= */
+.spec-box {
+    background: var(--bg-card);
+    padding: 14px 16px;
+    border-radius: 8px;
+    border: 1px solid var(--border-light);
+    box-shadow: var(--shadow-card);
+    max-height: 38%;
+    overflow-y: auto;
+    display: none;
+}
+.spec-box-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 10px;
+    padding-bottom: 8px;
+    border-bottom: 2px solid #10b981;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+#specHeaderTitle {
+    font-size: 14px;
+    font-weight: 700;
+    color: #0f172a;
+}
+.spec-hint {
+    font-size: 11.5px;
+    color: #64748b;
+}
+
+table {
+    border-collapse: collapse;
+    width: 100%;
+    border-radius: 8px;
+    overflow: hidden;
+}
+th, td {
+    border: 1px solid #e2e8f0;
+    padding: 9px 14px;
+    font-size: clamp(13px, 1.05vw, 14.5px);
+    text-align: left;
+    line-height: 1.45;
+}
+th { 
+    background-color: #0f172a;
+    color: #ffffff;
+    font-weight: 600;
+    width: 34%;
+}
+tr:nth-child(even) td {
+    background-color: #f8fafc;
+}
+tr:hover td {
+    background-color: #ecfdf5;
+}
+td:first-child {
+    font-weight: 600;
+    color: #1e293b;
+}
+
+/* =========================================================================
+   [MỚI THÊM - MỤC 4] CSS MODAL PHÓNG TO ẢNH (LIGHTBOX ZOOM)
+   ========================================================================= */
+.zoom-modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(15, 23, 42, 0.88);
+    backdrop-filter: blur(6px);
+    z-index: 9999;
+    flex-direction: column;
+}
+.zoom-modal-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 24px;
+    background: rgba(15, 23, 42, 0.95);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+    color: white;
+}
+.zoom-modal-title {
+    font-size: 15px;
+    font-weight: 700;
+    color: #34d399;
+}
+.zoom-controls {
+    display: flex;
+    gap: 8px;
+}
+.zoom-controls button {
+    font-family: inherit;
+    font-size: 12.5px;
+    font-weight: 600;
+    padding: 6px 12px;
+    border-radius: 8px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    background: rgba(255, 255, 255, 0.1);
+    color: white;
+    cursor: pointer;
+}
+.zoom-controls button:hover {
+    background: rgba(255, 255, 255, 0.22);
+}
+.zoom-close-btn {
+    background: #ef4444 !important;
+    border-color: #dc2626 !important;
+}
+.zoom-modal-body {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: auto;
+    padding: 24px;
+}
+#zoomModalImg {
+    max-width: 88vw;
+    max-height: 82vh;
+    object-fit: contain;
+    background: white;
+    padding: 16px;
+    border-radius: 8px;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+    transition: transform 0.15s ease;
+}
+
+/* =========================================================================
+   5. RESPONSIVE TỰ ĐỘNG FIT MÀN HÌNH NHỎ / ĐIỆN THOẠI / TABLET
+   ========================================================================= */
+@media (max-width: 900px) {
+    body {
+        flex-direction: column;
+        height: auto;
+        min-height: 100vh;
+        overflow: auto;
+        padding: 10px;
+        gap: 14px;
+    }
+    .sidebar {
+        flex: none;
+        width: 100%;
+        max-width: 100%;
+        height: auto;
+        max-height: 48vh;
+    }
+    .welcome-dashboard,
+    .main-content {
+        width: 100%;
+        height: auto;
+    }
+    .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .banner-slider {
+        flex: none;
+        height: clamp(240px, 42vh, 360px);
+    }
+    .spec-box {
+        max-height: none;
+    }
+}
+
+/* =========================================================================
+   6. STYLE KHUNG 3D & NÚT CHUYỂN CHẾ ĐỘ 3D/2D
+   ========================================================================= */
+#dashboardSectionHeader {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+.dash-title-left {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+.dash-view-switch {
+    display: inline-flex;
+    align-items: center;
+    background: #e2e8f0;
+    padding: 3px;
+    border-radius: 10px;
+    gap: 4px;
+}
+.dash-view-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    border: none;
+    background: transparent;
+    color: #475569;
+    font-family: inherit;
+    font-size: 12.5px;
+    font-weight: 600;
+    padding: 6px 12px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.18s ease;
+}
+.dash-view-btn:hover {
+    color: #0f172a;
+}
+.dash-view-btn.active {
+    background: #0f766e;
+    color: #ffffff;
+    box-shadow: 0 2px 6px rgba(15, 118, 110, 0.28);
+}
+
+.plc3d-wrapper {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    height: clamp(460px, 64vh, 660px);
+    background: radial-gradient(circle at 50% 35%, #f8fafc 0%, #e2e8f0 100%);
+    border: 1px solid #cbd5e1;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 10px 28px rgba(15, 23, 42, 0.08);
+}
+.plc3d-canvas-host {
+    flex: 1;
+    width: 100%;
+    height: 100%;
+    min-height: 0;
+    cursor: grab;
+}
+.plc3d-canvas-host:active {
+    cursor: grabbing;
+}
+.plc3d-canvas-host.hovering-part {
+    cursor: pointer;
+}
+
+.plc3d-toolbar {
+    position: absolute;
+    top: 12px;
+    left: 14px;
+    right: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    pointer-events: none;
+    z-index: 5;
+}
+.plc3d-badge-info {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: rgba(15, 23, 42, 0.82);
+    color: #f8fafc;
+    font-size: 12px;
+    font-weight: 600;
+    padding: 6px 12px;
+    border-radius: 999px;
+    pointer-events: auto;
+}
+.plc3d-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #10b981;
+    box-shadow: 0 0 8px #10b981;
+}
+.plc3d-actions {
+    display: inline-flex;
+    gap: 8px;
+    pointer-events: auto;
+}
+.plc3d-ctrl-btn {
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 600;
+    padding: 6px 12px;
+    border-radius: 8px;
+    border: 1px solid #cbd5e1;
+    background: rgba(255, 255, 255, 0.92);
+    color: #1e293b;
+    cursor: pointer;
+    box-shadow: 0 2px 6px rgba(15, 23, 42, 0.08);
+    transition: all 0.16s ease;
+}
+.plc3d-ctrl-btn:hover {
+    background: #ffffff;
+    border-color: #0f766e;
+    color: #0f766e;
+}
+.plc3d-ctrl-btn.active {
+    background: #0f766e;
+    border-color: #0f766e;
+    color: #ffffff;
+}
+.plc3d-icon-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 34px;
+    height: 34px;
+    padding: 0;
+    border-radius: 10px;
+}
+
+.plc3d-loader {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    background: rgba(241, 245, 249, 0.92);
+    z-index: 10;
+    transition: opacity 0.25s ease;
+}
+.plc3d-loader.hidden {
+    opacity: 0;
+    pointer-events: none;
+}
+.plc3d-spinner {
+    width: 36px;
+    height: 36px;
+    border: 3.5px solid #cbd5e1;
+    border-top-color: #0f766e;
+    border-radius: 50%;
+    animation: plc3dSpin 0.8s linear infinite;
+}
+@keyframes plc3dSpin {
+    to { transform: rotate(360deg); }
+}
+.plc3d-loader-text {
+    font-size: 13px;
+    font-weight: 600;
+    color: #334155;
+}
+
+.plc3d-tooltip {
+    position: absolute;
+    top: 0;
+    left: 0;
+    pointer-events: none;
+    background: rgba(15, 23, 42, 0.94);
+    color: #ffffff;
+    padding: 8px 12px;
+    border-radius: 10px;
+    border-left: 3.5px solid #10b981;
+    box-shadow: 0 10px 24px rgba(15, 23, 42, 0.25);
+    z-index: 15;
+    opacity: 0;
+    transform: translate3d(-9999px, -9999px, 0);
+    transition: opacity 0.12s ease;
+    white-space: nowrap;
+}
+.plc3d-tooltip.visible {
+    opacity: 1;
+}
+.plc3d-tooltip-title {
+    font-size: 13px;
+    font-weight: 700;
+    color: #ffffff;
+}
+.plc3d-tooltip-sub {
+    font-size: 11px;
+    color: #6ee7b7;
+    margin-top: 2px;
+}
+
+.plc3d-footer-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 8px;
+    padding: 8px 14px;
+    background: rgba(255, 255, 255, 0.92);
+    border-top: 1px solid #e2e8f0;
+    font-size: 12px;
+    color: #475569;
+    z-index: 5;
+}
+.plc3d-link-2d {
+    border: none;
+    background: transparent;
+    color: #0f766e;
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 700;
+    cursor: pointer;
+    padding: 2px 4px;
+}
+.plc3d-link-2d:hover {
+    text-decoration: underline;
+}

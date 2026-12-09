@@ -19,25 +19,36 @@
         <!-- Thẻ Open Graph hiển thị đẹp khi chia sẻ link qua Facebook, Zalo, Teams -->
         <meta property="og:type" content="website">
         <meta property="og:locale" content="vi_VN">
+        <!-- [ĐÃ SỬA SEO] Bổ sung og:url và đổi og:image sang đường dẫn tuyệt đối đầy đủ -->
+        <meta property="og:url" content="https://lehoangminhtriet05.github.io/Web_KhiCuDien/">
         <meta property="og:title" content="Thư Viện Khí Cụ Điện & Thiết Bị Tự Động Hóa Công Nghiệp">
         <meta property="og:description" content="Tra cứu trực quan hơn 400 dòng sản phẩm và 7.960 hình ảnh kèm bảng thông số kỹ thuật chi tiết các thiết bị điện công nghiệp & tự động hóa.">
-        <meta property="og:image" content="Picture/PLC/Siemens/S7-1200/CPU (1211C, 1212C, 1214C, 1215C...)/3RK7243-2AA30-0XB0.jpg">
+        <meta property="og:image" content="https://lehoangminhtriet05.github.io/Web_KhiCuDien/Picture/PLC/Siemens/S7-1200/CPU%20(1211C,%201212C,%201214C,%201215C...)/3RK7243-2AA30-0XB0.jpg">
 
         <!-- Dữ liệu có cấu trúc Schema.org giúp Google nhận diện Cổng tra cứu Kỹ thuật -->
+        <!-- [ĐÃ SỬA SEO] Bổ sung thuộc tính url khớp với canonical -->
         <script type="application/ld+json">
         {
             "@context": "https://schema.org",
             "@type": "WebSite",
             "name": "Thư Viện Khí Cụ Điện & Thiết Bị Tự Động Hóa Công Nghiệp",
+            "url": "https://lehoangminhtriet05.github.io/Web_KhiCuDien/",
             "description": "Cổng tra cứu hình ảnh cấu tạo và thông số kỹ thuật chi tiết các thiết bị điện công nghiệp: PLC, HMI, Biến tần, Servo, MCB, MCCB, RCCB, RCBO, Contactor, Relay, Timer, Cảm biến, Encoder.",
             "inLanguage": "vi-VN"
         }
         </script>
 
-        <!-- [MỚI THÊM - MỤC 1] Tích hợp Font chữ hiện đại Be Vietnam Pro giúp giao diện và bảng thông số sắc nét -->
-        <link rel="preconnect" href="https://fonts.googleapis.com">
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-        <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap" rel="stylesheet">
+        <!-- Importmap nạp thư viện Three.js (ES Module) từ CDN -->
+        <script type="importmap">
+        {
+            "imports": {
+                "three": "https://cdn.jsdelivr.net/npm/three@0.168.0/build/three.module.js",
+                "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.168.0/examples/jsm/"
+            }
+        }
+        </script>
+
+        <link rel="stylesheet" href="style.css">
     </head>
     <body>
         <div class="sidebar">
@@ -46,9 +57,10 @@
                  ========================================================================= -->
             <div class="sidebar-header">
                 <div class="brand-logo" onclick="resetToRootDashboard(); showWelcomeDashboard();" title="Quay về Trang chủ Tổng quan">
+                    <!-- [ĐÃ SỬA SEO] Đổi thẻ H1 sang từ khóa tiếng Việt chính -->
                     <div class="brand-text">
-                        <h1>INDUSTRIAL CATALOG</h1>
-                        <p>Khí Cụ Điện & Tự Động Hóa</p>
+                        <h1>THƯ VIỆN KHÍ CỤ ĐIỆN</h1>
+                        <p>Thiết Bị Tự Động Hóa Công Nghiệp</p>
                     </div>
                 </div>
 
@@ -4381,6 +4393,137 @@
                         <ul>
                             <li>
                                 <details>
+                                    <summary>Đèn báo</summary>
+                                    <ul>
+                                        <!-- ABB -->
+                                        <li>
+                                            <details>
+                                                <summary>ABB</summary>
+                                                <ul>
+                                                    <li>
+                                                        <details>
+                                                            <summary>CL-100 Series</summary>
+                                                            <ul>
+                                                                <li><a onclick="show_info('DENBAO_ABB_CL-100 Series', 'cautao')">Cấu tạo</a></li>
+                                                                <li><a onclick="show_info('DENBAO_ABB_CL-100 Series', 'thongso')">Thông số kỹ thuật</a></li>
+                                                            </ul>
+                                                        </details>
+                                                    </li>
+                                                    <li>
+                                                        <details>
+                                                            <summary>CL-5xx Series</summary>
+                                                            <ul>
+                                                                <li><a onclick="show_info('DENBAO_ABB_CL-5xx Series', 'cautao')">Cấu tạo</a></li>
+                                                                <li><a onclick="show_info('DENBAO_ABB_CL-5xx Series', 'thongso')">Thông số kỹ thuật</a></li>
+                                                            </ul>
+                                                        </details>
+                                                    </li>
+                                                </ul>
+                                            </details>
+                                        </li>
+                                        <!-- Hanyoung -->
+                                        <li>
+                                            <details>
+                                                <summary>Hanyoung</summary>
+                                                <ul>
+                                                    <li>
+                                                        <details>
+                                                            <summary>Buzzer Series</summary>
+                                                            <ul>
+                                                                <li><a onclick="show_info('DENBAO_HANYOUNG_Buzzer Series', 'cautao')">Cấu tạo</a></li>
+                                                                <li><a onclick="show_info('DENBAO_HANYOUNG_Buzzer Series', 'thongso')">Thông số kỹ thuật</a></li>
+                                                            </ul>
+                                                        </details>
+                                                    </li>
+                                                    <li>
+                                                        <details>
+                                                            <summary>CRP Series (Ø25, Ø30)</summary>
+                                                            <ul>
+                                                                <li><a onclick="show_info('DENBAO_HANYOUNG_CRP Series (Ø25, Ø30)', 'cautao')">Cấu tạo</a></li>
+                                                                <li><a onclick="show_info('DENBAO_HANYOUNG_CRP Series (Ø25, Ø30)', 'thongso')">Thông số kỹ thuật</a></li>
+                                                            </ul>
+                                                        </details>
+                                                    </li>
+                                                    <li>
+                                                        <details>
+                                                            <summary>HY Series</summary>
+                                                            <ul>
+                                                                <li><a onclick="show_info('DENBAO_HANYOUNG_HY Series', 'cautao')">Cấu tạo</a></li>
+                                                                <li><a onclick="show_info('DENBAO_HANYOUNG_HY Series', 'thongso')">Thông số kỹ thuật</a></li>
+                                                            </ul>
+                                                        </details>
+                                                    </li>
+                                                    <li>
+                                                        <details>
+                                                            <summary>MRP Series (Ø22, Ø25)</summary>
+                                                            <ul>
+                                                                <li><a onclick="show_info('DENBAO_HANYOUNG_MRP Series (Ø22, Ø25)', 'cautao')">Cấu tạo</a></li>
+                                                                <li><a onclick="show_info('DENBAO_HANYOUNG_MRP Series (Ø22, Ø25)', 'thongso')">Thông số kỹ thuật</a></li>
+                                                            </ul>
+                                                        </details>
+                                                    </li>
+                                                </ul>
+                                            </details>
+                                        </li>
+                                        <!-- IDEC -->
+                                        <li>
+                                            <details>
+                                                <summary>IDEC</summary>
+                                                <ul>
+                                                    <li>
+                                                        <details>
+                                                            <summary>A6 Series (Ø16)</summary>
+                                                            <ul>
+                                                                <li><a onclick="show_info('DENBAO_IDEC_A6 Series (Ø16)', 'cautao')">Cấu tạo</a></li>
+                                                                <li><a onclick="show_info('DENBAO_IDEC_A6 Series (Ø16)', 'thongso')">Thông số kỹ thuật</a></li>
+                                                            </ul>
+                                                        </details>
+                                                    </li>
+                                                    <li>
+                                                        <details>
+                                                            <summary>YW Series (Ø22)</summary>
+                                                            <ul>
+                                                                <li><a onclick="show_info('DENBAO_IDEC_YW Series (Ø22)', 'cautao')">Cấu tạo</a></li>
+                                                                <li><a onclick="show_info('DENBAO_IDEC_YW Series (Ø22)', 'thongso')">Thông số kỹ thuật</a></li>
+                                                            </ul>
+                                                        </details>
+                                                    </li>
+                                                </ul>
+                                            </details>
+                                        </li>
+                                        <!-- Schneider -->
+                                        <li>
+                                            <details>
+                                                <summary>Schneider</summary>
+                                                <ul>
+                                                    <li>
+                                                        <details>
+                                                            <summary>XA2 Series (Ø22)</summary>
+                                                            <ul>
+                                                                <li><a onclick="show_info('DENBAO_SCHNEIDER_XA2 Series (Ø22)', 'cautao')">Cấu tạo</a></li>
+                                                                <li><a onclick="show_info('DENBAO_SCHNEIDER_XA2 Series (Ø22)', 'thongso')">Thông số kỹ thuật</a></li>
+                                                            </ul>
+                                                        </details>
+                                                    </li>
+                                                    <li>
+                                                        <details>
+                                                            <summary>XB7 Series (Ø22)</summary>
+                                                            <ul>
+                                                                <li><a onclick="show_info('DENBAO_SCHNEIDER_XB7 Series (Ø22)', 'cautao')">Cấu tạo</a></li>
+                                                                <li><a onclick="show_info('DENBAO_SCHNEIDER_XB7 Series (Ø22)', 'thongso')">Thông số kỹ thuật</a></li>
+                                                            </ul>
+                                                        </details>
+                                                    </li>
+                                                </ul>
+                                            </details>
+                                        </li>
+                                    </ul>
+                                </details>
+                            </li>
+                        </ul>
+                        <ul>
+                            <li>
+                                <details>
                                     <summary>Cảm biến</summary>
                                     <ul>
                                         <li>
@@ -4595,8 +4738,8 @@
                                                                     <details>
                                                                                     <summary>IE Series</summary>
                                                                                     <ul>
-                                                                                        <li><a onclick="show_info('TIEMCAN_IFM_1', 'cautao')">Cấu tạo</a></li>
-                                                                                        <li><a onclick="show_info('TIEMCAN_IFM_1', 'thongso')">Thông số kỹ thuật</a></li>
+                                                                                        <li><a onclick="show_info('TIEMCAN_IFM_IE_Series', 'cautao')">Cấu tạo</a></li>
+                                                                                        <li><a onclick="show_info('TIEMCAN_IFM_IE_Series', 'thongso')">Thông số kỹ thuật</a></li>
                                                                                     </ul>
                                                                     </details>
                                                                 </li>
@@ -4604,8 +4747,8 @@
                                                                     <details>
                                                                                     <summary>IG Series</summary>
                                                                                     <ul>
-                                                                                        <li><a onclick="show_info('TIEMCAN_IFM_2', 'cautao')">Cấu tạo</a></li>
-                                                                                        <li><a onclick="show_info('TIEMCAN_IFM_2', 'thongso')">Thông số kỹ thuật</a></li>
+                                                                                        <li><a onclick="show_info('TIEMCAN_IFM_IG Series', 'cautao')">Cấu tạo</a></li>
+                                                                                        <li><a onclick="show_info('TIEMCAN_IFM_IG Series', 'thongso')">Thông số kỹ thuật</a></li>
                                                                                     </ul>
                                                                     </details>
                                                                 </li>
@@ -4613,8 +4756,8 @@
                                                                     <details>
                                                                                     <summary>II Series</summary>
                                                                                     <ul>
-                                                                                        <li><a onclick="show_info('TIEMCAN_IFM_3', 'cautao')">Cấu tạo</a></li>
-                                                                                        <li><a onclick="show_info('TIEMCAN_IFM_3', 'thongso')">Thông số kỹ thuật</a></li>
+                                                                                        <li><a onclick="show_info('TIEMCAN_IFM_II Series', 'cautao')">Cấu tạo</a></li>
+                                                                                        <li><a onclick="show_info('TIEMCAN_IFM_II Series', 'thongso')">Thông số kỹ thuật</a></li>
                                                                                     
                                                                     </details>
                                                                 </li>
@@ -4622,8 +4765,8 @@
                                                                     <details>
                                                                             <summary>IM Series</summary>
                                                                             <ul>
-                                                                                <li><a onclick="show_info('TIEMCAN_IFM_4', 'cautao')">Cấu tạo</a></li>
-                                                                                <li><a onclick="show_info('TIEMCAN_IFM_4', 'thongso')">Thông số kỹ thuật</a></li>
+                                                                                <li><a onclick="show_info('TIEMCAN_IFM_IM Series', 'cautao')">Cấu tạo</a></li>
+                                                                                <li><a onclick="show_info('TIEMCAN_IFM_IM Series', 'thongso')">Thông số kỹ thuật</a></li>
                                                                             </ul>
                                                                     </details>
                                                                 </li>
@@ -4646,8 +4789,8 @@
                                                                     <details>
                                                                         <summary>FD Series</summary>
                                                                         <ul>
-                                                                            <li><a onclick="show_info('LUULUONG_KEYENCE_1', 'cautao')">Cấu tạo</a></li>
-                                                                            <li><a onclick="show_info('LUULUONG_KEYENCE_1', 'thongso')">Thông số kỹ thuật</a></li>
+                                                                            <li><a onclick="show_info('LUULUONG_KEYENCE_FD Series', 'cautao')">Cấu tạo</a></li>
+                                                                            <li><a onclick="show_info('LUULUONG_KEYENCE_FD Series', 'thongso')">Thông số kỹ thuật</a></li>
                                                                         </ul>
                                                                     </details>
                                                                 </li>
@@ -4655,8 +4798,8 @@
                                                                     <details>
                                                                         <summary>FD-H Series</summary>
                                                                         <ul>
-                                                                            <li><a onclick="show_info('LUULUONG_KEYENCE_2', 'cautao')">Cấu tạo</a></li>
-                                                                            <li><a onclick="show_info('LUULUONG_KEYENCE_2', 'thongso')">Thông số kỹ thuật</a></li>
+                                                                            <li><a onclick="show_info('LUULUONG_KEYENCE_FD-H Series', 'cautao')">Cấu tạo</a></li>
+                                                                            <li><a onclick="show_info('LUULUONG_KEYENCE_FD-H Series', 'thongso')">Thông số kỹ thuật</a></li>
                                                                         </ul>
                                                                     </details>
                                                                 </li>
@@ -4672,8 +4815,8 @@
                                                                     <details>
                                                                         <summary>PFM Series</summary>
                                                                         <ul>
-                                                                            <li><a onclick="show_info('LUULUONG_SMC_1', 'cautao')">Cấu tạo</a></li>
-                                                                            <li><a onclick="show_info('LUULUONG_SMC_1', 'thongso')">Thông số kỹ thuật</a></li>
+                                                                            <li><a onclick="show_info('LUULUONG_SMC_PFM Series', 'cautao')">Cấu tạo</a></li>
+                                                                            <li><a onclick="show_info('LUULUONG_SMC_PFM Series', 'thongso')">Thông số kỹ thuật</a></li>
                                                                         </ul>
                                                                     </details>
                                                                 </li>
@@ -4700,8 +4843,8 @@
                                                                                 <details>
                                                                                     <summary>E40S</summary>
                                                                                     <ul>
-                                                                                        <li><a onclick="show_info('ENCODER_AUTONICS_1', 'cautao')">Cấu tạo</a></li>
-                                                                                        <li><a onclick="show_info('ENCODER_AUTONICS_1', 'thongso')">Thông số kỹ thuật</a></li>
+                                                                                        <li><a onclick="show_info('ENCODER_AUTONICS_E40 Series - E40S', 'cautao')">Cấu tạo</a></li>
+                                                                                        <li><a onclick="show_info('ENCODER_AUTONICS_E40 Series - E40S', 'thongso')">Thông số kỹ thuật</a></li>
                                                                                     </ul>
                                                                                 </details>
                                                                             </li>
@@ -4709,8 +4852,8 @@
                                                                                 <details>
                                                                                     <summary>E40H - E40HB</summary>
                                                                                     <ul>
-                                                                                        <li><a onclick="show_info('ENCODER_AUTONICS_2', 'cautao')">Cấu tạo</a></li>
-                                                                                        <li><a onclick="show_info('ENCODER_AUTONICS_2', 'thongso')">Thông số kỹ thuật</a></li>
+                                                                                        <li><a onclick="show_info('ENCODER_AUTONICS_E40 Series - E40H - E40HB', 'cautao')">Cấu tạo</a></li>
+                                                                                        <li><a onclick="show_info('ENCODER_AUTONICS_E40 Series - E40H - E40HB', 'thongso')">Thông số kỹ thuật</a></li>
                                                                                     </ul>
                                                                                 </details>
                                                                             </li>
@@ -4725,8 +4868,8 @@
                                                                                 <details>
                                                                                     <summary>E50S</summary>
                                                                                     <ul>
-                                                                                        <li><a onclick="show_info('ENCODER_AUTONICS_3', 'cautao')">Cấu tạo</a></li>
-                                                                                        <li><a onclick="show_info('ENCODER_AUTONICS_3', 'thongso')">Thông số kỹ thuật</a></li>
+                                                                                        <li><a onclick="show_info('ENCODER_AUTONICS_E50 Series (Phi 50mm) - E50S (Incremental)', 'cautao')">Cấu tạo</a></li>
+                                                                                        <li><a onclick="show_info('ENCODER_AUTONICS_E50 Series (Phi 50mm) - E50S (Incremental)', 'thongso')">Thông số kỹ thuật</a></li>
                                                                                     </ul>
                                                                                 </details>
                                                                             </li>
@@ -4734,8 +4877,8 @@
                                                                                 <details>
                                                                                     <summary>EP50S</summary>
                                                                                     <ul>
-                                                                                        <li><a onclick="show_info('ENCODER_AUTONICS_4', 'cautao')">Cấu tạo</a></li>
-                                                                                        <li><a onclick="show_info('ENCODER_AUTONICS_4', 'thongso')">Thông số kỹ thuật</a></li>
+                                                                                        <li><a onclick="show_info('ENCODER_AUTONICS_E50 Series (Phi 50mm) - EP50S (Absolute)', 'cautao')">Cấu tạo</a></li>
+                                                                                        <li><a onclick="show_info('ENCODER_AUTONICS_E50 Series (Phi 50mm) - EP50S (Absolute)', 'thongso')">Thông số kỹ thuật</a></li>
                                                                                     </ul>
                                                                                 </details>
                                                                             </li>
@@ -4746,8 +4889,8 @@
                                                                     <details>
                                                                         <summary>E58 - E68 Series</summary>
                                                                         <ul>
-                                                                            <li><a onclick="show_info('ENCODER_AUTONICS_5', 'cautao')">Cấu tạo</a></li>
-                                                                            <li><a onclick="show_info('ENCODER_AUTONICS_5', 'thongso')">Thông số kỹ thuật</a></li>
+                                                                            <li><a onclick="show_info('ENCODER_AUTONICS_E58 - E68 Series (Heavy Duty)', 'cautao')">Cấu tạo</a></li>
+                                                                            <li><a onclick="show_info('ENCODER_AUTONICS_E58 - E68 Series (Heavy Duty)', 'thongso')">Thông số kỹ thuật</a></li>
                                                                         </ul>
                                                                     </details>
                                                                 </li>
@@ -4755,8 +4898,8 @@
                                                                     <details>
                                                                         <summary>ENC Series</summary>
                                                                         <ul>
-                                                                            <li><a onclick="show_info('ENCODER_AUTONICS_6', 'cautao')">Cấu tạo</a></li>
-                                                                            <li><a onclick="show_info('ENCODER_AUTONICS_6', 'thongso')">Thông số kỹ thuật</a></li>
+                                                                            <li><a onclick="show_info('ENCODER_AUTONICS_ENC Series', 'cautao')">Cấu tạo</a></li>
+                                                                            <li><a onclick="show_info('ENCODER_AUTONICS_ENC Series', 'thongso')">Thông số kỹ thuật</a></li>
                                                                         </ul>
                                                                     </details>
                                                                 </li>
@@ -4764,8 +4907,8 @@
                                                                     <details>
                                                                         <summary>ENP - ENH Series</summary>
                                                                         <ul>
-                                                                            <li><a onclick="show_info('ENCODER_AUTONICS_7', 'cautao')">Cấu tạo</a></li>
-                                                                            <li><a onclick="show_info('ENCODER_AUTONICS_7', 'thongso')">Thông số kỹ thuật</a></li>
+                                                                            <li><a onclick="show_info('ENCODER_AUTONICS_ENP - ENH Series', 'cautao')">Cấu tạo</a></li>
+                                                                            <li><a onclick="show_info('ENCODER_AUTONICS_ENP - ENH Series', 'thongso')">Thông số kỹ thuật</a></li>
                                                                         </ul>
                                                                     </details>
                                                                 </li>
@@ -4785,8 +4928,8 @@
                                                                                 <details>
                                                                                     <summary>HE40H - HE40HB</summary>
                                                                                     <ul>
-                                                                                        <li><a onclick="show_info('ENCODER_HANYOUNG_1', 'cautao')">Cấu tạo</a></li>
-                                                                                        <li><a onclick="show_info('ENCODER_HANYOUNG_1', 'thongso')">Thông số kỹ thuật</a></li>
+                                                                                        <li><a onclick="show_info('ENCODER_HANYOUNG_HE40 Series', 'cautao')">Cấu tạo</a></li>
+                                                                                        <li><a onclick="show_info('ENCODER_HANYOUNG_HE40 Series', 'thongso')">Thông số kỹ thuật</a></li>
                                                                                     </ul>
                                                                                 </details>
                                                                             </li>
@@ -4797,8 +4940,8 @@
                                                                     <details>
                                                                         <summary>HE50B Series</summary>
                                                                         <ul>
-                                                                            <li><a onclick="show_info('ENCODER_HANYOUNG_2', 'cautao')">Cấu tạo</a></li>
-                                                                            <li><a onclick="show_info('ENCODER_HANYOUNG_2', 'thongso')">Thông số kỹ thuật</a></li>
+                                                                            <li><a onclick="show_info('ENCODER_HANYOUNG_HE50B Series', 'cautao')">Cấu tạo</a></li>
+                                                                            <li><a onclick="show_info('ENCODER_HANYOUNG_HE50B Series', 'thongso')">Thông số kỹ thuật</a></li>
                                                                         </ul>
                                                                     </details>
                                                                 </li>
@@ -4810,8 +4953,8 @@
                                                                                 <details>
                                                                                     <summary>PSC-M (Don Vi Met)</summary>
                                                                                     <ul>
-                                                                                        <li><a onclick="show_info('ENCODER_HANYOUNG_3', 'cautao')">Cấu tạo</a></li>
-                                                                                        <li><a onclick="show_info('ENCODER_HANYOUNG_3', 'thongso')">Thông số kỹ thuật</a></li>
+                                                                                        <li><a onclick="show_info('ENCODER_HANYOUNG_PSC Series - PSC-M (Don Vi Met)', 'cautao')">Cấu tạo</a></li>
+                                                                                        <li><a onclick="show_info('ENCODER_HANYOUNG_PSC Series - PSC-M (Don Vi Met)', 'thongso')">Thông số kỹ thuật</a></li>
                                                                                     </ul>
                                                                                 </details>
                                                                             </li>
@@ -4819,8 +4962,8 @@
                                                                                 <details>
                                                                                     <summary>PSC-Y (Don Vi Yard)</summary>
                                                                                     <ul>
-                                                                                        <li><a onclick="show_info('ENCODER_HANYOUNG_4', 'cautao')">Cấu tạo</a></li>
-                                                                                        <li><a onclick="show_info('ENCODER_HANYOUNG_4', 'thongso')">Thông số kỹ thuật</a></li>
+                                                                                        <li><a onclick="show_info('ENCODER_HANYOUNG_PSC Series - PSC-Y (Don Vi Yard)', 'cautao')">Cấu tạo</a></li>
+                                                                                        <li><a onclick="show_info('ENCODER_HANYOUNG_PSC Series - PSC-Y (Don Vi Yard)', 'thongso')">Thông số kỹ thuật</a></li>
                                                                                     </ul>
                                                                                 </details>
                                                                             </li>
@@ -4843,8 +4986,8 @@
                                                                                 <details>
                                                                                     <summary>RM8000 - RM9000</summary>
                                                                                     <ul>
-                                                                                        <li><a onclick="show_info('ENCODER_IFM_1', 'cautao')">Cấu tạo</a></li>
-                                                                                        <li><a onclick="show_info('ENCODER_IFM_1', 'thongso')">Thông số kỹ thuật</a></li>
+                                                                                        <li><a onclick="show_info('ENCODER_IFM_Absolute - RM8000 - RM9000', 'cautao')">Cấu tạo</a></li>
+                                                                                        <li><a onclick="show_info('ENCODER_IFM_Absolute - RM8000 - RM9000', 'thongso')">Thông số kỹ thuật</a></li>
                                                                                     </ul>
                                                                                 </details>
                                                                             </li>
@@ -4852,8 +4995,8 @@
                                                                                 <details>
                                                                                     <summary>RMU - RMA - RMB Multi-Turn</summary>
                                                                                     <ul>
-                                                                                        <li><a onclick="show_info('ENCODER_IFM_2', 'cautao')">Cấu tạo</a></li>
-                                                                                        <li><a onclick="show_info('ENCODER_IFM_2', 'thongso')">Thông số kỹ thuật</a></li>
+                                                                                        <li><a onclick="show_info('ENCODER_IFM_Absolute - RMU - RMA - RMB Multi-Turn', 'cautao')">Cấu tạo</a></li>
+                                                                                        <li><a onclick="show_info('ENCODER_IFM_Absolute - RMU - RMA - RMB Multi-Turn', 'thongso')">Thông số kỹ thuật</a></li>
                                                                                     </ul>
                                                                                 </details>
                                                                             </li>
@@ -4868,8 +5011,8 @@
                                                                                 <details>
                                                                                     <summary>RO - RU - ROP</summary>
                                                                                     <ul>
-                                                                                        <li><a onclick="show_info('ENCODER_IFM_3', 'cautao')">Cấu tạo</a></li>
-                                                                                        <li><a onclick="show_info('ENCODER_IFM_3', 'thongso')">Thông số kỹ thuật</a></li>
+                                                                                        <li><a onclick="show_info('ENCODER_IFM_Incremental - RO - RU - ROP', 'cautao')">Cấu tạo</a></li>
+                                                                                        <li><a onclick="show_info('ENCODER_IFM_Incremental - RO - RU - ROP', 'thongso')">Thông số kỹ thuật</a></li>
                                                                                     </ul>
                                                                                 </details>
                                                                             </li>
@@ -4877,8 +5020,8 @@
                                                                                 <details>
                                                                                     <summary>RA - RB - RV</summary>
                                                                                     <ul>
-                                                                                        <li><a onclick="show_info('ENCODER_IFM_4', 'cautao')">Cấu tạo</a></li>
-                                                                                        <li><a onclick="show_info('ENCODER_IFM_4', 'thongso')">Thông số kỹ thuật</a></li>
+                                                                                        <li><a onclick="show_info('ENCODER_IFM_Incremental - RA - RB - RV', 'cautao')">Cấu tạo</a></li>
+                                                                                        <li><a onclick="show_info('ENCODER_IFM_Incremental - RA - RB - RV', 'thongso')">Thông số kỹ thuật</a></li>
                                                                                     </ul>
                                                                                 </details>
                                                                             </li>
@@ -4889,8 +5032,8 @@
                                                                     <details>
                                                                         <summary>Safety & Heavy Duty (RMS - RN Series)</summary>
                                                                         <ul>
-                                                                            <li><a onclick="show_info('ENCODER_IFM_5', 'cautao')">Cấu tạo</a></li>
-                                                                            <li><a onclick="show_info('ENCODER_IFM_5', 'thongso')">Thông số kỹ thuật</a></li>
+                                                                            <li><a onclick="show_info('ENCODER_IFM_Safety & Heavy Duty', 'cautao')">Cấu tạo</a></li>
+                                                                            <li><a onclick="show_info('ENCODER_IFM_Safety & Heavy Duty', 'thongso')">Thông số kỹ thuật</a></li>
                                                                         </ul>
                                                                     </details>
                                                                 </li>
@@ -4906,8 +5049,8 @@
                                                                     <details>
                                                                         <summary>E6A2-C Series</summary>
                                                                         <ul>
-                                                                            <li><a onclick="show_info('ENCODER_OMRON_1', 'cautao')">Cấu tạo</a></li>
-                                                                            <li><a onclick="show_info('ENCODER_OMRON_1', 'thongso')">Thông số kỹ thuật</a></li>
+                                                                            <li><a onclick="show_info('ENCODER_OMRON_E6A2-C Series', 'cautao')">Cấu tạo</a></li>
+                                                                            <li><a onclick="show_info('ENCODER_OMRON_E6A2-C Series', 'thongso')">Thông số kỹ thuật</a></li>
                                                                         </ul>
                                                                     </details>
                                                                 </li>
@@ -4919,8 +5062,8 @@
                                                                                 <details>
                                                                                     <summary>E6B2-CWZ6C</summary>
                                                                                     <ul>
-                                                                                        <li><a onclick="show_info('ENCODER_OMRON_2', 'cautao')">Cấu tạo</a></li>
-                                                                                        <li><a onclick="show_info('ENCODER_OMRON_2', 'thongso')">Thông số kỹ thuật</a></li>
+                                                                                        <li><a onclick="show_info('ENCODER_OMRON_E6B2-C Series', 'cautao')">Cấu tạo</a></li>
+                                                                                        <li><a onclick="show_info('ENCODER_OMRON_E6B2-C Series', 'thongso')">Thông số kỹ thuật</a></li>
                                                                                     </ul>
                                                                                 </details>
                                                                             </li>
@@ -4928,8 +5071,8 @@
                                                                                 <details>
                                                                                     <summary>E6B2-CWZ1X - CWZ5B</summary>
                                                                                     <ul>
-                                                                                        <li><a onclick="show_info('ENCODER_OMRON_3', 'cautao')">Cấu tạo</a></li>
-                                                                                        <li><a onclick="show_info('ENCODER_OMRON_3', 'thongso')">Thông số kỹ thuật</a></li>
+                                                                                        <li><a onclick="show_info('ENCODER_OMRON_E6B2-C Series - E6B2-CWZ1X - CWZ5B', 'cautao')">Cấu tạo</a></li>
+                                                                                        <li><a onclick="show_info('ENCODER_OMRON_E6B2-C Series - E6B2-CWZ1X - CWZ5B', 'thongso')">Thông số kỹ thuật</a></li>
                                                                                     </ul>
                                                                                 </details>
                                                                             </li>
@@ -4944,8 +5087,8 @@
                                                                                 <details>
                                                                                     <summary>E6C3-C</summary>
                                                                                     <ul>
-                                                                                        <li><a onclick="show_info('ENCODER_OMRON_4', 'cautao')">Cấu tạo</a></li>
-                                                                                        <li><a onclick="show_info('ENCODER_OMRON_4', 'thongso')">Thông số kỹ thuật</a></li>
+                                                                                        <li><a onclick="show_info('ENCODER_OMRON_E6C2 - E6C3 Series - E6C3-C (Incremental)', 'cautao')">Cấu tạo</a></li>
+                                                                                        <li><a onclick="show_info('ENCODER_OMRON_E6C2 - E6C3 Series - E6C3-C (Incremental)', 'thongso')">Thông số kỹ thuật</a></li>
                                                                                     </ul>
                                                                                 </details>
                                                                             </li>
@@ -4953,8 +5096,8 @@
                                                                                 <details>
                                                                                     <summary>E6C3-A</summary>
                                                                                     <ul>
-                                                                                        <li><a onclick="show_info('ENCODER_OMRON_5', 'cautao')">Cấu tạo</a></li>
-                                                                                        <li><a onclick="show_info('ENCODER_OMRON_5', 'thongso')">Thông số kỹ thuật</a></li>
+                                                                                        <li><a onclick="show_info('ENCODER_OMRON_E6C2 - E6C3 Series - E6C3-A (Absolute Gray)', 'cautao')">Cấu tạo</a></li>
+                                                                                        <li><a onclick="show_info('ENCODER_OMRON_E6C2 - E6C3 Series - E6C3-A (Absolute Gray)', 'thongso')">Thông số kỹ thuật</a></li>
                                                                                     </ul>
                                                                                 </details>
                                                                             </li>
@@ -4965,8 +5108,8 @@
                                                                     <details>
                                                                         <summary>E6CP Series</summary>
                                                                         <ul>
-                                                                            <li><a onclick="show_info('ENCODER_OMRON_6', 'cautao')">Cấu tạo</a></li>
-                                                                            <li><a onclick="show_info('ENCODER_OMRON_6', 'thongso')">Thông số kỹ thuật</a></li>
+                                                                            <li><a onclick="show_info('ENCODER_OMRON_E6CP Series', 'cautao')">Cấu tạo</a></li>
+                                                                            <li><a onclick="show_info('ENCODER_OMRON_E6CP Series', 'thongso')">Thông số kỹ thuật</a></li>
                                                                         </ul>
                                                                     </details>
                                                                 </li>
@@ -4974,8 +5117,8 @@
                                                                     <details>
                                                                         <summary>E6F-C Series</summary>
                                                                         <ul>
-                                                                            <li><a onclick="show_info('ENCODER_OMRON_7', 'cautao')">Cấu tạo</a></li>
-                                                                            <li><a onclick="show_info('ENCODER_OMRON_7', 'thongso')">Thông số kỹ thuật</a></li>
+                                                                            <li><a onclick="show_info('ENCODER_OMRON_E6F-C Series', 'cautao')">Cấu tạo</a></li>
+                                                                            <li><a onclick="show_info('ENCODER_OMRON_E6F-C Series', 'thongso')">Thông số kỹ thuật</a></li>
                                                                         </ul>
                                                                     </details>
                                                                 </li>
@@ -5019,10 +5162,57 @@
 
                 <!-- Lưới truy cập nhanh (Động: Tự đổi theo Danh mục -> Hãng -> Dòng Series) -->
                 <div class="dashboard-section-title" id="dashboardSectionHeader">
-                    <span id="dashboardSectionTitleText">TRUY CẬP NHANH THEO DANH MỤC THIẾT BỊ</span>
-                    <small id="dashboardSectionHint">Bấm vào thẻ bất kỳ để khám phá chi tiết</small>
+                    <div class="dash-title-left" id="dashboardTitleLeft" style="display: none;">
+                        <span id="dashboardSectionTitleText"></span>
+                        <small id="dashboardSectionHint"></small>
+                    </div>
+                    <!-- Nút chuyển đổi giữa chế độ Tủ điện 3D và Lưới thẻ 2D -->
+                    <div class="dash-view-switch" id="dashboardViewSwitch">
+                        <button type="button" class="dash-view-btn active" id="btnDashMode3D" onclick="setDashboardRootMode('3d')">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+                            Tủ điện 3D
+                        </button>
+                        <button type="button" class="dash-view-btn" id="btnDashMode2D" onclick="setDashboardRootMode('2d')">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
+                            Danh sách khí cụ
+                        </button>
+                    </div>
                 </div>
-                <div class="category-cards-grid" id="dashboardCategoryGrid">
+
+                <!-- Khung hiển thị & tương tác Tủ điện 3D -->
+                <div class="plc3d-wrapper" id="plc3dViewportWrapper">
+                    <div class="plc3d-toolbar">
+                        <div class="plc3d-actions" style="margin-left: auto;">
+                            <button type="button" class="plc3d-ctrl-btn plc3d-icon-btn" id="btnPlc3dReset">
+                                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M3 10.5L12 3l9 7.5"></path>
+                                    <path d="M5 9.5V20a1 1 0 0 0 1 1h4.5v-6h3v6H18a1 1 0 0 0 1-1V9.5"></path>
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="plc3d-canvas-host" id="plc3dCanvasHost"></div>
+
+                    <!-- Màn hình chờ đang tải file Cabinet-v1.glb -->
+                    <div class="plc3d-loader" id="plc3dLoader">
+                        <div class="plc3d-spinner"></div>
+                        <div class="plc3d-loader-text" id="plc3dLoaderText">Đang tải mô hình Tủ điện 3D...</div>
+                    </div>
+
+                    <!-- Tooltip nổi bám theo con trỏ chuột khi rê vào khí cụ -->
+                    <div class="plc3d-tooltip" id="plc3dTooltip">
+                        <div class="plc3d-tooltip-title" id="plc3dTooltipTitle"></div>
+                        <div class="plc3d-tooltip-sub">Click để xem các Hãng &amp; Dòng sản phẩm</div>
+                    </div>
+
+                    <!-- Thanh chú thích nhanh các khí cụ không có trên tủ 3D -->
+                    <div class="plc3d-footer-bar">
+                        <button type="button" class="plc3d-link-2d" onclick="setDashboardRootMode('2d')">Xem thêm →</button>
+                    </div>
+                </div>
+
+                <div class="category-cards-grid" id="dashboardCategoryGrid" style="display: none;">
                     <div class="cat-card" onclick="openCategoryFromDashboard('PLC')">
                         <div class="cat-img-box">
                             <img src="Picture/PLC/Siemens/S7-1200/CPU (1211C, 1212C, 1214C, 1215C...)/3RK7243-2AA30-0XB0.jpg" alt="PLC">
@@ -5107,6 +5297,12 @@
                         </div>
                         <div class="cat-title-bar"><h4>CÔNG TẮC XOAY (SELECTOR SWITCH)</h4></div>
                     </div>
+                    <div class="cat-card" onclick="openCategoryFromDashboard('Đèn báo')">
+                        <div class="cat-img-box">
+                            <img src="Picture/DenBao/Schneider/XA2 Series (Ø22)/XA2EVM4LC-Do-220V.jpg" alt="Đèn báo">
+                        </div>
+                        <div class="cat-title-bar"><h4>ĐÈN BÁO</h4></div>
+                    </div>
                     <div class="cat-card" onclick="openCategoryFromDashboard('Cảm biến tiệm cận')">
                         <div class="cat-img-box">
                             <img src="Picture/CamBienTiemCan/Autonics/PR Series/2MM/PR08-2DN 2MM.jpg" alt="Cảm biến tiệm cận">
@@ -5145,7 +5341,7 @@
                             Danh mục
                         </button>
                         <span class="bc-home" onclick="navigateBreadcrumbHome()" title="Về giao diện Trang chủ và thu gọn cây thư mục">Trang chủ</span>
-                        <span class="bc-sep">›</span>
+                        <span class="bc-sep"></span>
                         <span id="breadcrumbText">Thiết bị điện</span>
                     </div>
                     <div class="view-mode-actions">
@@ -5184,10 +5380,7 @@
                 </div>
             </div>
 
-            <!-- =========================================================================
-                 [MỚI THÊM - MỤC 4] MODAL PHÓNG TO ẢNH CẬN CẢNH (LIGHTBOX ZOOM)
-                 Cho phép xem ảnh kích thước lớn và lăn chuột để phóng to chi tiết nhãn/sơ đồ
-                 ========================================================================= -->
+
             <div id="imageZoomModal" class="zoom-modal" onclick="closeZoomModal(event)">
                 <div class="zoom-modal-header" onclick="event.stopPropagation()">
                     <span id="zoomModalTitle" class="zoom-modal-title">Mã thiết bị</span>
@@ -5203,1910 +5396,12 @@
                 </div>
             </div>
 
-        <!-- SCRIPT -->
-        <script>
-            const items = document.querySelectorAll('summary, li a');
-            const allDetails = document.querySelectorAll('details');
-            // đóng các thư mục nhỏ khi mở các thư mục lớn
-            allDetails.forEach(details => {
-                details.addEventListener('toggle', function (){
-                    if (!this.open){
-                        this.querySelectorAll('details').forEach(child => {
-                            child.removeAttribute('open');
-                        });
-                    }
-                });
-            });
-            items.forEach(item => {
-                item.addEventListener('click', function (e) {
-                    e.stopPropagation();
-
-                    items.forEach(el => el.classList.remove('active-item'));
-                    this.classList.add('active-item');
-                    document.body.classList.add('has-active');
-                    if (this.tagName === 'SUMMARY'){
-                        const current = this.parentElement;
-                        allDetails.forEach(d => {
-                            if (!d.contains(current)){
-                                d.removeAttribute('open');
-                            }
-                        });
-                    }
-                });
-            });
-
-            // --- DỮ LIỆU HÌNH ẢNH & THÔNG SỐ ---
-        </script>
-
-        <!-- =========================================================================
-             [MỚI THÊM - KẾT NỐI CSDL] NẠP DỮ LIỆU TỪ FILE data.js (ĐỒNG BỘ VỚI SQL SERVER)
-             Đã tách 87.000 dòng const Data ra khỏi index.html giúp file nhẹ và mở cực nhanh!
-             ========================================================================= -->
+            
         <script src="data.js"></script>
+        <script src="script.js"></script>
 
-        <script>
-            // [MỚI THÊM - KẾT NỐI SQL SERVER] Tự động kiểm tra kết nối tới api_sqlserver.php (nếu chạy qua localhost)
-            async function fetchSeriesFromSqlServerIfAvailable(seriesKey) {
-                if (window.location.protocol === 'file:') return null;
-                try {
-                    const res = await fetch('api_sqlserver.php?action=series&key=' + encodeURIComponent(seriesKey));
-                    if (!res.ok) return null;
-                    const json = await res.json();
-                    if (json && json.success && Array.isArray(json.images) && json.images.length > 0) {
-                        Data[seriesKey] = {
-                            images: json.images,
-                            specs: json.specs
-                        };
-                        return Data[seriesKey];
-                    }
-                } catch (err) {
-                    // Nếu không chạy qua PHP/Apache thì dùng trực tiếp dữ liệu từ data.js
-                }
-                return null;
-            }
-            // =========================================================================
-            // ĐIỀU KHIỂN HIỂN THỊ NỘI DUNG BÊN PHẢI, SLIDER ẢNH & CÁC TÍNH NĂNG MỚI
-            // =========================================================================
-            let slideIndex = 1;
-            let currentModel = null;
-            let currentMode = 'cautao'; // [MỚI THÊM] Lưu trạng thái chế độ đang xem ('cautao' hoặc 'thongso')
-            let currentZoomScale = 1;   // [MỚI THÊM] Tỷ lệ phóng to ảnh trong Modal Lightbox
-
-            // [MỚI THÊM] Hàm trích xuất mã sản phẩm ngắn gọn của từng tấm ảnh để hiển thị trên Thumbnail & Nhãn góc trái
-            function getModelCodeForSlide(data, idxZeroBased) {
-                if (!data || !data.images || !data.images[idxZeroBased]) return '';
-                const rawSrc = data.images[idxZeroBased];
-                let fileName = decodeURIComponent(rawSrc.split('/').pop().replace(/\.[^/.]+$/, ''));
-                if (data.specs && Array.isArray(data.specs[0][0]) && data.specs[idxZeroBased]) {
-                    const codeRow = data.specs[idxZeroBased].find(r => r[0] === 'Mã sản phẩm');
-                    if (codeRow && codeRow[1]) {
-                        const codeOnly = codeRow[1].split(' - ')[0].trim();
-                        if (codeOnly) fileName = codeOnly;
-                    }
-                } else if (fileName.startsWith('ENCODER (') || fileName === 'ENCODER') {
-                    const parts = rawSrc.split('/');
-                    if (parts.length >= 3) {
-                        const folder = decodeURIComponent(parts[parts.length - 2]);
-                        const shortName = folder.split(' ')[0];
-                        fileName = shortName + ' - ' + fileName;
-                    }
-                }
-                return fileName;
-            }
-
-            // Hàm hiển thị bảng thông số kỹ thuật theo từng ảnh
-            function renderSpecTable(data, idx) {
-                if (!data || !data.specs || data.specs.length === 0) return;
-                const currentSpecs = Array.isArray(data.specs[0][0])
-                    ? (data.specs[idx - 1] || data.specs[0])
-                    : data.specs;
-                const specTable = document.getElementById('specTable');
-                specTable.innerHTML = '<tr><th>Đặc tính kỹ thuật</th><th>Thông số chi tiết</th></tr>' +
-                    currentSpecs.map(row => `<tr><td>${row[0]}</td><td>${row[1]}</td></tr>`).join('');
-            }
-
-            // [NÂNG CẤP - MỤC 2, 3, 4] Hàm hiển thị thông tin dòng sản phẩm khi chọn từ cây thư mục hoặc ô tìm kiếm
-            function show_info(model, mode, initialSlideIdx = 1, skipSqlFetch = false) {
-                const data = Data[model];
-                if (!data) return;
-                currentModel = model;
-                currentMode = mode || 'cautao';
-
-                // [MỚI THÊM - KẾT NỐI SQL SERVER] Nếu chạy qua localhost, tự động đồng bộ dữ liệu mới nhất từ TRIET\SQLEXPRESS
-                if (!skipSqlFetch) {
-                    fetchSeriesFromSqlServerIfAvailable(model).then(freshData => {
-                        if (freshData && currentModel === model) {
-                            show_info(model, currentMode, slideIndex, true);
-                        }
-                    });
-                }
-
-                // [MỚI THÊM - MỤC 3] Ẩn màn hình Trang chủ Dashboard khi bắt đầu xem thiết bị
-                const dashboardEl = document.getElementById('welcomeDashboard');
-                if (dashboardEl) dashboardEl.style.display = 'none';
-
-                // Render danh sách ảnh chính và các chấm tròn (dots)
-                const slidesWrapper = document.getElementById('slidesWrapper');
-                const dotsWrapper = document.getElementById('dotsWrapper');
-                slidesWrapper.innerHTML = data.images.map(src => `<div class="slide"><img src="${src}" alt="${model}"></div>`).join('');
-                dotsWrapper.innerHTML = data.images.map((_, idx) => `<span class="dot" onclick="currentSlide(${idx + 1})"></span>`).join('');
-
-                // [MỚI THÊM - MỤC 4] Render dải ảnh thu nhỏ (Thumbnail Strip) kèm tên mã sản phẩm bên dưới
-                const thumbsWrapper = document.getElementById('thumbsWrapper');
-                if (thumbsWrapper) {
-                    thumbsWrapper.innerHTML = data.images.map((src, idx) => {
-                        const shortCode = getModelCodeForSlide(data, idx);
-                        return `
-                            <div class="thumb-item" onclick="currentSlide(${idx + 1})" title="${shortCode}">
-                                <img src="${src}" alt="${shortCode}" loading="lazy">
-                                <span class="thumb-label">${shortCode}</span>
-                            </div>
-                        `;
-                    }).join('');
-                }
-
-                // Hiển thị khung nội dung chính
-                document.getElementById('noiDung').style.display = 'flex';
-
-                // [MỚI THÊM - MỤC 4] Cập nhật trạng thái nút chuyển đổi nhanh Cấu tạo / Thông số kỹ thuật
-                setViewMode(currentMode);
-
-                // [MỚI THÊM - MỤC 2] Cập nhật thanh đường dẫn vị trí (Breadcrumb)
-                updateBreadcrumb(model);
-
-                slideIndex = initialSlideIdx;
-                showSlide(slideIndex);
-            }
-
-            // [MỚI THÊM - MỤC 4] Hàm chuyển đổi nhanh giữa chế độ "Cấu tạo" và "Thông số kỹ thuật" ngay trên khung phải
-            function setViewMode(mode) {
-                currentMode = mode;
-                const specBox = document.getElementById('bangThongSo');
-                const btnCauTao = document.getElementById('btnModeCauTao');
-                const btnThongSo = document.getElementById('btnModeThongSo');
-
-                if (specBox) {
-                    specBox.style.display = (mode === 'thongso') ? 'block' : 'none';
-                }
-                if (btnCauTao && btnThongSo) {
-                    btnCauTao.classList.toggle('active', mode === 'cautao');
-                    btnThongSo.classList.toggle('active', mode === 'thongso');
-                }
-            }
-
-            // [MỚI THÊM - MỤC 2] Lưu danh sách các thẻ <summary> tương ứng với từng cấp trên thanh Breadcrumb
-            let currentBreadcrumbSummaries = [];
-
-            // [MỚI THÊM - MỤC 2] Hàm tự động dò nhánh cây thư mục để tạo đường dẫn Breadcrumb có thể click từng cấp
-            function updateBreadcrumb(model) {
-                const bcTextEl = document.getElementById('breadcrumbText');
-                if (!bcTextEl) return;
-
-                // Tìm thẻ <a> trong cây thư mục có chứa mã model này
-                const targetLink = Array.from(document.querySelectorAll('.sidebar li a')).find(a => {
-                    const onclickAttr = a.getAttribute('onclick') || '';
-                    return onclickAttr.includes(`'${model}'`);
-                });
-
-                currentBreadcrumbSummaries = [];
-
-                if (targetLink) {
-                    const pathNodes = [];
-                    let curr = targetLink.parentElement;
-                    while (curr && !curr.classList.contains('sidebar')) {
-                        if (curr.tagName === 'DETAILS') {
-                            const sum = curr.querySelector(':scope > summary');
-                            if (sum && sum.textContent.trim() !== 'KHÍ CỤ ĐIỆN') {
-                                pathNodes.unshift(sum);
-                            }
-                        }
-                        curr = curr.parentElement;
-                    }
-                    currentBreadcrumbSummaries = pathNodes;
-                    bcTextEl.innerHTML = pathNodes.map((sumEl, i) => {
-                        const label = sumEl.textContent.trim();
-                        const isLast = (i === pathNodes.length - 1);
-                        const cls = isLast ? 'bc-item bc-current' : 'bc-item';
-                        return `<span class="${cls}" onclick="navigateBreadcrumb(${i})" title="Mở cây thư mục tại: ${label}">${label}</span>`;
-                    }).join(' <span class="bc-sep">›</span> ');
-                } else {
-                    bcTextEl.innerHTML = `<strong class="bc-current">${model}</strong>`;
-                }
-            }
-
-            // Khi click vào "Trang chủ" trên thanh Breadcrumb: về giao diện Dashboard và thu gọn các nhánh con
-            function navigateBreadcrumbHome() {
-                resetToRootDashboard();
-                showWelcomeDashboard();
-                collapseAllTree();
-            }
-
-            // Khi click vào bất kỳ cấp nào trên thanh Breadcrumb:
-            function navigateBreadcrumb(idx) {
-                if (idx === 0) {
-                    navigateBreadcrumbHome();
-                    return;
-                }
-                const targetSummary = currentBreadcrumbSummaries[idx];
-                if (!targetSummary) return;
-                const targetDetails = targetSummary.parentElement;
-                if (targetDetails && targetDetails.tagName === 'DETAILS') {
-                    const directLinks = targetDetails.querySelectorAll(':scope > ul > li > a');
-                    if (directLinks.length > 0) {
-                        const m = directLinks[0].getAttribute('onclick').match(/show_info\('([^']+)'/);
-                        if (m) show_info(m[1], 'thongso');
-                    } else {
-                        drillDownToDetails(targetDetails, true);
-                    }
-                }
-            }
-
-            // Khi click nút "‹ Danh mục" ở thanh toolbar của màn hình chi tiết:
-            function backToDashboardCatalog() {
-                if (currentBreadcrumbSummaries.length >= 2) {
-                    const parentSummary = currentBreadcrumbSummaries[currentBreadcrumbSummaries.length - 2];
-                    if (parentSummary && parentSummary.parentElement) {
-                        drillDownToDetails(parentSummary.parentElement, true);
-                        return;
-                    }
-                }
-                resetToRootDashboard();
-                showWelcomeDashboard();
-            }
-
-            function changeSlide(n) {
-                showSlide(slideIndex += n);
-            }
-
-            function currentSlide(n) {
-                showSlide(slideIndex = n);
-            }
-
-            function showSlide(n) {
-                let slides = document.getElementsByClassName("slide");
-                let dots = document.getElementsByClassName("dot");
-                let thumbs = document.getElementsByClassName("thumb-item");
-                if (slides.length === 0) return;
-                if (n > slides.length) { slideIndex = 1; }
-                if (n < 1) { slideIndex = slides.length; }
-                for (let i = 0; i < slides.length; i++) {
-                    slides[i].style.display = "none";
-                }
-                for (let i = 0; i < dots.length; i++) {
-                    dots[i].classList.remove("active");
-                }
-                // [MỚI THÊM - MỤC 4] Đồng bộ trạng thái active cho dải ảnh thu nhỏ (Thumbnail) và tự cuộn vào vùng nhìn
-                for (let i = 0; i < thumbs.length; i++) {
-                    thumbs[i].classList.remove("active");
-                }
-
-                slides[slideIndex - 1].style.display = "block";
-                if (dots[slideIndex - 1]) dots[slideIndex - 1].classList.add("active");
-                if (thumbs[slideIndex - 1]) {
-                    thumbs[slideIndex - 1].classList.add("active");
-                    thumbs[slideIndex - 1].scrollIntoView({ behavior: 'smooth', block: 'nearest', inline: 'center' });
-                }
-
-                // Cập nhật tên dòng / tên file ảnh lên góc trái banner
-                const titleEl = document.getElementById('slideImageTitle');
-                const counterEl = document.getElementById('slideCounter');
-                const specHeaderEl = document.getElementById('specHeaderTitle');
-                const data = Data[currentModel];
-
-                if (titleEl && data && data.images && data.images[slideIndex - 1]) {
-                    const fileName = getModelCodeForSlide(data, slideIndex - 1);
-                    titleEl.textContent = fileName;
-                    titleEl.style.display = 'block';
-
-                    // [MỚI THÊM - MỤC 4] Cập nhật tiêu đề bảng thông số theo mã đang chọn
-                    if (specHeaderEl) {
-                        specHeaderEl.textContent = `THÔNG SỐ KỸ THUẬT: ${fileName}`;
-                    }
-                } else if (titleEl) {
-                    titleEl.style.display = 'none';
-                }
-
-                // [MỚI THÊM - MỤC 4] Cập nhật bộ đếm số thứ tự ảnh ở góc phải trên
-                if (counterEl && data && data.images) {
-                    counterEl.textContent = `${slideIndex} / ${data.images.length} ảnh`;
-                }
-
-                renderSpecTable(Data[currentModel], slideIndex);
-            }
-
-            // =========================================================================
-            // [MỚI THÊM] ĐIỀU KHIỂN TRUY CẬP NHANH ĐA CẤP (DRILL-DOWN CATALOG)
-            // Cho phép click từ 17 Danh mục -> Danh sách Hãng -> Danh sách Series -> Chi tiết
-            // =========================================================================
-            let initialRootGridHTML = '';
-            let drillDownHistory = [];
-
-            const ROOT_CATEGORY_IMAGES = {
-                'PLC': 'Picture/PLC/Siemens/S7-1200/CPU (1211C, 1212C, 1214C, 1215C...)/3RK7243-2AA30-0XB0.jpg',
-                'HMI': 'Picture/HMI/Delta/DOP-100/DOP-103BQ 4.3inch.jpg',
-                'Biến tần': 'Picture/BienTan/ABB/ACS580 Series/ACS580-01-018A-4.jpg',
-                'Servo': 'Picture/Servo/Mitsubishi/Dong_Co/HA Series/HA-LP15K24.jpg',
-                'MCB': 'Picture/MCB/Schneider/1P/A9F74106 1P 6A.jpg',
-                'MCCB': 'Picture/MCCB/Mitsubishi/3P/Mitsubishi-MCCB 3P 100A.jpg',
-                'RCCB': 'Picture/RCCB/Schneider/Acti9 iID & iIDK 2P (1P+N)/30mA/A9R11291 2P 100A 30mA.jpg',
-                'RCBO': 'Picture/RCBO/Schneider/Acti9/30mA/A9D31606 1P+N 6A 30mA.jpg',
-                'Contactor': 'Picture/Contactor/Schneider/EasyPact TVS (LC1E)/LC1E50F7 50A 110V.jpg',
-                'Relay trung gian': 'Picture/Relay-TrungGian/Omron/G2R Series (5-8 Chan Dep Mong)/G2R-1-S AC110 (5 chân dẹp).jpg',
-                'Relay nhiệt': 'Picture/Relay-Nhiet/Mitsubishi/TH-N Series (Lắp Contactor S-N)/TH-N12 - TH-N20/TH-N120 (34-50A).jpg',
-                'Timer': 'Picture/Timer/Omron/DH48S Series (Digital Key-Set)/DH48S-1Z.jpg',
-                'Nút nhấn (Push)': 'Picture/Nut_Nhan/Nut_Nhan_Tu_Giu/Schneider/XA2 Series Ø22/XA2EH011-22MM.jpg',
-                'Công tắc (Selector)': 'Picture/CongTac/Schneider/Ø22/Schneider-Switch 22MM.jpg',
-                'Cảm biến tiệm cận': 'Picture/CamBienTiemCan/Autonics/PR Series/2MM/PR08-2DN 2MM.jpg',
-                'Cảm biến lưu lượng': 'Picture/CamBienLuuLuong/Keyence/FD Series/FD-G125.jpg',
-                'Encoder': 'Picture/Encoder/Omron/E6B2-C Series/E6B2-CWZ6C (NPN)/E6B2-CWZ6C (1000PR).jpg'
-            };
-
-            function getRepresentativeImageForDetails(detailsEl, summaryName) {
-                if (summaryName && ROOT_CATEGORY_IMAGES[summaryName]) {
-                    return ROOT_CATEGORY_IMAGES[summaryName];
-                }
-                const links = detailsEl.querySelectorAll('li a[onclick*="show_info"]');
-                for (let i = 0; i < links.length; i++) {
-                    const match = (links[i].getAttribute('onclick') || '').match(/show_info\('([^']+)'/);
-                    if (match && Data[match[1]] && Data[match[1]].images && Data[match[1]].images.length > 0) {
-                        return Data[match[1]].images[0];
-                    }
-                }
-                return 'Picture/PLC/Siemens/S7-1200/CPU (1211C, 1212C, 1214C, 1215C...)/3RK7243-2AA30-0XB0.jpg';
-            }
-
-            function countStatsInDetails(detailsEl) {
-                const seenKeys = new Set();
-                let imagesCount = 0;
-                const links = detailsEl.querySelectorAll('li a[onclick*="show_info"]');
-                links.forEach(a => {
-                    const match = (a.getAttribute('onclick') || '').match(/show_info\('([^']+)'/);
-                    if (match && !seenKeys.has(match[1])) {
-                        seenKeys.add(match[1]);
-                        if (Data[match[1]] && Data[match[1]].images) {
-                            imagesCount += Data[match[1]].images.length;
-                        }
-                    }
-                });
-                return { seriesCount: seenKeys.size, imagesCount: imagesCount };
-            }
-
-            function showWelcomeDashboard() {
-                const dashboardEl = document.getElementById('welcomeDashboard');
-                const noiDungEl = document.getElementById('noiDung');
-                if (noiDungEl) noiDungEl.style.display = 'none';
-                if (dashboardEl) dashboardEl.style.display = 'flex';
-            }
-
-            function collapseAllTree() {
-                const rootDetails = document.querySelector('.sidebar > details');
-                allDetails.forEach(d => {
-                    if (d !== rootDetails) d.removeAttribute('open');
-                });
-                if (rootDetails) rootDetails.setAttribute('open', '');
-                document.body.classList.remove('has-active');
-                items.forEach(el => el.classList.remove('active-item'));
-            }
-
-            function resetToRootDashboard() {
-                drillDownHistory = [];
-                const navBar = document.getElementById('dashboardNavBar');
-                if (navBar) navBar.style.display = 'none';
-                const sectionTitle = document.getElementById('dashboardSectionTitleText');
-                const sectionHint = document.getElementById('dashboardSectionHint');
-                if (sectionTitle) sectionTitle.textContent = 'TRUY CẬP NHANH THEO DANH MỤC THIẾT BỊ';
-                if (sectionHint) sectionHint.textContent = 'Bấm vào thẻ bất kỳ để khám phá chi tiết';
-                const grid = document.getElementById('dashboardCategoryGrid');
-                if (grid && initialRootGridHTML) {
-                    grid.innerHTML = initialRootGridHTML;
-                }
-                document.body.classList.remove('has-active');
-                items.forEach(el => el.classList.remove('active-item'));
-            }
-
-            function drillDownToDetails(detailsEl, pushHistory = true) {
-                if (!detailsEl) return;
-                showWelcomeDashboard();
-
-                const summaryText = (detailsEl.querySelector(':scope > summary') || {}).textContent || '';
-                const cleanTitle = summaryText.trim();
-
-                if (pushHistory) {
-                    if (drillDownHistory.length === 0 || drillDownHistory[drillDownHistory.length - 1].detailsEl !== detailsEl) {
-                        drillDownHistory.push({ title: cleanTitle, detailsEl: detailsEl });
-                    }
-                }
-
-                // Mở cây thư mục bên trái đồng bộ đúng nhánh:
-                allDetails.forEach(d => {
-                    if (!detailsEl.contains(d) && !d.contains(detailsEl)) {
-                        d.removeAttribute('open');
-                    }
-                });
-                let curr = detailsEl;
-                while (curr && curr.tagName !== 'BODY') {
-                    if (curr.tagName === 'DETAILS') curr.setAttribute('open', '');
-                    curr = curr.parentElement;
-                }
-                detailsEl.setAttribute('open', '');
-
-                items.forEach(el => el.classList.remove('active-item'));
-                const summaryEl = detailsEl.querySelector(':scope > summary');
-                if (summaryEl) {
-                    summaryEl.classList.add('active-item');
-                    summaryEl.scrollIntoView({ behavior: 'smooth', block: 'center' });
-                }
-                document.body.classList.add('has-active');
-
-                // Lấy các thẻ con trực tiếp của nhánh này
-                const childDetails = Array.from(detailsEl.querySelectorAll(':scope > ul > li > details'));
-                const grid = document.getElementById('dashboardCategoryGrid');
-
-                if (childDetails.length === 0) {
-                    const directLink = detailsEl.querySelector('li a[onclick*="show_info"]');
-                    if (directLink) {
-                        const m = directLink.getAttribute('onclick').match(/show_info\('([^']+)'/);
-                        if (m) { openSeriesFromDashboard(m[1]); return; }
-                    }
-                }
-
-                const isSeriesList = childDetails.some(c => c.querySelectorAll(':scope > ul > li > a').length > 0);
-
-                const cardsHtml = childDetails.map((child, idx) => {
-                    const title = (child.querySelector(':scope > summary') || {}).textContent.trim();
-                    const directLinks = child.querySelectorAll(':scope > ul > li > a');
-
-                    if (directLinks.length > 0) {
-                        // Thẻ này là dòng Series!
-                        const m = directLinks[0].getAttribute('onclick').match(/show_info\('([^']+)'/);
-                        const modelKey = m ? m[1] : '';
-                        const entry = Data[modelKey];
-                        const imgSrc = (entry && entry.images && entry.images[0]) || getRepresentativeImageForDetails(child, title);
-                        const safeKey = modelKey.replace(/'/g, "\\'");
-                        return `
-                            <div class="cat-card" onclick="openSeriesFromDashboard('${safeKey}')">
-                                <div class="cat-img-box">
-                                    <img src="${imgSrc}" alt="${title}" loading="lazy">
-                                </div>
-                                <div class="cat-title-bar">
-                                    <h4>${title}</h4>
-                                </div>
-                            </div>
-                        `;
-                    } else {
-                        // Thẻ này là Hãng hoặc Phân loại (ví dụ: Delta, Siemens, Keyence...)
-                        const imgSrc = getRepresentativeImageForDetails(child, title);
-                        if (!child.id) child.id = 't_node_' + Math.random().toString(36).substr(2, 9);
-                        return `
-                            <div class="cat-card" onclick="drillDownDashboardById('${child.id}')">
-                                <div class="cat-img-box">
-                                    <img src="${imgSrc}" alt="${title}" loading="lazy">
-                                </div>
-                                <div class="cat-title-bar">
-                                    <h4>${title}</h4>
-                                </div>
-                            </div>
-                        `;
-                    }
-                }).join('');
-
-                if (grid) grid.innerHTML = cardsHtml;
-
-                // Cập nhật Breadcrumb & Nút quay lại trên Dashboard
-                const navBar = document.getElementById('dashboardNavBar');
-                const navBreadcrumb = document.getElementById('dashBreadcrumb');
-                const sectionTitle = document.getElementById('dashboardSectionTitleText');
-                const sectionHint = document.getElementById('dashboardSectionHint');
-
-                if (navBar) navBar.style.display = 'flex';
-                if (navBreadcrumb) {
-                    let bcHtml = `<span class="dash-crumb-link" onclick="resetToRootDashboard()">Trang chủ</span>`;
-                    drillDownHistory.forEach((h, i) => {
-                        bcHtml += ` <span class="dash-crumb-sep">›</span> `;
-                        if (i === drillDownHistory.length - 1) {
-                            bcHtml += `<span class="dash-crumb-current">${h.title}</span>`;
-                        } else {
-                            bcHtml += `<span class="dash-crumb-link" onclick="jumpToHistoryIndex(${i})">${h.title}</span>`;
-                        }
-                    });
-                    navBreadcrumb.innerHTML = bcHtml;
-                }
-
-                if (sectionTitle) {
-                    sectionTitle.textContent = isSeriesList
-                        ? `DANH SÁCH DÒNG SẢN PHẨM (SERIES): ${cleanTitle.toUpperCase()}`
-                        : `DANH SÁCH HÃNG SẢN XUẤT: ${cleanTitle.toUpperCase()}`;
-                }
-                if (sectionHint) {
-                    sectionHint.textContent = isSeriesList
-                        ? 'Bấm vào một Series cụ thể để mở hình ảnh cấu tạo, thông số kỹ thuật và phóng to'
-                        : 'Bấm vào một hãng để xem các dòng Series tương ứng';
-                }
-            }
-
-            function drillDownDashboardById(nodeId) {
-                const targetEl = document.getElementById(nodeId);
-                if (targetEl) drillDownToDetails(targetEl, true);
-            }
-
-            function drillUpDashboard() {
-                if (drillDownHistory.length <= 1) {
-                    resetToRootDashboard();
-                    return;
-                }
-                drillDownHistory.pop();
-                const prev = drillDownHistory[drillDownHistory.length - 1];
-                drillDownToDetails(prev.detailsEl, false);
-            }
-
-            function jumpToHistoryIndex(historyIndex) {
-                if (historyIndex < 0 || historyIndex >= drillDownHistory.length) return;
-                drillDownHistory = drillDownHistory.slice(0, historyIndex + 1);
-                const target = drillDownHistory[drillDownHistory.length - 1];
-                drillDownToDetails(target.detailsEl, false);
-            }
-
-            // Khi bấm vào 1 trong 17 thẻ danh mục trên màn hình Dashboard:
-            function openCategoryFromDashboard(summaryName) {
-                const targetSummary = Array.from(document.querySelectorAll('.sidebar summary')).find(
-                    s => s.textContent.trim().toLowerCase() === summaryName.toLowerCase() ||
-                         s.textContent.trim().toLowerCase().startsWith(summaryName.toLowerCase())
-                );
-                if (targetSummary && targetSummary.parentElement) {
-                    drillDownToDetails(targetSummary.parentElement, true);
-                }
-            }
-
-            // Khi bấm vào một Series cụ thể từ lưới thẻ:
-            function openSeriesFromDashboard(modelKey) {
-                const targetLink = Array.from(document.querySelectorAll('.sidebar li a')).find(a => {
-                    const onclickAttr = a.getAttribute('onclick') || '';
-                    return onclickAttr.includes(`'${modelKey}'`) && onclickAttr.includes(`'thongso'`);
-                });
-
-                if (targetLink) {
-                    allDetails.forEach(d => d.removeAttribute('open'));
-                    let curr = targetLink.parentElement;
-                    while (curr && curr.tagName !== 'BODY') {
-                        if (curr.tagName === 'DETAILS') curr.setAttribute('open', '');
-                        curr = curr.parentElement;
-                    }
-                    items.forEach(el => el.classList.remove('active-item'));
-                    targetLink.classList.add('active-item');
-                    document.body.classList.add('has-active');
-                    targetLink.scrollIntoView({ behavior: 'smooth', block: 'center' });
-                }
-
-                show_info(modelKey, 'thongso');
-            }
-
-            // =========================================================================
-            // [MỚI THÊM - MỤC 2] TÌM KIẾM NHANH TOÀN CỤC (INSTANT SEARCH)
-            // Tự động lập chỉ mục toàn bộ 401 dòng Series và hàng nghìn mã thiết bị trong Data
-            // =========================================================================
-            let searchIndex = [];
-
-            function buildSearchIndex() {
-                searchIndex = [];
-                let totalImagesCount = 0;
-
-                // Map từng key với đường dẫn thư mục trên Sidebar
-                const keyToBreadcrumbMap = {};
-                document.querySelectorAll('.sidebar li a').forEach(a => {
-                    const onclickAttr = a.getAttribute('onclick') || '';
-                    const m = onclickAttr.match(/show_info\('([^']+)'/);
-                    if (m && !keyToBreadcrumbMap[m[1]]) {
-                        const parts = [];
-                        let curr = a.parentElement;
-                        while (curr && !curr.classList.contains('sidebar')) {
-                            if (curr.tagName === 'DETAILS') {
-                                const s = curr.querySelector(':scope > summary');
-                                if (s && s.textContent.trim() !== 'KHÍ CỤ ĐIỆN') {
-                                    parts.unshift(s.textContent.trim());
-                                }
-                            }
-                            curr = curr.parentElement;
-                        }
-                        keyToBreadcrumbMap[m[1]] = parts.join(' › ');
-                    }
-                });
-
-                Object.keys(Data).forEach(key => {
-                    const entry = Data[key];
-                    if (!entry || !entry.images) return;
-                    const pathLabel = keyToBreadcrumbMap[key] || key;
-                    totalImagesCount += entry.images.length;
-
-                    // Thêm mục tìm kiếm cấp Series
-                    searchIndex.push({
-                        type: 'series',
-                        key: key,
-                        slideIdx: 1,
-                        title: pathLabel.split(' › ').pop() || key,
-                        path: pathLabel,
-                        count: entry.images.length,
-                        searchStr: (pathLabel + ' ' + key).toLowerCase()
-                    });
-
-                    // Thêm từng mã model cụ thể trong Series
-                    entry.images.forEach((imgSrc, idx) => {
-                        const modelCode = getModelCodeForSlide(entry, idx);
-                        let desc = '';
-                        if (entry.specs && Array.isArray(entry.specs[0][0]) && entry.specs[idx]) {
-                            const row0 = entry.specs[idx][0];
-                            if (row0 && row0[1]) desc = row0[1];
-                        }
-                        searchIndex.push({
-                            type: 'model',
-                            key: key,
-                            slideIdx: idx + 1,
-                            title: modelCode,
-                            path: pathLabel,
-                            thumb: imgSrc,
-                            searchStr: (modelCode + ' ' + desc + ' ' + pathLabel).toLowerCase()
-                        });
-                    });
-                });
-
-                // Cập nhật con số thống kê thực tế lên màn hình Dashboard
-                const statSeriesEl = document.getElementById('statSeries');
-                const statModelsEl = document.getElementById('statModels');
-                if (statSeriesEl) statSeriesEl.textContent = Object.keys(Data).length.toLocaleString('vi-VN');
-                if (statModelsEl) statModelsEl.textContent = totalImagesCount.toLocaleString('vi-VN');
-            }
-
-            function selectSearchResult(key, slideIdx) {
-                const dropdown = document.getElementById('searchResultsDropdown');
-                if (dropdown) dropdown.style.display = 'none';
-
-                // Mở nhánh cây tương ứng bên Sidebar
-                const targetLink = Array.from(document.querySelectorAll('.sidebar li a')).find(a => {
-                    const onclickAttr = a.getAttribute('onclick') || '';
-                    return onclickAttr.includes(`'${key}'`) && onclickAttr.includes(`'thongso'`);
-                });
-
-                if (targetLink) {
-                    allDetails.forEach(d => d.removeAttribute('open'));
-                    let curr = targetLink.parentElement;
-                    while (curr && curr.tagName !== 'BODY') {
-                        if (curr.tagName === 'DETAILS') curr.setAttribute('open', '');
-                        curr = curr.parentElement;
-                    }
-                    items.forEach(el => el.classList.remove('active-item'));
-                    targetLink.classList.add('active-item');
-                    document.body.classList.add('has-active');
-                    targetLink.scrollIntoView({ behavior: 'smooth', block: 'center' });
-                }
-
-                // Mở ngay ảnh & bảng thông số kỹ thuật của mã vừa tìm được
-                show_info(key, 'thongso', slideIdx);
-            }
-
-            function clearSearchInput() {
-                const input = document.getElementById('treeSearchInput');
-                const clearBtn = document.getElementById('clearSearchBtn');
-                const dropdown = document.getElementById('searchResultsDropdown');
-                if (input) {
-                    input.value = '';
-                    input.focus();
-                }
-                if (clearBtn) clearBtn.style.display = 'none';
-                if (dropdown) dropdown.style.display = 'none';
-            }
-
-            // =========================================================================
-            // [MỚI THÊM - MỤC 4] ĐIỀU KHIỂN MODAL PHÓNG TO ẢNH (LIGHTBOX ZOOM)
-            // =========================================================================
-            function openZoomModal() {
-                if (!currentModel || !Data[currentModel]) return;
-                const data = Data[currentModel];
-                const imgSrc = data.images[slideIndex - 1];
-                if (!imgSrc) return;
-
-                const modal = document.getElementById('imageZoomModal');
-                const modalImg = document.getElementById('zoomModalImg');
-                const modalTitle = document.getElementById('zoomModalTitle');
-
-                currentZoomScale = 1;
-                modalImg.style.transform = `scale(${currentZoomScale})`;
-                modalImg.src = imgSrc;
-                modalTitle.textContent = `${getModelCodeForSlide(data, slideIndex - 1)} (${slideIndex}/${data.images.length})`;
-                modal.style.display = 'flex';
-            }
-
-            function closeZoomModal(e) {
-                const modal = document.getElementById('imageZoomModal');
-                if (modal) modal.style.display = 'none';
-            }
-
-            function adjustZoom(delta) {
-                currentZoomScale = Math.min(3.5, Math.max(0.5, currentZoomScale + delta));
-                const modalImg = document.getElementById('zoomModalImg');
-                if (modalImg) modalImg.style.transform = `scale(${currentZoomScale})`;
-            }
-
-            function resetZoom() {
-                currentZoomScale = 1;
-                const modalImg = document.getElementById('zoomModalImg');
-                if (modalImg) modalImg.style.transform = 'scale(1)';
-            }
-
-            // Khởi tạo sự kiện Tìm kiếm, Phím tắt bàn phím và Lăn chuột Zoom khi trang tải xong
-            window.addEventListener('DOMContentLoaded', () => {
-                const catGrid = document.getElementById('dashboardCategoryGrid');
-                if (catGrid) initialRootGridHTML = catGrid.innerHTML;
-
-                buildSearchIndex();
-
-                const searchInput = document.getElementById('treeSearchInput');
-                const clearBtn = document.getElementById('clearSearchBtn');
-                const dropdown = document.getElementById('searchResultsDropdown');
-
-                if (searchInput) {
-                    searchInput.addEventListener('input', function () {
-                        const q = this.value.trim().toLowerCase();
-                        clearBtn.style.display = q.length > 0 ? 'block' : 'none';
-                        if (q.length < 1) {
-                            dropdown.style.display = 'none';
-                            return;
-                        }
-
-                        // Lọc tối đa 25 kết quả phù hợp nhất (ưu tiên khớp mã hoặc tên dòng)
-                        const tokens = q.split(/\s+/);
-                        const matches = searchIndex.filter(item =>
-                            tokens.every(t => item.searchStr.includes(t))
-                        ).slice(0, 25);
-
-                        if (matches.length === 0) {
-                            dropdown.innerHTML = `<div class="search-empty">Không tìm thấy thiết bị khớp với "<strong>${this.value}</strong>"</div>`;
-                        } else {
-                            dropdown.innerHTML = matches.map(m => {
-                                const safeKey = m.key.replace(/'/g, "\\'");
-                                if (m.type === 'series') {
-                                    return `
-                                        <div class="search-item series-match" onclick="selectSearchResult('${safeKey}', 1)">
-                                            <div class="s-badge">DÒNG</div>
-                                            <div class="s-info">
-                                                <div class="s-title">${m.title} <span class="s-count">(${m.count} ảnh)</span></div>
-                                                <div class="s-path">${m.path}</div>
-                                            </div>
-                                        </div>
-                                    `;
-                                } else {
-                                    return `
-                                        <div class="search-item model-match" onclick="selectSearchResult('${safeKey}', ${m.slideIdx})">
-                                            <img class="s-thumb" src="${m.thumb}" alt="${m.title}" loading="lazy">
-                                            <div class="s-info">
-                                                <div class="s-title">${m.title}</div>
-                                                <div class="s-path">${m.path}</div>
-                                            </div>
-                                        </div>
-                                    `;
-                                }
-                            }).join('');
-                        }
-                        dropdown.style.display = 'block';
-                    });
-                }
-
-                // Đóng dropdown tìm kiếm khi click ra ngoài
-                document.addEventListener('click', (e) => {
-                    if (dropdown && !e.target.closest('.search-box-wrapper')) {
-                        dropdown.style.display = 'none';
-                    }
-                });
-
-                // Hỗ trợ phím mũi tên Trái / Phải để chuyển ảnh và phím ESC để đóng Zoom
-                document.addEventListener('keydown', (e) => {
-                    if (e.target.tagName === 'INPUT') return;
-                    const zoomModal = document.getElementById('imageZoomModal');
-                    if (zoomModal && zoomModal.style.display === 'flex') {
-                        if (e.key === 'Escape') closeZoomModal();
-                        if (e.key === 'ArrowLeft') { changeSlide(-1); openZoomModal(); }
-                        if (e.key === 'ArrowRight') { changeSlide(1); openZoomModal(); }
-                        return;
-                    }
-                    const noiDung = document.getElementById('noiDung');
-                    if (noiDung && noiDung.style.display === 'flex') {
-                        if (e.key === 'ArrowLeft') changeSlide(-1);
-                        if (e.key === 'ArrowRight') changeSlide(1);
-                    }
-                });
-
-                // Lăn chuột phóng to / thu nhỏ ảnh trong Modal Zoom
-                const zoomBody = document.getElementById('zoomModalBody');
-                if (zoomBody) {
-                    zoomBody.addEventListener('wheel', (e) => {
-                        e.preventDefault();
-                        adjustZoom(e.deltaY < 0 ? 0.2 : -0.2);
-                    }, { passive: false });
-                }
-            });
-        </script>
+        <!-- Module Three.js điều khiển mô hình Tủ điện 3D tương tác -->
+        <script type="module" src="3d_cabinet.js"></script>
 
     </body>
-    <style>
-        /* =========================================================================
-           1. BỐ CỤC CHUNG & GIAO DIỆN CÔNG NGHIỆP HIỆN ĐẠI (MODERN INDUSTRIAL UI)
-           [NÂNG CẤP - MỤC 1] Sử dụng tone màu Slate & Emerald/Sky chuyên nghiệp,
-           font chữ Be Vietnam Pro sắc nét, thanh cuộn mượt mà.
-           ========================================================================= */
-        :root {
-            --bg-app: #f1f5f9;
-            --bg-card: #ffffff;
-            --primary-dark: #0f172a;
-            --primary-slate: #1e293b;
-            --accent-green: #10b981;
-            --accent-green-dark: #059669;
-            --accent-blue: #0284c7;
-            --border-light: #e2e8f0;
-            --text-main: #0f172a;
-            --text-muted: #64748b;
-            --shadow-card: 0 4px 20px -2px rgba(15, 23, 42, 0.08), 0 2px 6px -1px rgba(15, 23, 42, 0.04);
-        }
-
-        * {
-            box-sizing: border-box;
-        }
-
-        /* Tùy chỉnh thanh cuộn gọn đẹp */
-        ::-webkit-scrollbar {
-            width: 7px;
-            height: 7px;
-        }
-        ::-webkit-scrollbar-track {
-            background: #f1f5f9;
-            border-radius: 8px;
-        }
-        ::-webkit-scrollbar-thumb {
-            background: #cbd5e1;
-            border-radius: 8px;
-        }
-        ::-webkit-scrollbar-thumb:hover {
-            background: #94a3b8;
-        }
-
-        body {
-            margin: 0;
-            padding: clamp(10px, 1.2vw, 18px);
-            height: 100vh;
-            display: flex;
-            align-items: stretch;
-            gap: clamp(12px, 1.5vw, 20px);
-            font-family: 'Be Vietnam Pro', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif;
-            background-color: var(--bg-app);
-            color: var(--text-main);
-            overflow: hidden;
-        }
-
-        /* Khung bọc cây thư mục bên trái */
-        .sidebar {
-            flex: 0 0 max-content;
-            min-width: 320px;
-            max-width: 44vw;
-            background: var(--bg-card);
-            padding: 16px 22px 20px 16px;
-            border-radius: 8px;
-            border: 1px solid var(--border-light);
-            box-shadow: var(--shadow-card);
-            height: 100%;
-            overflow-y: auto;
-            overflow-x: hidden;
-        }
-
-        /* =========================================================================
-           [MỚI THÊM - MỤC 1 & MỤC 2] CSS HEADER SIDEBAR & Ô TÌM KIẾM NHANH
-           ========================================================================= */
-        .sidebar-header {
-            position: sticky;
-            top: -16px;
-            z-index: 30;
-            background: var(--bg-card);
-            padding-top: 4px;
-            padding-bottom: 12px;
-            margin-bottom: 10px;
-            border-bottom: 1px solid var(--border-light);
-        }
-
-        .brand-logo {
-            display: flex;
-            align-items: center;
-            gap: 10px;
-            padding: 10px 12px;
-            background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
-            color: white;
-            border-radius: 8px;
-            cursor: pointer;
-            margin-bottom: 10px;
-            box-shadow: 0 4px 12px rgba(15, 23, 42, 0.15);
-            transition: transform 0.2s ease;
-        }
-        .brand-logo:hover {
-            transform: translateY(-1px);
-        }
-        .brand-icon {
-            font-size: 22px;
-            background: rgba(16, 185, 129, 0.2);
-            border: 1px solid rgba(16, 185, 129, 0.4);
-            width: 38px;
-            height: 38px;
-            border-radius: 8px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-        }
-        .brand-text h1 {
-            margin: 0;
-            font-size: 14px;
-            font-weight: 700;
-            letter-spacing: 0.6px;
-            color: #34d399;
-        }
-        .brand-text p {
-            margin: 2px 0 0 0;
-            font-size: 12px;
-            color: #cbd5e1;
-        }
-
-        /* Ô tìm kiếm nhanh */
-        .search-box-wrapper {
-            position: relative;
-            width: 100%;
-            margin-bottom: 8px;
-        }
-        .search-icon {
-            position: absolute;
-            left: 11px;
-            top: 50%;
-            transform: translateY(-50%);
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            color: var(--text-muted);
-            pointer-events: none;
-        }
-        #treeSearchInput {
-            width: 100%;
-            padding: 9px 32px 9px 34px;
-            font-family: inherit;
-            font-size: 13px;
-            border: 1.5px solid #cbd5e1;
-            border-radius: 8px;
-            background-color: #f8fafc;
-            color: var(--text-main);
-            outline: none;
-            transition: all 0.2s ease;
-        }
-        #treeSearchInput:focus {
-            background-color: #ffffff;
-            border-color: var(--accent-green);
-            box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.15);
-        }
-        .clear-search-btn {
-            display: none;
-            position: absolute;
-            right: 8px;
-            top: 50%;
-            transform: translateY(-50%);
-            border: none;
-            background: #e2e8f0;
-            color: #475569;
-            width: 20px;
-            height: 20px;
-            border-radius: 8px;
-            font-size: 14px;
-            line-height: 1;
-            cursor: pointer;
-        }
-        .clear-search-btn:hover {
-            background: #cbd5e1;
-        }
-
-        /* Dropdown gợi ý kết quả tìm kiếm */
-        .search-results-dropdown {
-            display: none;
-            position: absolute;
-            top: calc(100% + 6px);
-            left: 0;
-            right: 0;
-            max-height: 360px;
-            overflow-y: auto;
-            background: #ffffff;
-            border: 1px solid #cbd5e1;
-            border-radius: 8px;
-            box-shadow: 0 12px 28px rgba(15, 23, 42, 0.18);
-            z-index: 100;
-            padding: 6px;
-        }
-        .search-item {
-            display: flex;
-            align-items: center;
-            gap: 10px;
-            padding: 8px 10px;
-            border-radius: 8px;
-            cursor: pointer;
-            transition: background-color 0.15s ease;
-            border-bottom: 1px solid #f1f5f9;
-        }
-        .search-item:last-child {
-            border-bottom: none;
-        }
-        .search-item:hover {
-            background-color: #ecfdf5;
-        }
-        .s-badge {
-            font-size: 10px;
-            font-weight: 700;
-            background: #e0f2fe;
-            color: #0369a1;
-            padding: 4px 6px;
-            border-radius: 4px;
-            flex-shrink: 0;
-        }
-        .s-thumb {
-            width: 38px;
-            height: 38px;
-            object-fit: contain;
-            background: #f8fafc;
-            border: 1px solid #e2e8f0;
-            border-radius: 8px;
-            flex-shrink: 0;
-        }
-        .s-info {
-            min-width: 0;
-            flex: 1;
-        }
-        .s-title {
-            font-size: 13px;
-            font-weight: 600;
-            color: #0f172a;
-            white-space: nowrap;
-            overflow: hidden;
-            text-overflow: ellipsis;
-        }
-        .s-count {
-            font-weight: 500;
-            font-size: 11px;
-            color: #059669;
-        }
-        .s-path {
-            font-size: 11px;
-            color: #64748b;
-            white-space: nowrap;
-            overflow: hidden;
-            text-overflow: ellipsis;
-        }
-        .search-empty {
-            padding: 14px;
-            text-align: center;
-            font-size: 13px;
-            color: #64748b;
-        }
-
-        /* Nút tiện ích nhanh trên Sidebar */
-        .sidebar-quick-actions {
-            display: flex;
-            gap: 8px;
-        }
-        .quick-btn {
-            flex: 1;
-            padding: 6px 10px;
-            font-family: inherit;
-            font-size: 12px;
-            font-weight: 600;
-            color: #334155;
-            background: #f1f5f9;
-            border: 1px solid #cbd5e1;
-            border-radius: 8px;
-            cursor: pointer;
-            transition: all 0.15s ease;
-        }
-        .quick-btn:hover {
-            background: #e2e8f0;
-            color: #0f172a;
-        }
-
-        /* =========================================================================
-           2. CSS CÂY THƯ MỤC PHÂN CẤP HIỆN ĐẠI & ĐƯỜNG DẪN NHÁNH CÂY (TREE-LINE)
-           [NÂNG CẤP - MỤC 1] Phân biệt màu sắc theo từng cấp độ sâu của thư mục
-           ========================================================================= */
-        ul {
-            list-style: none;
-            padding-left: 16px;
-            margin: 4px 0 4px 10px;
-            /* Đường kẻ dẫn hướng nhánh cây thư mục */
-            border-left: 1.5px dashed #cbd5e1;
-        }
-
-        summary, li a {
-            border: 1.5px solid #cbd5e1;
-            border-radius: 8px;
-            padding: 6px 12px;
-            margin: 5px 0;
-            width: fit-content;
-            max-width: 100%;
-            font-size: clamp(13px, 1.05vw, 14.5px);
-            font-weight: 500;
-            line-height: 1.35;
-            white-space: normal;
-            word-break: break-word;
-            cursor: pointer;
-            background-color: #f8fafc;
-            color: #1e293b;
-            outline: none;
-            box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
-            transition: transform 0.18s ease, opacity 0.18s ease, background-color 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease;
-            transform-origin: left center;
-        }
-
-        /* Cấp gốc: KHÍ CỤ ĐIỆN */
-        .sidebar > details > summary {
-            background: linear-gradient(135deg, #059669 0%, #10b981 100%);
-            color: #ffffff;
-            border-color: #047857;
-            font-weight: 700;
-            font-size: 15px;
-            letter-spacing: 0.4px;
-            padding: 8px 16px;
-            box-shadow: 0 3px 10px rgba(16, 185, 129, 0.25);
-        }
-
-        /* Cấp 1: 5 Nhóm lớn (BỘ ĐIỀU KHIỂN TRUNG TÂM, KHÍ CỤ ĐÓNG CẮT, KHÍ CỤ ĐIỀU KHIỂN...) */
-        .sidebar > details > ul > li > details > summary {
-            background-color: #1e293b;
-            color: #f8fafc;
-            border-color: #0f172a;
-            font-weight: 600;
-            padding: 7px 14px;
-        }
-
-        /* Cấp 2: 17 Danh mục thiết bị (PLC, HMI, MCB, Biến tần, Contactor, Servo...) */
-        .sidebar > details > ul > li > details > ul > li > details > summary {
-            background-color: #ecfdf5;
-            color: #065f46;
-            border-color: #6ee7b7;
-            font-weight: 600;
-        }
-
-        /* Cấp 3: Các hãng sản xuất (ABB, Siemens, Mitsubishi, Omron, Schneider...) */
-        .sidebar > details > ul > li > details > ul > li > details > ul > li > details > summary {
-            background-color: #f0f9ff;
-            color: #075985;
-            border-color: #7dd3fc;
-            font-weight: 600;
-        }
-
-        /* Nút bấm cuối cùng: Cấu tạo & Thông số kỹ thuật */
-        li a {
-            display: inline-block;
-            color: #0f766e;
-            background-color: #f0fdfa;
-            border-color: #5eead4;
-            font-weight: 600;
-            font-size: 13px;
-            text-decoration: none;
-            padding: 5px 11px;
-        }
-
-        summary:hover, li a:hover {
-            background-color: #d1fae5 !important;
-            color: #065f46 !important;
-            border-color: #10b981 !important;
-            transform: translateX(2px);
-        }
-
-        /* Làm mờ các nhánh không chọn khi đang tập trung vào 1 mục */
-        body.has-active summary,
-        body.has-active li a {
-            opacity: 0.48;
-        }
-
-        /* Mục đang chọn: Rõ nét 100%, phóng to nhẹ, nổi bật */
-        body.has-active summary.active-item,
-        body.has-active li a.active-item {
-            opacity: 1;
-            transform: scale(1.05);
-            background: linear-gradient(135deg, #10b981 0%, #059669 100%) !important;
-            color: #ffffff !important;
-            border-color: #047857 !important;
-            font-weight: 700;
-            box-shadow: 0 4px 12px rgba(16, 185, 129, 0.3);
-        }
-
-        /* Các mục con nằm trong mục đang chọn cũng hiện rõ 100% */
-        body.has-active details:has(> summary.active-item) summary,
-        body.has-active details:has(> summary.active-item) li a {
-            opacity: 1;
-        }
-
-        /* =========================================================================
-           [MỚI THÊM - MỤC 3] CSS MÀN HÌNH TRANG CHỦ TỔNG QUAN (WELCOME DASHBOARD)
-           ========================================================================= */
-        .welcome-dashboard {
-            flex: 1;
-            min-width: 0;
-            height: 100%;
-            display: flex;
-            flex-direction: column;
-            gap: 16px;
-            overflow-y: auto;
-            padding-right: 4px;
-        }
-
-        .dashboard-hero {
-            background: linear-gradient(135deg, #0f172a 0%, #1e293b 60%, #064e3b 100%);
-            color: #ffffff;
-            padding: clamp(18px, 2.2vw, 28px);
-            border-radius: 8px;
-            box-shadow: var(--shadow-card);
-        }
-        .hero-badge {
-            display: inline-block;
-            font-size: 11px;
-            font-weight: 700;
-            letter-spacing: 0.8px;
-            background: rgba(16, 185, 129, 0.2);
-            color: #34d399;
-            border: 1px solid rgba(52, 211, 153, 0.35);
-            padding: 4px 10px;
-            border-radius: 8px;
-            margin-bottom: 10px;
-        }
-        .dashboard-hero h2 {
-            margin: 0 0 8px 0;
-            font-size: clamp(20px, 2vw, 26px);
-            font-weight: 700;
-        }
-        .dashboard-hero p {
-            margin: 0;
-            font-size: 13.5px;
-            color: #cbd5e1;
-            max-width: 780px;
-            line-height: 1.5;
-        }
-
-        .stats-grid {
-            display: grid;
-            grid-template-columns: repeat(4, 1fr);
-            gap: 12px;
-        }
-        .stat-card {
-            background: rgba(255, 255, 255, 0.08);
-            border: 1px solid rgba(255, 255, 255, 0.14);
-            backdrop-filter: blur(8px);
-            padding: 12px 14px;
-            border-radius: 8px;
-            display: flex;
-            flex-direction: column;
-        }
-        .stat-value {
-            font-size: clamp(20px, 2vw, 26px);
-            font-weight: 700;
-            color: #34d399;
-        }
-        .stat-label {
-            font-size: 12px;
-            color: #e2e8f0;
-            margin-top: 3px;
-        }
-
-        .dashboard-section-title {
-            display: flex;
-            align-items: baseline;
-            justify-content: space-between;
-            padding: 0 4px;
-        }
-        .dashboard-section-title span {
-            font-size: 14px;
-            font-weight: 700;
-            color: #1e293b;
-            letter-spacing: 0.4px;
-        }
-        .dashboard-section-title small {
-            font-size: 12px;
-            color: #64748b;
-        }
-
-        /* Lưới 3 cột thẻ hình ảnh danh mục thiết bị theo mẫu CADIVI */
-        .category-cards-grid {
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 20px;
-            padding-bottom: 18px;
-        }
-        .cat-card {
-            background: #ffffff;
-            border: 1px solid #e2e8f0;
-            border-radius: 4px;
-            padding: 0;
-            display: flex;
-            flex-direction: column;
-            cursor: pointer;
-            box-shadow: 0 2px 8px rgba(15, 23, 42, 0.06);
-            transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
-            overflow: hidden;
-        }
-        .cat-card:hover {
-            transform: translateY(-4px);
-            border-color: var(--accent-green);
-            box-shadow: 0 10px 24px rgba(15, 23, 42, 0.14);
-        }
-        .cat-img-box {
-            width: 100%;
-            height: 185px;
-            background: linear-gradient(180deg, #f8fafc 0%, #ffffff 100%);
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            padding: 16px;
-            overflow: hidden;
-        }
-        .cat-img-box img {
-            width: 100%;
-            height: 100%;
-            object-fit: contain;
-            transition: transform 0.3s ease;
-        }
-        .cat-card:hover .cat-img-box img {
-            transform: scale(1.07);
-        }
-        .cat-title-bar {
-            background: #efefef;
-            padding: 13px 10px;
-            text-align: center;
-            border-top: 1px solid #e2e8f0;
-            min-height: 48px;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            justify-content: center;
-            gap: 3px;
-            transition: background-color 0.2s ease, color 0.2s ease;
-        }
-        .cat-title-bar h4 {
-            margin: 0;
-            font-size: 13px;
-            font-weight: 700;
-            color: #1e293b;
-            text-transform: uppercase;
-            letter-spacing: 0.3px;
-            line-height: 1.35;
-        }
-        .cat-subtitle {
-            font-size: 11.5px;
-            color: #64748b;
-            font-weight: 500;
-        }
-        .cat-card:hover .cat-title-bar {
-            background: #10b981;
-        }
-        .cat-card:hover .cat-title-bar h4 {
-            color: #ffffff;
-        }
-        .cat-card:hover .cat-subtitle {
-            color: #ecfdf5;
-        }
-
-        /* Thanh điều hướng lùi / Breadcrumb trên Dashboard */
-        .dashboard-nav-bar {
-            display: flex;
-            align-items: center;
-            gap: 12px;
-            background: #ffffff;
-            padding: 10px 16px;
-            border-radius: 8px;
-            border: 1px solid var(--border-light);
-            box-shadow: 0 1px 3px rgba(15, 23, 42, 0.05);
-            flex-wrap: wrap;
-        }
-        .dash-back-btn {
-            display: inline-flex;
-            align-items: center;
-            padding: 6px 13px;
-            font-family: inherit;
-            font-size: 12.5px;
-            font-weight: 600;
-            color: #1e293b;
-            background: #f8fafc;
-            border: 1.5px solid #cbd5e1;
-            border-radius: 6px;
-            cursor: pointer;
-            transition: all 0.15s ease;
-        }
-        .dash-back-btn:hover {
-            background: #e2e8f0;
-            color: #059669;
-            border-color: #10b981;
-        }
-        .mini-back-btn {
-            padding: 4px 10px;
-            font-size: 12px;
-            background: #ecfdf5;
-            color: #059669;
-            border-color: #6ee7b7;
-        }
-        .mini-back-btn:hover {
-            background: #10b981;
-            color: #ffffff;
-            border-color: #059669;
-        }
-        .dash-breadcrumb {
-            display: flex;
-            align-items: center;
-            flex-wrap: wrap;
-            gap: 6px;
-            font-size: 13px;
-        }
-        .dash-crumb-link {
-            cursor: pointer;
-            padding: 3px 8px;
-            border-radius: 6px;
-            color: #059669;
-            font-weight: 600;
-            background: #ecfdf5;
-            transition: background 0.15s;
-        }
-        .dash-crumb-link:hover {
-            background: #d1fae5;
-        }
-        .dash-crumb-sep {
-            color: #94a3b8;
-            font-weight: bold;
-        }
-        .dash-crumb-current {
-            font-weight: 700;
-            color: #0f172a;
-            padding: 3px 6px;
-        }
-
-        /* =========================================================================
-           3. CSS KHUNG NỘI DUNG BÊN PHẢI, BREADCRUMB, SLIDER & THUMBNAIL STRIP
-           [NÂNG CẤP - MỤC 2 & MỤC 4]
-           ========================================================================= */
-        .main-content {
-            flex: 1;
-            min-width: 0;
-            height: 100%;
-            display: none; 
-            flex-direction: column;
-            gap: 12px;
-        }
-
-        /* Thanh công cụ đầu trang: Breadcrumb + Nút chuyển chế độ */
-        .content-toolbar {
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            gap: 12px;
-            background: var(--bg-card);
-            padding: 10px 16px;
-            border-radius: 8px;
-            border: 1px solid var(--border-light);
-            box-shadow: var(--shadow-card);
-            flex-wrap: wrap;
-        }
-        .breadcrumb-bar {
-            display: flex;
-            align-items: center;
-            flex-wrap: wrap;
-            gap: 6px;
-            font-size: 13px;
-            color: #475569;
-        }
-        .bc-home {
-            cursor: pointer;
-            font-weight: 600;
-            color: #059669;
-            padding: 3px 8px;
-            border-radius: 8px;
-            background: #ecfdf5;
-            transition: background-color 0.15s;
-        }
-        .bc-home:hover {
-            background: #d1fae5;
-        }
-        .bc-sep {
-            color: #94a3b8;
-            font-weight: bold;
-        }
-        .bc-item {
-            cursor: pointer;
-            padding: 3px 8px;
-            border-radius: 6px;
-            color: #475569;
-            font-weight: 500;
-            transition: background-color 0.15s ease, color 0.15s ease;
-        }
-        .bc-item:hover {
-            background: #ecfdf5;
-            color: #059669;
-        }
-        .bc-current {
-            color: #0f172a;
-            font-weight: 700;
-        }
-
-        .view-mode-actions {
-            display: flex;
-            align-items: center;
-            gap: 8px;
-        }
-        .mode-btn {
-            font-family: inherit;
-            font-size: 12.5px;
-            font-weight: 600;
-            padding: 6px 12px;
-            border-radius: 8px;
-            border: 1.5px solid #cbd5e1;
-            background: #f8fafc;
-            color: #334155;
-            cursor: pointer;
-            transition: all 0.18s ease;
-        }
-        .mode-btn:hover {
-            border-color: #10b981;
-            color: #059669;
-        }
-        .mode-btn.active {
-            background: #10b981;
-            color: #ffffff;
-            border-color: #059669;
-            box-shadow: 0 2px 8px rgba(16, 185, 129, 0.25);
-        }
-        .zoom-trigger-btn {
-            background: #f0f9ff;
-            color: #0369a1;
-            border-color: #bae6fd;
-        }
-        .zoom-trigger-btn:hover {
-            background: #e0f2fe;
-            border-color: #0284c7;
-            color: #075985;
-        }
-
-        /* Khung trình chiếu ảnh chính */
-        .banner-slider {
-            position: relative;
-            width: 100%;
-            flex: 1;
-            min-height: 200px;
-            background: radial-gradient(circle at center, #ffffff 0%, #f8fafc 100%);
-            border-radius: 8px;
-            border: 1px solid var(--border-light);
-            box-shadow: var(--shadow-card);
-            overflow: hidden;
-        }
-
-        .slide-image-title {
-            position: absolute;
-            top: 14px;
-            left: 14px;
-            z-index: 10;
-            background-color: rgba(15, 23, 42, 0.88);
-            backdrop-filter: blur(6px);
-            border: 1.5px solid #10b981;
-            border-radius: 8px;
-            padding: 6px 14px;
-            font-size: clamp(12.5px, 1.1vw, 15px);
-            font-weight: 700;
-            color: #ffffff;
-            box-shadow: 0 4px 12px rgba(15, 23, 42, 0.2);
-            pointer-events: none;
-            max-width: calc(100% - 140px);
-            white-space: nowrap;
-            overflow: hidden;
-            text-overflow: ellipsis;
-            display: none;
-        }
-
-        /* Bộ đếm số thứ tự ảnh góc phải trên */
-        .slide-counter {
-            position: absolute;
-            top: 14px;
-            right: 14px;
-            z-index: 10;
-            background-color: rgba(255, 255, 255, 0.92);
-            border: 1px solid #cbd5e1;
-            border-radius: 8px;
-            padding: 5px 12px;
-            font-size: 12px;
-            font-weight: 700;
-            color: #334155;
-            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
-            pointer-events: none;
-        }
-
-        .slide {
-            display: none;
-            width: 100%;
-            height: 100%;
-        }
-
-        .slide img {
-            width: 100%;
-            height: 100%;
-            object-fit: contain;
-            padding: 24px 55px 32px 55px;
-            box-sizing: border-box;
-            cursor: zoom-in;
-            transition: transform 0.25s ease;
-        }
-
-        /* Hai nút bấm qua lại (< >) */
-        .prev, .next {
-            cursor: pointer;
-            position: absolute;
-            top: 50%;
-            transform: translateY(-50%);
-            width: 40px;
-            height: 40px;
-            background-color: rgba(15, 23, 42, 0.45);
-            color: white;
-            font-weight: bold;
-            font-size: 18px;
-            border-radius: 8px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            user-select: none;
-            transition: all 0.2s ease;
-            z-index: 12;
-        }
-        .prev { left: 14px; }
-        .next { right: 14px; }
-        .prev:hover, .next:hover {
-            background-color: #10b981;
-            transform: translateY(-50%) scale(1.08);
-        }
-
-        /* Các dấu chấm bên dưới ảnh */
-        .dots-container {
-            position: absolute;
-            bottom: 10px;
-            width: 100%;
-            text-align: center;
-            z-index: 10;
-        }
-        .dot {
-            cursor: pointer;
-            height: 7px;
-            width: 7px;
-            margin: 0 3px;
-            background-color: #cbd5e1;
-            border-radius: 4px;
-            display: inline-block;
-            transition: all 0.3s ease;
-        }
-        .dot.active {
-            width: 22px;
-            background-color: #10b981; 
-        }
-
-        /* [MỚI THÊM - MỤC 4] Dải ảnh thu nhỏ (Thumbnail Strip) */
-        .thumbnail-strip-wrapper {
-            background: var(--bg-card);
-            border: 1px solid var(--border-light);
-            border-radius: 8px;
-            padding: 8px 10px;
-            box-shadow: var(--shadow-card);
-            flex-shrink: 0;
-        }
-        .thumbnail-strip {
-            display: flex;
-            align-items: center;
-            gap: 8px;
-            overflow-x: auto;
-            padding-bottom: 4px;
-        }
-        .thumb-item {
-            flex: 0 0 88px;
-            height: 64px;
-            border: 1.5px solid #e2e8f0;
-            border-radius: 8px;
-            background: #f8fafc;
-            padding: 4px;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            justify-content: space-between;
-            cursor: pointer;
-            transition: all 0.18s ease;
-            overflow: hidden;
-        }
-        .thumb-item:hover {
-            border-color: #6ee7b7;
-            background: #ffffff;
-            transform: translateY(-1px);
-        }
-        .thumb-item.active {
-            border-color: #10b981;
-            background: #ecfdf5;
-            box-shadow: 0 0 0 2px rgba(16, 185, 129, 0.2);
-        }
-        .thumb-item img {
-            width: 100%;
-            height: 38px;
-            object-fit: contain;
-        }
-        .thumb-label {
-            font-size: 10px;
-            font-weight: 600;
-            color: #334155;
-            width: 100%;
-            text-align: center;
-            white-space: nowrap;
-            overflow: hidden;
-            text-overflow: ellipsis;
-        }
-        .thumb-item.active .thumb-label {
-            color: #047857;
-            font-weight: 700;
-        }
-
-        /* =========================================================================
-           4. CSS KHUNG BẢNG THÔNG SỐ KỸ THUẬT
-           ========================================================================= */
-        .spec-box {
-            background: var(--bg-card);
-            padding: 14px 16px;
-            border-radius: 8px;
-            border: 1px solid var(--border-light);
-            box-shadow: var(--shadow-card);
-            max-height: 38%;
-            overflow-y: auto;
-            display: none;
-        }
-        .spec-box-header {
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            margin-bottom: 10px;
-            padding-bottom: 8px;
-            border-bottom: 2px solid #10b981;
-            flex-wrap: wrap;
-            gap: 6px;
-        }
-        #specHeaderTitle {
-            font-size: 14px;
-            font-weight: 700;
-            color: #0f172a;
-        }
-        .spec-hint {
-            font-size: 11.5px;
-            color: #64748b;
-        }
-
-        table {
-            border-collapse: collapse;
-            width: 100%;
-            border-radius: 8px;
-            overflow: hidden;
-        }
-        th, td {
-            border: 1px solid #e2e8f0;
-            padding: 9px 14px;
-            font-size: clamp(13px, 1.05vw, 14.5px);
-            text-align: left;
-            line-height: 1.45;
-        }
-        th { 
-            background-color: #0f172a;
-            color: #ffffff;
-            font-weight: 600;
-            width: 34%;
-        }
-        tr:nth-child(even) td {
-            background-color: #f8fafc;
-        }
-        tr:hover td {
-            background-color: #ecfdf5;
-        }
-        td:first-child {
-            font-weight: 600;
-            color: #1e293b;
-        }
-
-        /* =========================================================================
-           [MỚI THÊM - MỤC 4] CSS MODAL PHÓNG TO ẢNH (LIGHTBOX ZOOM)
-           ========================================================================= */
-        .zoom-modal {
-            display: none;
-            position: fixed;
-            inset: 0;
-            background: rgba(15, 23, 42, 0.88);
-            backdrop-filter: blur(6px);
-            z-index: 9999;
-            flex-direction: column;
-        }
-        .zoom-modal-header {
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            padding: 12px 24px;
-            background: rgba(15, 23, 42, 0.95);
-            border-bottom: 1px solid rgba(255, 255, 255, 0.12);
-            color: white;
-        }
-        .zoom-modal-title {
-            font-size: 15px;
-            font-weight: 700;
-            color: #34d399;
-        }
-        .zoom-controls {
-            display: flex;
-            gap: 8px;
-        }
-        .zoom-controls button {
-            font-family: inherit;
-            font-size: 12.5px;
-            font-weight: 600;
-            padding: 6px 12px;
-            border-radius: 8px;
-            border: 1px solid rgba(255, 255, 255, 0.2);
-            background: rgba(255, 255, 255, 0.1);
-            color: white;
-            cursor: pointer;
-        }
-        .zoom-controls button:hover {
-            background: rgba(255, 255, 255, 0.22);
-        }
-        .zoom-close-btn {
-            background: #ef4444 !important;
-            border-color: #dc2626 !important;
-        }
-        .zoom-modal-body {
-            flex: 1;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            overflow: auto;
-            padding: 24px;
-        }
-        #zoomModalImg {
-            max-width: 88vw;
-            max-height: 82vh;
-            object-fit: contain;
-            background: white;
-            padding: 16px;
-            border-radius: 8px;
-            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
-            transition: transform 0.15s ease;
-        }
-
-        /* =========================================================================
-           5. RESPONSIVE TỰ ĐỘNG FIT MÀN HÌNH NHỎ / ĐIỆN THOẠI / TABLET
-           ========================================================================= */
-        @media (max-width: 900px) {
-            body {
-                flex-direction: column;
-                height: auto;
-                min-height: 100vh;
-                overflow: auto;
-                padding: 10px;
-                gap: 14px;
-            }
-            .sidebar {
-                flex: none;
-                width: 100%;
-                max-width: 100%;
-                height: auto;
-                max-height: 48vh;
-            }
-            .welcome-dashboard,
-            .main-content {
-                width: 100%;
-                height: auto;
-            }
-            .stats-grid {
-                grid-template-columns: repeat(2, 1fr);
-            }
-            .banner-slider {
-                flex: none;
-                height: clamp(240px, 42vh, 360px);
-            }
-            .spec-box {
-                max-height: none;
-            }
-        }
-    </style>
 </html>
