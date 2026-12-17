@@ -48,47 +48,84 @@
         }
         </script>
 
+        <!-- Font chữ Roboto (đồng bộ theo giao diện hanmyviet.vn, hỗ trợ đầy đủ tiếng Việt) -->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet">
+
         <link rel="stylesheet" href="style.css">
     </head>
     <body>
-        <div class="sidebar">
-            <!-- =========================================================================
-                 [MỚI THÊM - MỤC 1 & MỤC 2] HEADER SIDEBAR & THANH TÌM KIẾM NHANH TOÀN CỤC
-                 ========================================================================= -->
-            <div class="sidebar-header">
-                <div class="brand-logo" onclick="resetToRootDashboard(); showWelcomeDashboard();" title="Quay về Trang chủ Tổng quan">
-                    <!-- [ĐÃ SỬA SEO] Đổi thẻ H1 sang từ khóa tiếng Việt chính -->
-                    <div class="brand-text">
-                        <h1>THƯ VIỆN KHÍ CỤ ĐIỆN</h1>
-                        <p>Thiết Bị Tự Động Hóa Công Nghiệp</p>
+        <!-- =========================================================================
+             HEADER 2 TẦNG TOÀN MÀN HÌNH (PHONG CÁCH HANMYVIET.VN)
+             Tầng 1: Tên thương hiệu (chỉ chữ, không icon) bên trái + Thanh tìm kiếm bên phải
+             Tầng 2: Nút Dropdown "DANH MỤC THIẾT BỊ" (2 cột) + Link "Trang chủ"
+             ========================================================================= -->
+        <header class="site-header">
+            <div class="header-top-bar">
+                <div class="header-inner">
+                    <div class="brand-logo" onclick="navigateBreadcrumbHome()" title="Quay về Trang chủ Tổng quan">
+                        <div class="brand-text">
+                            <h1>THƯ VIỆN KHÍ CỤ ĐIỆN</h1>
+                            <p>Thiết Bị Tự Động Hóa Công Nghiệp</p>
+                        </div>
+                    </div>
+
+                    <!-- Ô tìm kiếm nhanh mã thiết bị, dòng series, hãng sản xuất -->
+                    <div class="search-box-wrapper">
+                        <span class="search-icon">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                                <circle cx="11" cy="11" r="8"></circle>
+                                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                            </svg>
+                        </span>
+                        <input type="text" id="treeSearchInput" placeholder="Tìm nhanh mã thiết bị (VD: S7-1200, ACS580, LC1D...)" autocomplete="off">
+                        <button type="button" id="clearSearchBtn" class="clear-search-btn" onclick="clearSearchInput()" title="Xóa tìm kiếm">&times;</button>
+                        <button type="button" class="search-submit-btn" onclick="triggerSearchFocus()" title="Tìm kiếm nhanh">
+                            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                                <circle cx="11" cy="11" r="8"></circle>
+                                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                            </svg>
+                        </button>
+                        <!-- Khung gợi ý kết quả tìm kiếm thả xuống -->
+                        <div id="searchResultsDropdown" class="searchResultsDropdown search-results-dropdown"></div>
                     </div>
                 </div>
-
-                <!-- Ô tìm kiếm nhanh mã thiết bị, dòng series, hãng sản xuất -->
-                <div class="search-box-wrapper">
-                    <span class="search-icon">
-                        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-                            <circle cx="11" cy="11" r="8"></circle>
-                            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
-                        </svg>
-                    </span>
-                    <input type="text" id="treeSearchInput" placeholder="Tìm nhanh mã (VD: S7-1200, ACS580, MC-22b...)" autocomplete="off">
-                    <button id="clearSearchBtn" class="clear-search-btn" onclick="clearSearchInput()" title="Xóa tìm kiếm">&times;</button>
-                    <!-- Khung gợi ý kết quả tìm kiếm thả xuống -->
-                    <div id="searchResultsDropdown" class="searchResultsDropdown search-results-dropdown"></div>
-                </div>
-
-                <!-- Thanh nút tiện ích nhanh trên Sidebar -->
-                <div class="sidebar-quick-actions">
-                    <button type="button" class="quick-btn" onclick="resetToRootDashboard(); showWelcomeDashboard();">Trang chủ</button>
-                    <button type="button" class="quick-btn" onclick="collapseAllTree()">Thu gọn cây</button>
-                </div>
             </div>
-            <!-- ================= KẾT THÚC PHẦN HEADER MỚI THÊM ================= -->
+
+            <nav class="header-nav-bar" aria-label="Điều hướng chính">
+                <div class="header-inner nav-inner">
+                    <div class="category-menu-anchor" id="categoryMenuAnchor">
+                        <button type="button" class="nav-category-btn" id="btnCategoryDropdown" onclick="toggleCategoryDropdown(event)" aria-expanded="false" aria-controls="categoryDropdownPanel">
+                            <svg class="cat-burger-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                                <line x1="3" y1="6" x2="21" y2="6"></line>
+                                <line x1="3" y1="12" x2="21" y2="12"></line>
+                                <line x1="3" y1="18" x2="21" y2="18"></line>
+                            </svg>
+                            <span>DANH MỤC THIẾT BỊ</span>
+                            <svg class="cat-caret-icon" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+                                <polyline points="6 9 12 15 18 9"></polyline>
+                            </svg>
+                        </button>
+
+                        <!-- Menu xổ xuống 2 cột: Trái = 5 nhóm chính | Phải = Chỉ danh sách khí cụ (tự đọc từ cây gốc) -->
+                        <div class="category-mega-dropdown" id="categoryDropdownPanel" role="menu">
+                            <div class="mega-groups-col" id="megaGroupsCol"></div>
+                            <div class="mega-items-col" id="megaItemsCol"></div>
+                        </div>
+                    </div>
+
+                    <button type="button" class="nav-home-link" onclick="navigateBreadcrumbHome()">Trang chủ</button>
+                </div>
+            </nav>
+        </header>
+
+        <!-- NGUỒN DỮ LIỆU CÂY THƯ MỤC GỐC (ẨN GIAO DIỆN SIDEBAR, GIỮ NGUYÊN 100% CẤU TRÚC) -->
+        <div class="sidebar sidebar-data-tree" aria-hidden="true">
 
             <!-- CÂY THƯ MỤC GỐC CỦA BẠN (GIỮ NGUYÊN 100%) -->
             <details open>
-            <summary>KHÍ CỤ ĐIỆN</summary>
+            <summary>DANH MỤC THIẾT BỊ</summary>
             <ul>
                 <li>
                     <details>
@@ -595,7 +632,41 @@
                                                 </ul>
                                             </details>
                                         </li>
-                                    </ul>
+                                                                            <li>
+                                            <details>
+                                                <summary>Wecon</summary>
+                                                <ul>
+                                                    <li>
+                                                        <details>
+                                                            <summary>LX3V Series</summary>
+                                                            <ul>
+                                                                <li><a onclick="show_info('PLC_WECON_LX3V Series', 'cautao')">Cấu tạo</a></li>
+                                                                <li><a onclick="show_info('PLC_WECON_LX3V Series', 'thongso')">Thông số kỹ thuật</a></li>
+                                                            </ul>
+                                                        </details>
+                                                    </li>
+                                                    <li>
+                                                        <details>
+                                                            <summary>LX5V Series</summary>
+                                                            <ul>
+                                                                <li><a onclick="show_info('PLC_WECON_LX5V Series', 'cautao')">Cấu tạo</a></li>
+                                                                <li><a onclick="show_info('PLC_WECON_LX5V Series', 'thongso')">Thông số kỹ thuật</a></li>
+                                                            </ul>
+                                                        </details>
+                                                    </li>
+                                                    <li>
+                                                        <details>
+                                                            <summary>Wecon PLC Series</summary>
+                                                            <ul>
+                                                                <li><a onclick="show_info('PLC_WECON_Wecon PLC Series', 'cautao')">Cấu tạo</a></li>
+                                                                <li><a onclick="show_info('PLC_WECON_Wecon PLC Series', 'thongso')">Thông số kỹ thuật</a></li>
+                                                            </ul>
+                                                        </details>
+                                                    </li>
+                                                </ul>
+                                            </details>
+                                        </li>
+</ul>
                                 </details>
                             </li>
                         </ul>
@@ -1279,7 +1350,109 @@
                                                 </ul>
                                             </details>
                                         </li>
-                                    </ul>
+                                                                            <li>
+                                            <details>
+                                                <summary>Autonics</summary>
+                                                <ul>
+                                                    <li>
+                                                        <details>
+                                                            <summary>Autonics HMI Series</summary>
+                                                            <ul>
+                                                                <li><a onclick="show_info('HMI_AUTONICS_Autonics HMI Series', 'cautao')">Cấu tạo</a></li>
+                                                                <li><a onclick="show_info('HMI_AUTONICS_Autonics HMI Series', 'thongso')">Thông số kỹ thuật</a></li>
+                                                            </ul>
+                                                        </details>
+                                                    </li>
+                                                    <li>
+                                                        <details>
+                                                            <summary>GP Series</summary>
+                                                            <ul>
+                                                                <li><a onclick="show_info('HMI_AUTONICS_GP Series', 'cautao')">Cấu tạo</a></li>
+                                                                <li><a onclick="show_info('HMI_AUTONICS_GP Series', 'thongso')">Thông số kỹ thuật</a></li>
+                                                            </ul>
+                                                        </details>
+                                                    </li>
+                                                    <li>
+                                                        <details>
+                                                            <summary>iTP Series</summary>
+                                                            <ul>
+                                                                <li><a onclick="show_info('HMI_AUTONICS_iTP Series', 'cautao')">Cấu tạo</a></li>
+                                                                <li><a onclick="show_info('HMI_AUTONICS_iTP Series', 'thongso')">Thông số kỹ thuật</a></li>
+                                                            </ul>
+                                                        </details>
+                                                    </li>
+                                                    <li>
+                                                        <details>
+                                                            <summary>LP Series</summary>
+                                                            <ul>
+                                                                <li><a onclick="show_info('HMI_AUTONICS_LP Series', 'cautao')">Cấu tạo</a></li>
+                                                                <li><a onclick="show_info('HMI_AUTONICS_LP Series', 'thongso')">Thông số kỹ thuật</a></li>
+                                                            </ul>
+                                                        </details>
+                                                    </li>
+                                                </ul>
+                                            </details>
+                                        </li>
+                                        <li>
+                                            <details>
+                                                <summary>Flexem</summary>
+                                                <ul>
+                                                    <li>
+                                                        <details>
+                                                            <summary>FE3000 Series</summary>
+                                                            <ul>
+                                                                <li><a onclick="show_info('HMI_FLEXEM_FE3000 Series', 'cautao')">Cấu tạo</a></li>
+                                                                <li><a onclick="show_info('HMI_FLEXEM_FE3000 Series', 'thongso')">Thông số kỹ thuật</a></li>
+                                                            </ul>
+                                                        </details>
+                                                    </li>
+                                                    <li>
+                                                        <details>
+                                                            <summary>FE6000 Series</summary>
+                                                            <ul>
+                                                                <li><a onclick="show_info('HMI_FLEXEM_FE6000 Series', 'cautao')">Cấu tạo</a></li>
+                                                                <li><a onclick="show_info('HMI_FLEXEM_FE6000 Series', 'thongso')">Thông số kỹ thuật</a></li>
+                                                            </ul>
+                                                        </details>
+                                                    </li>
+                                                </ul>
+                                            </details>
+                                        </li>
+                                        <li>
+                                            <details>
+                                                <summary>Wecon</summary>
+                                                <ul>
+                                                    <li>
+                                                        <details>
+                                                            <summary>PI3000 Series</summary>
+                                                            <ul>
+                                                                <li><a onclick="show_info('HMI_WECON_PI3000 Series', 'cautao')">Cấu tạo</a></li>
+                                                                <li><a onclick="show_info('HMI_WECON_PI3000 Series', 'thongso')">Thông số kỹ thuật</a></li>
+                                                            </ul>
+                                                        </details>
+                                                    </li>
+                                                    <li>
+                                                        <details>
+                                                            <summary>PI8000 Series</summary>
+                                                            <ul>
+                                                                <li><a onclick="show_info('HMI_WECON_PI8000 Series', 'cautao')">Cấu tạo</a></li>
+                                                                <li><a onclick="show_info('HMI_WECON_PI8000 Series', 'thongso')">Thông số kỹ thuật</a></li>
+                                                            </ul>
+                                                        </details>
+                                                    </li>
+                                                    <li>
+                                                        <details>
+                                                            <summary>Wecon HMI Series</summary>
+                                                            <ul>
+                                                                <li><a onclick="show_info('HMI_WECON_Wecon HMI Series', 'cautao')">Cấu tạo</a></li>
+                                                                <li><a onclick="show_info('HMI_WECON_Wecon HMI Series', 'thongso')">Thông số kỹ thuật</a></li>
+                                                            </ul>
+                                                        </details>
+                                                    </li>
+                                                </ul>
+                                            </details>
+                                        </li>
+</ul>
                                 </details>
                             </li>
                         </ul>
@@ -1559,7 +1732,50 @@
                                                 </ul>
                                             </details>
                                         </li>
-                                    </ul>
+                                                                            <li>
+                                            <details>
+                                                <summary>Hitachi</summary>
+                                                <ul>
+                                                    <li>
+                                                        <details>
+                                                            <summary>1P</summary>
+                                                            <ul>
+                                                                <li><a onclick="show_info('MCB_HITACHI_1P', 'cautao')">Cấu tạo</a></li>
+                                                                <li><a onclick="show_info('MCB_HITACHI_1P', 'thongso')">Thông số kỹ thuật</a></li>
+                                                            </ul>
+                                                        </details>
+                                                    </li>
+                                                    <li>
+                                                        <details>
+                                                            <summary>2P</summary>
+                                                            <ul>
+                                                                <li><a onclick="show_info('MCB_HITACHI_2P', 'cautao')">Cấu tạo</a></li>
+                                                                <li><a onclick="show_info('MCB_HITACHI_2P', 'thongso')">Thông số kỹ thuật</a></li>
+                                                            </ul>
+                                                        </details>
+                                                    </li>
+                                                    <li>
+                                                        <details>
+                                                            <summary>3P</summary>
+                                                            <ul>
+                                                                <li><a onclick="show_info('MCB_HITACHI_3P', 'cautao')">Cấu tạo</a></li>
+                                                                <li><a onclick="show_info('MCB_HITACHI_3P', 'thongso')">Thông số kỹ thuật</a></li>
+                                                            </ul>
+                                                        </details>
+                                                    </li>
+                                                    <li>
+                                                        <details>
+                                                            <summary>4P</summary>
+                                                            <ul>
+                                                                <li><a onclick="show_info('MCB_HITACHI_4P', 'cautao')">Cấu tạo</a></li>
+                                                                <li><a onclick="show_info('MCB_HITACHI_4P', 'thongso')">Thông số kỹ thuật</a></li>
+                                                            </ul>
+                                                        </details>
+                                                    </li>
+                                                </ul>
+                                            </details>
+                                        </li>
+</ul>
                                 </details>
                             </li>
                             <li>
@@ -1679,7 +1895,73 @@
                                                 </ul>
                                             </details>
                                         </li>
-                                    </ul>
+                                                                            <li>
+                                            <details>
+                                                <summary>Cheil</summary>
+                                                <ul>
+                                                    <li>
+                                                        <details>
+                                                            <summary>3P</summary>
+                                                            <ul>
+                                                                <li><a onclick="show_info('MCCB_CHEIL_3P', 'cautao')">Cấu tạo</a></li>
+                                                                <li><a onclick="show_info('MCCB_CHEIL_3P', 'thongso')">Thông số kỹ thuật</a></li>
+                                                            </ul>
+                                                        </details>
+                                                    </li>
+                                                </ul>
+                                            </details>
+                                        </li>
+                                        <li>
+                                            <details>
+                                                <summary>CHINT</summary>
+                                                <ul>
+                                                    <li>
+                                                        <details>
+                                                            <summary>3P</summary>
+                                                            <ul>
+                                                                <li><a onclick="show_info('MCCB_CHINT_3P', 'cautao')">Cấu tạo</a></li>
+                                                                <li><a onclick="show_info('MCCB_CHINT_3P', 'thongso')">Thông số kỹ thuật</a></li>
+                                                            </ul>
+                                                        </details>
+                                                    </li>
+                                                </ul>
+                                            </details>
+                                        </li>
+                                        <li>
+                                            <details>
+                                                <summary>Fuji</summary>
+                                                <ul>
+                                                    <li>
+                                                        <details>
+                                                            <summary>2P</summary>
+                                                            <ul>
+                                                                <li><a onclick="show_info('MCCB_FUJI_2P', 'cautao')">Cấu tạo</a></li>
+                                                                <li><a onclick="show_info('MCCB_FUJI_2P', 'thongso')">Thông số kỹ thuật</a></li>
+                                                            </ul>
+                                                        </details>
+                                                    </li>
+                                                    <li>
+                                                        <details>
+                                                            <summary>3P</summary>
+                                                            <ul>
+                                                                <li><a onclick="show_info('MCCB_FUJI_3P', 'cautao')">Cấu tạo</a></li>
+                                                                <li><a onclick="show_info('MCCB_FUJI_3P', 'thongso')">Thông số kỹ thuật</a></li>
+                                                            </ul>
+                                                        </details>
+                                                    </li>
+                                                    <li>
+                                                        <details>
+                                                            <summary>4P</summary>
+                                                            <ul>
+                                                                <li><a onclick="show_info('MCCB_FUJI_4P', 'cautao')">Cấu tạo</a></li>
+                                                                <li><a onclick="show_info('MCCB_FUJI_4P', 'thongso')">Thông số kỹ thuật</a></li>
+                                                            </ul>
+                                                        </details>
+                                                    </li>
+                                                </ul>
+                                            </details>
+                                        </li>
+</ul>
                                 </details>
                             </li>
                             <li>
@@ -2595,7 +2877,137 @@
                                                 </ul>
                                             </details>
                                         </li>
-                                    </ul>
+                                                                            <li>
+                                            <details>
+                                                <summary>CHINT</summary>
+                                                <ul>
+                                                    <li>
+                                                        <details>
+                                                            <summary>NVF2G Series</summary>
+                                                            <ul>
+                                                                <li><a onclick="show_info('BIENTAN_CHINT_NVF2G Series', 'cautao')">Cấu tạo</a></li>
+                                                                <li><a onclick="show_info('BIENTAN_CHINT_NVF2G Series', 'thongso')">Thông số kỹ thuật</a></li>
+                                                            </ul>
+                                                        </details>
+                                                    </li>
+                                                </ul>
+                                            </details>
+                                        </li>
+                                        <li>
+                                            <details>
+                                                <summary>Control Techniques</summary>
+                                                <ul>
+                                                    <li>
+                                                        <details>
+                                                            <summary>Unidrive M Series</summary>
+                                                            <ul>
+                                                                <li><a onclick="show_info('BIENTAN_CONTROL_TECHNIQUES_Unidrive M Series', 'cautao')">Cấu tạo</a></li>
+                                                                <li><a onclick="show_info('BIENTAN_CONTROL_TECHNIQUES_Unidrive M Series', 'thongso')">Thông số kỹ thuật</a></li>
+                                                            </ul>
+                                                        </details>
+                                                    </li>
+                                                </ul>
+                                            </details>
+                                        </li>
+                                        <li>
+                                            <details>
+                                                <summary>Dorna</summary>
+                                                <ul>
+                                                    <li>
+                                                        <details>
+                                                            <summary>DLF Series</summary>
+                                                            <ul>
+                                                                <li><a onclick="show_info('BIENTAN_DORNA_DLF Series', 'cautao')">Cấu tạo</a></li>
+                                                                <li><a onclick="show_info('BIENTAN_DORNA_DLF Series', 'thongso')">Thông số kỹ thuật</a></li>
+                                                            </ul>
+                                                        </details>
+                                                    </li>
+                                                    <li>
+                                                        <details>
+                                                            <summary>Dorna Inverter Series</summary>
+                                                            <ul>
+                                                                <li><a onclick="show_info('BIENTAN_DORNA_Dorna Inverter Series', 'cautao')">Cấu tạo</a></li>
+                                                                <li><a onclick="show_info('BIENTAN_DORNA_Dorna Inverter Series', 'thongso')">Thông số kỹ thuật</a></li>
+                                                            </ul>
+                                                        </details>
+                                                    </li>
+                                                </ul>
+                                            </details>
+                                        </li>
+                                        <li>
+                                            <details>
+                                                <summary>Gtake</summary>
+                                                <ul>
+                                                    <li>
+                                                        <details>
+                                                            <summary>GK620 Series</summary>
+                                                            <ul>
+                                                                <li><a onclick="show_info('BIENTAN_GTAKE_GK620 Series', 'cautao')">Cấu tạo</a></li>
+                                                                <li><a onclick="show_info('BIENTAN_GTAKE_GK620 Series', 'thongso')">Thông số kỹ thuật</a></li>
+                                                            </ul>
+                                                        </details>
+                                                    </li>
+                                                </ul>
+                                            </details>
+                                        </li>
+                                        <li>
+                                            <details>
+                                                <summary>Hitachi</summary>
+                                                <ul>
+                                                    <li>
+                                                        <details>
+                                                            <summary>CsH100 Series</summary>
+                                                            <ul>
+                                                                <li><a onclick="show_info('BIENTAN_HITACHI_CsH100 Series', 'cautao')">Cấu tạo</a></li>
+                                                                <li><a onclick="show_info('BIENTAN_HITACHI_CsH100 Series', 'thongso')">Thông số kỹ thuật</a></li>
+                                                            </ul>
+                                                        </details>
+                                                    </li>
+                                                    <li>
+                                                        <details>
+                                                            <summary>Hitachi Inverter Series</summary>
+                                                            <ul>
+                                                                <li><a onclick="show_info('BIENTAN_HITACHI_Hitachi Inverter Series', 'cautao')">Cấu tạo</a></li>
+                                                                <li><a onclick="show_info('BIENTAN_HITACHI_Hitachi Inverter Series', 'thongso')">Thông số kỹ thuật</a></li>
+                                                            </ul>
+                                                        </details>
+                                                    </li>
+                                                </ul>
+                                            </details>
+                                        </li>
+                                        <li>
+                                            <details>
+                                                <summary>Hyosung</summary>
+                                                <ul>
+                                                    <li>
+                                                        <details>
+                                                            <summary>FM5 Series</summary>
+                                                            <ul>
+                                                                <li><a onclick="show_info('BIENTAN_HYOSUNG_FM5 Series', 'cautao')">Cấu tạo</a></li>
+                                                                <li><a onclick="show_info('BIENTAN_HYOSUNG_FM5 Series', 'thongso')">Thông số kỹ thuật</a></li>
+                                                            </ul>
+                                                        </details>
+                                                    </li>
+                                                </ul>
+                                            </details>
+                                        </li>
+                                        <li>
+                                            <details>
+                                                <summary>Vicruns</summary>
+                                                <ul>
+                                                    <li>
+                                                        <details>
+                                                            <summary>VD60 Series</summary>
+                                                            <ul>
+                                                                <li><a onclick="show_info('BIENTAN_VICRUNS_VD60 Series', 'cautao')">Cấu tạo</a></li>
+                                                                <li><a onclick="show_info('BIENTAN_VICRUNS_VD60 Series', 'thongso')">Thông số kỹ thuật</a></li>
+                                                            </ul>
+                                                        </details>
+                                                    </li>
+                                                </ul>
+                                            </details>
+                                        </li>
+</ul>
                                 </details>    
                             </li>                            
                         </ul>
@@ -2941,7 +3353,32 @@
                                                 </ul>
                                             </details>
                                         </li>
-                                    </ul>
+                                                                            <li>
+                                            <details>
+                                                <summary>Fuji</summary>
+                                                <ul>
+                                                    <li>
+                                                        <details>
+                                                            <summary>SC Series (Standard)</summary>
+                                                            <ul>
+                                                                <li><a onclick="show_info('CONTACTOR_FUJI_SC Series (Standard)', 'cautao')">Cấu tạo</a></li>
+                                                                <li><a onclick="show_info('CONTACTOR_FUJI_SC Series (Standard)', 'thongso')">Thông số kỹ thuật</a></li>
+                                                            </ul>
+                                                        </details>
+                                                    </li>
+                                                    <li>
+                                                        <details>
+                                                            <summary>SC-N Series (High Power)</summary>
+                                                            <ul>
+                                                                <li><a onclick="show_info('CONTACTOR_FUJI_SC-N Series (High Power)', 'cautao')">Cấu tạo</a></li>
+                                                                <li><a onclick="show_info('CONTACTOR_FUJI_SC-N Series (High Power)', 'thongso')">Thông số kỹ thuật</a></li>
+                                                            </ul>
+                                                        </details>
+                                                    </li>
+                                                </ul>
+                                            </details>
+                                        </li>
+</ul>
                                 </details>
                             </li>
                             <li>
@@ -3218,7 +3655,82 @@
                                                 </ul>
                                             </details>
                                         </li>
-                                    </ul>
+                                                                            <li>
+                                            <details>
+                                                <summary>CHINT</summary>
+                                                <ul>
+                                                    <li>
+                                                        <details>
+                                                            <summary>CHINT Relay Series</summary>
+                                                            <ul>
+                                                                <li><a onclick="show_info('RELAYTG_CHINT_CHINT Relay Series', 'cautao')">Cấu tạo</a></li>
+                                                                <li><a onclick="show_info('RELAYTG_CHINT_CHINT Relay Series', 'thongso')">Thông số kỹ thuật</a></li>
+                                                            </ul>
+                                                        </details>
+                                                    </li>
+                                                    <li>
+                                                        <details>
+                                                            <summary>NJX6 Slim Series</summary>
+                                                            <ul>
+                                                                <li><a onclick="show_info('RELAYTG_CHINT_NJX6 Slim Series', 'cautao')">Cấu tạo</a></li>
+                                                                <li><a onclick="show_info('RELAYTG_CHINT_NJX6 Slim Series', 'thongso')">Thông số kỹ thuật</a></li>
+                                                            </ul>
+                                                        </details>
+                                                    </li>
+                                                    <li>
+                                                        <details>
+                                                            <summary>NXJ Series</summary>
+                                                            <ul>
+                                                                <li><a onclick="show_info('RELAYTG_CHINT_NXJ Series', 'cautao')">Cấu tạo</a></li>
+                                                                <li><a onclick="show_info('RELAYTG_CHINT_NXJ Series', 'thongso')">Thông số kỹ thuật</a></li>
+                                                            </ul>
+                                                        </details>
+                                                    </li>
+                                                </ul>
+                                            </details>
+                                        </li>
+                                        <li>
+                                            <details>
+                                                <summary>Hanyoung</summary>
+                                                <ul>
+                                                    <li>
+                                                        <details>
+                                                            <summary>Hanyoung Relay Series</summary>
+                                                            <ul>
+                                                                <li><a onclick="show_info('RELAYTG_HANYOUNG_Hanyoung Relay Series', 'cautao')">Cấu tạo</a></li>
+                                                                <li><a onclick="show_info('RELAYTG_HANYOUNG_Hanyoung Relay Series', 'thongso')">Thông số kỹ thuật</a></li>
+                                                            </ul>
+                                                        </details>
+                                                    </li>
+                                                    <li>
+                                                        <details>
+                                                            <summary>HRM Series</summary>
+                                                            <ul>
+                                                                <li><a onclick="show_info('RELAYTG_HANYOUNG_HRM Series', 'cautao')">Cấu tạo</a></li>
+                                                                <li><a onclick="show_info('RELAYTG_HANYOUNG_HRM Series', 'thongso')">Thông số kỹ thuật</a></li>
+                                                            </ul>
+                                                        </details>
+                                                    </li>
+                                                </ul>
+                                            </details>
+                                        </li>
+                                        <li>
+                                            <details>
+                                                <summary>KOINO</summary>
+                                                <ul>
+                                                    <li>
+                                                        <details>
+                                                            <summary>KH-TDR Series</summary>
+                                                            <ul>
+                                                                <li><a onclick="show_info('RELAYTG_KOINO_KH-TDR Series', 'cautao')">Cấu tạo</a></li>
+                                                                <li><a onclick="show_info('RELAYTG_KOINO_KH-TDR Series', 'thongso')">Thông số kỹ thuật</a></li>
+                                                            </ul>
+                                                        </details>
+                                                    </li>
+                                                </ul>
+                                            </details>
+                                        </li>
+</ul>
                                 </details>
                             </li>
                             <li>
@@ -3474,7 +3986,41 @@
                                                 </ul>
                                             </details>
                                         </li>
-                                    </ul>
+                                                                            <li>
+                                            <details>
+                                                <summary>Fuji</summary>
+                                                <ul>
+                                                    <li>
+                                                        <details>
+                                                            <summary>TR-0N Series</summary>
+                                                            <ul>
+                                                                <li><a onclick="show_info('RELAYNHIET_FUJI_TR-0N Series', 'cautao')">Cấu tạo</a></li>
+                                                                <li><a onclick="show_info('RELAYNHIET_FUJI_TR-0N Series', 'thongso')">Thông số kỹ thuật</a></li>
+                                                            </ul>
+                                                        </details>
+                                                    </li>
+                                                    <li>
+                                                        <details>
+                                                            <summary>TR-5-1N Series</summary>
+                                                            <ul>
+                                                                <li><a onclick="show_info('RELAYNHIET_FUJI_TR-5-1N Series', 'cautao')">Cấu tạo</a></li>
+                                                                <li><a onclick="show_info('RELAYNHIET_FUJI_TR-5-1N Series', 'thongso')">Thông số kỹ thuật</a></li>
+                                                            </ul>
+                                                        </details>
+                                                    </li>
+                                                    <li>
+                                                        <details>
+                                                            <summary>TR-N Series</summary>
+                                                            <ul>
+                                                                <li><a onclick="show_info('RELAYNHIET_FUJI_TR-N Series', 'cautao')">Cấu tạo</a></li>
+                                                                <li><a onclick="show_info('RELAYNHIET_FUJI_TR-N Series', 'thongso')">Thông số kỹ thuật</a></li>
+                                                            </ul>
+                                                        </details>
+                                                    </li>
+                                                </ul>
+                                            </details>
+                                        </li>
+</ul>
                                 </details>
                             </li>
                             <li>
@@ -3787,7 +4333,57 @@
                                                 </ul>
                                             </details>
                                         </li>
-                                    </ul>
+                                                                            <li>
+                                            <details>
+                                                <summary>CHINT</summary>
+                                                <ul>
+                                                    <li>
+                                                        <details>
+                                                            <summary>JSZ Series</summary>
+                                                            <ul>
+                                                                <li><a onclick="show_info('TIMER_CHINT_JSZ Series', 'cautao')">Cấu tạo</a></li>
+                                                                <li><a onclick="show_info('TIMER_CHINT_JSZ Series', 'thongso')">Thông số kỹ thuật</a></li>
+                                                            </ul>
+                                                        </details>
+                                                    </li>
+                                                    <li>
+                                                        <details>
+                                                            <summary>KG316T Digital Timer</summary>
+                                                            <ul>
+                                                                <li><a onclick="show_info('TIMER_CHINT_KG316T Digital Timer', 'cautao')">Cấu tạo</a></li>
+                                                                <li><a onclick="show_info('TIMER_CHINT_KG316T Digital Timer', 'thongso')">Thông số kỹ thuật</a></li>
+                                                            </ul>
+                                                        </details>
+                                                    </li>
+                                                    <li>
+                                                        <details>
+                                                            <summary>NJS Series</summary>
+                                                            <ul>
+                                                                <li><a onclick="show_info('TIMER_CHINT_NJS Series', 'cautao')">Cấu tạo</a></li>
+                                                                <li><a onclick="show_info('TIMER_CHINT_NJS Series', 'thongso')">Thông số kỹ thuật</a></li>
+                                                            </ul>
+                                                        </details>
+                                                    </li>
+                                                </ul>
+                                            </details>
+                                        </li>
+                                        <li>
+                                            <details>
+                                                <summary>GIC</summary>
+                                                <ul>
+                                                    <li>
+                                                        <details>
+                                                            <summary>GIC Digital & Analog Timer</summary>
+                                                            <ul>
+                                                                <li><a onclick="show_info('TIMER_GIC_GIC Digital & Analog Timer', 'cautao')">Cấu tạo</a></li>
+                                                                <li><a onclick="show_info('TIMER_GIC_GIC Digital & Analog Timer', 'thongso')">Thông số kỹ thuật</a></li>
+                                                            </ul>
+                                                        </details>
+                                                    </li>
+                                                </ul>
+                                            </details>
+                                        </li>
+</ul>
                                 </details>
                             </li>
                         </ul>
@@ -3992,7 +4588,23 @@
                                                                 </ul>
                                                             </details>
                                                         </li>
-                                                    </ul>
+                                                                                            <li>
+                                            <details>
+                                                <summary>Wecon</summary>
+                                                <ul>
+                                                    <li>
+                                                        <details>
+                                                            <summary>VD2 Series</summary>
+                                                            <ul>
+                                                                <li><a onclick="show_info('SERVO_DONGCO_WECON_VD2 Series', 'cautao')">Cấu tạo</a></li>
+                                                                <li><a onclick="show_info('SERVO_DONGCO_WECON_VD2 Series', 'thongso')">Thông số kỹ thuật</a></li>
+                                                            </ul>
+                                                        </details>
+                                                    </li>
+                                                </ul>
+                                            </details>
+                                        </li>
+</ul>
                                                 </details>
                                             </li>
                                             <!-- Bộ điều khiển -->
@@ -4031,6 +4643,15 @@
                                                             <details>
                                                                 <summary>Mitsubishi</summary>
                                                                 <ul>
+                                                                    <li>
+                                                                        <details>
+                                                                            <summary>MR-J2S Series</summary>
+                                                                            <ul>
+                                                                                <li><a onclick="show_info('SERVO_DRIVER_MITSUBISHI_MR-J2S Series', 'cautao')">Cấu tạo</a></li>
+                                                                                <li><a onclick="show_info('SERVO_DRIVER_MITSUBISHI_MR-J2S Series', 'thongso')">Thông số kỹ thuật</a></li>
+                                                                            </ul>
+                                                                        </details>
+                                                                    </li>
                                                                     <li>
                                                                         <details>
                                                                             <summary>MR-J4 Series</summary>
@@ -4139,7 +4760,32 @@
                                                                 </ul>
                                                             </details>
                                                         </li>
-                                                    </ul>
+                                                                                            <li>
+                                            <details>
+                                                <summary>LS</summary>
+                                                <ul>
+                                                    <li>
+                                                        <details>
+                                                            <summary>L7P Series</summary>
+                                                            <ul>
+                                                                <li><a onclick="show_info('SERVO_DRIVER_LS_L7P Series', 'cautao')">Cấu tạo</a></li>
+                                                                <li><a onclick="show_info('SERVO_DRIVER_LS_L7P Series', 'thongso')">Thông số kỹ thuật</a></li>
+                                                            </ul>
+                                                        </details>
+                                                    </li>
+                                                    <li>
+                                                        <details>
+                                                            <summary>L7S Series</summary>
+                                                            <ul>
+                                                                <li><a onclick="show_info('SERVO_DRIVER_LS_L7S Series', 'cautao')">Cấu tạo</a></li>
+                                                                <li><a onclick="show_info('SERVO_DRIVER_LS_L7S Series', 'thongso')">Thông số kỹ thuật</a></li>
+                                                            </ul>
+                                                        </details>
+                                                    </li>
+                                                </ul>
+                                            </details>
+                                        </li>
+</ul>
                                                 </details>
                                             </li>
                                         </ul>
@@ -4295,7 +4941,64 @@
                                                                         </ul>
                                                                     </details>
                                                                 </li>
+                                                                                                    <li>
+                                            <details>
+                                                <summary>Autonics</summary>
+                                                <ul>
+                                                    <li>
+                                                        <details>
+                                                            <summary>S16 Series Ø16</summary>
+                                                            <ul>
+                                                                <li><a onclick="show_info('NUTNHAN_AUTONICS_S16 Series Ø16', 'cautao')">Cấu tạo</a></li>
+                                                                <li><a onclick="show_info('NUTNHAN_AUTONICS_S16 Series Ø16', 'thongso')">Thông số kỹ thuật</a></li>
                                                             </ul>
+                                                        </details>
+                                                    </li>
+                                                </ul>
+                                            </details>
+                                        </li>
+                                        <li>
+                                            <details>
+                                                <summary>CHINT</summary>
+                                                <ul>
+                                                    <li>
+                                                        <details>
+                                                            <summary>NP2 Series Ø22</summary>
+                                                            <ul>
+                                                                <li><a onclick="show_info('NUTNHAN_CHINT_NP2 Series Ø22', 'cautao')">Cấu tạo</a></li>
+                                                                <li><a onclick="show_info('NUTNHAN_CHINT_NP2 Series Ø22', 'thongso')">Thông số kỹ thuật</a></li>
+                                                            </ul>
+                                                        </details>
+                                                    </li>
+                                                </ul>
+                                            </details>
+                                        </li>
+                                        <li>
+                                            <details>
+                                                <summary>KOINO</summary>
+                                                <ul>
+                                                    <li>
+                                                        <details>
+                                                            <summary>KOINO Push Series</summary>
+                                                            <ul>
+                                                                <li><a onclick="show_info('NUTNHAN_KOINO_KOINO Push Series', 'cautao')">Cấu tạo</a></li>
+                                                                <li><a onclick="show_info('NUTNHAN_KOINO_KOINO Push Series', 'thongso')">Thông số kỹ thuật</a></li>
+                                                            </ul>
+                                                        </details>
+                                                    </li>
+                                                    <li>
+                                                        <details>
+                                                            <summary>NS22 Series Ø22</summary>
+                                                            <ul>
+                                                                <li><a onclick="show_info('NUTNHAN_KOINO_NS22 Series Ø22', 'cautao')">Cấu tạo</a></li>
+                                                                <li><a onclick="show_info('NUTNHAN_KOINO_NS22 Series Ø22', 'thongso')">Thông số kỹ thuật</a></li>
+                                                            </ul>
+                                                        </details>
+                                                    </li>
+                                                </ul>
+                                            </details>
+                                        </li>
+</ul>
                                                         </details>
                                                     </li>
                                                 </ul>
@@ -4383,7 +5086,55 @@
                                                             </ul>
                                                         </details>
                                                     </li>
+                                                                                        <li>
+                                            <details>
+                                                <summary>Autonics</summary>
+                                                <ul>
+                                                    <li>
+                                                        <details>
+                                                            <summary>Ø16</summary>
+                                                            <ul>
+                                                                <li><a onclick="show_info('CONGTAC_AUTONICS_Ø16', 'cautao')">Cấu tạo</a></li>
+                                                                <li><a onclick="show_info('CONGTAC_AUTONICS_Ø16', 'thongso')">Thông số kỹ thuật</a></li>
+                                                            </ul>
+                                                        </details>
+                                                    </li>
                                                 </ul>
+                                            </details>
+                                        </li>
+                                        <li>
+                                            <details>
+                                                <summary>CHINT</summary>
+                                                <ul>
+                                                    <li>
+                                                        <details>
+                                                            <summary>Ø22</summary>
+                                                            <ul>
+                                                                <li><a onclick="show_info('CONGTAC_CHINT_Ø22', 'cautao')">Cấu tạo</a></li>
+                                                                <li><a onclick="show_info('CONGTAC_CHINT_Ø22', 'thongso')">Thông số kỹ thuật</a></li>
+                                                            </ul>
+                                                        </details>
+                                                    </li>
+                                                </ul>
+                                            </details>
+                                        </li>
+                                        <li>
+                                            <details>
+                                                <summary>KOINO</summary>
+                                                <ul>
+                                                    <li>
+                                                        <details>
+                                                            <summary>Ø22</summary>
+                                                            <ul>
+                                                                <li><a onclick="show_info('CONGTAC_KOINO_Ø22', 'cautao')">Cấu tạo</a></li>
+                                                                <li><a onclick="show_info('CONGTAC_KOINO_Ø22', 'thongso')">Thông số kỹ thuật</a></li>
+                                                            </ul>
+                                                        </details>
+                                                    </li>
+                                                </ul>
+                                            </details>
+                                        </li>
+</ul>
                                             </details>
                                         </li>
                                     </ul>
@@ -4517,7 +5268,55 @@
                                                 </ul>
                                             </details>
                                         </li>
-                                    </ul>
+                                                                            <li>
+                                            <details>
+                                                <summary>Autonics</summary>
+                                                <ul>
+                                                    <li>
+                                                        <details>
+                                                            <summary>L3R Series (Ø30)</summary>
+                                                            <ul>
+                                                                <li><a onclick="show_info('DENBAO_AUTONICS_L3R Series (Ø30)', 'cautao')">Cấu tạo</a></li>
+                                                                <li><a onclick="show_info('DENBAO_AUTONICS_L3R Series (Ø30)', 'thongso')">Thông số kỹ thuật</a></li>
+                                                            </ul>
+                                                        </details>
+                                                    </li>
+                                                </ul>
+                                            </details>
+                                        </li>
+                                        <li>
+                                            <details>
+                                                <summary>CHINT</summary>
+                                                <ul>
+                                                    <li>
+                                                        <details>
+                                                            <summary>ND16 Series (Ø22)</summary>
+                                                            <ul>
+                                                                <li><a onclick="show_info('DENBAO_CHINT_ND16 Series (Ø22)', 'cautao')">Cấu tạo</a></li>
+                                                                <li><a onclick="show_info('DENBAO_CHINT_ND16 Series (Ø22)', 'thongso')">Thông số kỹ thuật</a></li>
+                                                            </ul>
+                                                        </details>
+                                                    </li>
+                                                </ul>
+                                            </details>
+                                        </li>
+                                        <li>
+                                            <details>
+                                                <summary>KOINO</summary>
+                                                <ul>
+                                                    <li>
+                                                        <details>
+                                                            <summary>KPL16 Series (Ø16)</summary>
+                                                            <ul>
+                                                                <li><a onclick="show_info('DENBAO_KOINO_KPL16 Series (Ø16)', 'cautao')">Cấu tạo</a></li>
+                                                                <li><a onclick="show_info('DENBAO_KOINO_KPL16 Series (Ø16)', 'thongso')">Thông số kỹ thuật</a></li>
+                                                            </ul>
+                                                        </details>
+                                                    </li>
+                                                </ul>
+                                            </details>
+                                        </li>
+</ul>
                                 </details>
                             </li>
                         </ul>
@@ -5139,15 +5938,10 @@
             </div>
 
             <!-- =========================================================================
-                 [MỚI THÊM - MỤC 3] MÀN HÌNH TRANG CHỦ TỔNG QUAN (WELCOME DASHBOARD)
-                 Hiển thị mặc định khi mới vào web hoặc khi bấm nút "Trang chủ"
+                 KHUNG NỘI DUNG CHÍNH TOÀN MÀN HÌNH (TỦ ĐIỆN 3D / LƯỚI 4 CỘT / CHI TIẾT)
                  ========================================================================= -->
+            <main class="page-main">
             <div class="welcome-dashboard" id="welcomeDashboard">
-                <div class="dashboard-hero">
-                    <div class="hero-badge">HỆ THỐNG DỮ LIỆU KỸ THUẬT SỐ HÓA</div>
-                    <h2>Thư Viện Khí Cụ Điện & Thiết Bị Tự Động Hóa</h2>
-                    <p>Tra cứu trực quan hình ảnh cấu tạo thực tế và bảng thông số kỹ thuật chi tiết cho từng mã thiết bị công nghiệp. Chọn danh mục bên dưới hoặc sử dụng ô tìm kiếm nhanh ở cột trái.</p>
-                </div>
 
                 <!-- Thanh điều hướng lùi / Breadcrumb cho màn hình Dashboard -->
                 <div class="dashboard-nav-bar" id="dashboardNavBar" style="display: none;">
@@ -5204,11 +5998,6 @@
                     <div class="plc3d-tooltip" id="plc3dTooltip">
                         <div class="plc3d-tooltip-title" id="plc3dTooltipTitle"></div>
                         <div class="plc3d-tooltip-sub">Click để xem các Hãng &amp; Dòng sản phẩm</div>
-                    </div>
-
-                    <!-- Thanh chú thích nhanh các khí cụ không có trên tủ 3D -->
-                    <div class="plc3d-footer-bar">
-                        <button type="button" class="plc3d-link-2d" onclick="setDashboardRootMode('2d')">Xem thêm →</button>
                     </div>
                 </div>
 
@@ -5379,6 +6168,7 @@
                     <table id="specTable"></table>
                 </div>
             </div>
+            </main>
 
 
             <div id="imageZoomModal" class="zoom-modal" onclick="closeZoomModal(event)">

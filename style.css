@@ -1,7 +1,7 @@
 /* =========================================================================
    1. BỐ CỤC CHUNG & GIAO DIỆN CÔNG NGHIỆP HIỆN ĐẠI (MODERN INDUSTRIAL UI)
    [NÂNG CẤP - MỤC 1] Sử dụng tone màu Slate & Emerald/Sky chuyên nghiệp,
-   font chữ Be Vietnam Pro sắc nét, thanh cuộn mượt mà.
+   font chữ Roboto sắc nét (giống hanmyviet.vn), thanh cuộn mượt mà.
    ========================================================================= */
 :root {
     --bg-app: #f1f5f9;
@@ -40,122 +40,133 @@
 
 body {
     margin: 0;
-    padding: clamp(10px, 1.2vw, 18px);
+    padding: 0;
     height: 100vh;
     display: flex;
-    align-items: stretch;
-    gap: clamp(12px, 1.5vw, 20px);
+    flex-direction: column;
     background-color: var(--bg-app);
     color: var(--text-main);
+    font-family: 'Roboto', sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
     overflow: hidden;
 }
 
-/* Khung bọc cây thư mục bên trái */
-.sidebar {
-    flex: 0 0 max-content;
-    min-width: 320px;
-    max-width: 44vw;
-    background: var(--bg-card);
-    padding: 16px 22px 20px 16px;
-    border-radius: 8px;
-    border: 1px solid var(--border-light);
-    box-shadow: var(--shadow-card);
-    height: 100%;
-    overflow-y: auto;
-    overflow-x: hidden;
+button,
+input,
+select,
+textarea {
+    font-family: inherit;
+}
+
+/* Ẩn Sidebar cây thư mục gốc khỏi giao diện nhưng giữ nguyên 100% DOM để script tra cứu */
+.sidebar,
+.sidebar.sidebar-data-tree {
+    display: none !important;
 }
 
 /* =========================================================================
-   [MỚI THÊM - MỤC 1 & MỤC 2] CSS HEADER SIDEBAR & Ô TÌM KIẾM NHANH
+   HEADER 2 TẦNG (PHONG CÁCH HANMYVIET.VN) & MENU DROPDOWN 2 CỘT
    ========================================================================= */
-.sidebar-header {
-    position: sticky;
-    top: -16px;
-    z-index: 30;
-    background: var(--bg-card);
-    padding-top: 4px;
-    padding-bottom: 12px;
-    margin-bottom: 10px;
-    border-bottom: 1px solid var(--border-light);
+.site-header {
+    flex-shrink: 0;
+    width: 100%;
+    position: relative;
+    z-index: 200;
+    box-shadow: 0 2px 10px rgba(15, 23, 42, 0.08);
+}
+
+.header-top-bar {
+    background: #ffffff;
+    border-bottom: 1px solid #e2e8f0;
+    padding: 12px 24px;
+}
+
+.header-inner {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
 }
 
 .brand-logo {
-    display: flex;
+    display: inline-flex;
     align-items: center;
-    gap: 10px;
-    padding: 10px 12px;
-    background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
-    color: white;
-    border-radius: 8px;
+    padding: 2px 0;
+    background: transparent;
+    border-radius: 0;
     cursor: pointer;
-    margin-bottom: 10px;
-    box-shadow: 0 4px 12px rgba(15, 23, 42, 0.15);
-    transition: transform 0.2s ease;
+    margin: 0;
+    box-shadow: none;
+    transition: opacity 0.18s ease;
 }
 .brand-logo:hover {
-    transform: translateY(-1px);
-}
-.brand-icon {
-    font-size: 22px;
-    background: rgba(16, 185, 129, 0.2);
-    border: 1px solid rgba(16, 185, 129, 0.4);
-    width: 38px;
-    height: 38px;
-    border-radius: 8px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
+    opacity: 0.85;
 }
 .brand-text h1 {
     margin: 0;
-    font-size: 14px;
+    font-size: clamp(17px, 1.45vw, 21px);
     font-weight: 700;
-    letter-spacing: 0.6px;
-    color: #34d399;
+    letter-spacing: 0.4px;
+    color: #059669;
+    line-height: 1.2;
 }
 .brand-text p {
-    margin: 2px 0 0 0;
-    font-size: 12px;
-    color: #cbd5e1;
+    margin: 3px 0 0 0;
+    font-size: 12.5px;
+    font-weight: 400;
+    color: #334155;
+    line-height: 1.2;
 }
 
-/* Ô tìm kiếm nhanh */
+/* Ô tìm kiếm nhanh nằm bên phải tầng 1 */
 .search-box-wrapper {
     position: relative;
-    width: 100%;
-    margin-bottom: 8px;
+    width: min(500px, 46vw);
+    margin: 0;
+    display: flex;
+    align-items: center;
 }
 .search-icon {
     position: absolute;
-    left: 11px;
+    left: 12px;
     top: 50%;
     transform: translateY(-50%);
     display: flex;
     align-items: center;
     justify-content: center;
-    color: var(--text-muted);
+    color: #94a3b8;
     pointer-events: none;
+    z-index: 2;
 }
 #treeSearchInput {
+    flex: 1;
     width: 100%;
-    padding: 9px 32px 9px 34px;
+    height: 40px;
+    padding: 0 34px 0 38px;
     font-family: inherit;
-    font-size: 13px;
+    font-size: 13.5px;
     border: 1.5px solid #cbd5e1;
-    border-radius: 8px;
-    background-color: #f8fafc;
+    border-right: none;
+    border-radius: 6px 0 0 6px;
+    background-color: #ffffff;
     color: var(--text-main);
-    transition: all 0.2s ease;
+    outline: none;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+#treeSearchInput::placeholder {
+    color: #94a3b8;
 }
 #treeSearchInput:focus {
     background-color: #ffffff;
     border-color: var(--accent-green);
-    box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.15);
+    box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.14);
 }
 .clear-search-btn {
     display: none;
     position: absolute;
-    right: 8px;
+    right: 54px;
     top: 50%;
     transform: translateY(-50%);
     border: none;
@@ -163,13 +174,31 @@ body {
     color: #475569;
     width: 20px;
     height: 20px;
-    border-radius: 8px;
+    border-radius: 50%;
     font-size: 14px;
     line-height: 1;
     cursor: pointer;
+    z-index: 2;
 }
 .clear-search-btn:hover {
     background: #cbd5e1;
+}
+.search-submit-btn {
+    width: 46px;
+    height: 40px;
+    border: none;
+    border-radius: 0 6px 6px 0;
+    background: var(--accent-green);
+    color: #ffffff;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    flex-shrink: 0;
+    transition: background-color 0.18s ease;
+}
+.search-submit-btn:hover {
+    background: var(--accent-green-dark);
 }
 
 /* Dropdown gợi ý kết quả tìm kiếm */
@@ -179,14 +208,177 @@ body {
     top: calc(100% + 6px);
     left: 0;
     right: 0;
-    max-height: 360px;
+    max-height: 400px;
     overflow-y: auto;
     background: #ffffff;
     border: 1px solid #cbd5e1;
     border-radius: 8px;
-    box-shadow: 0 12px 28px rgba(15, 23, 42, 0.18);
-    z-index: 100;
+    box-shadow: 0 14px 32px rgba(15, 23, 42, 0.18);
+    z-index: 500;
     padding: 6px;
+}
+
+/* Tầng 2: Thanh điều hướng tối màu chứa nút Danh mục & Trang chủ */
+.header-nav-bar {
+    background: #0f172a;
+    padding: 8px 24px;
+}
+.nav-inner {
+    justify-content: flex-start;
+    gap: 20px;
+}
+.category-menu-anchor {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+}
+.nav-category-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    background: var(--accent-green);
+    color: #ffffff;
+    border: none;
+    border-radius: 6px;
+    padding: 9px 16px;
+    font-size: 13.5px;
+    font-weight: 700;
+    letter-spacing: 0.35px;
+    cursor: pointer;
+    transition: background-color 0.18s ease, box-shadow 0.18s ease;
+}
+.nav-category-btn:hover,
+.nav-category-btn.open {
+    background: var(--accent-green-dark);
+    box-shadow: 0 4px 12px rgba(16, 185, 129, 0.28);
+}
+.cat-caret-icon {
+    transition: transform 0.2s ease;
+}
+.nav-category-btn.open .cat-caret-icon {
+    transform: rotate(180deg);
+}
+
+.nav-home-link {
+    background: transparent;
+    border: none;
+    color: #f8fafc;
+    font-size: 14px;
+    font-weight: 500;
+    padding: 8px 10px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: color 0.16s ease, background-color 0.16s ease;
+}
+.nav-home-link:hover {
+    color: #34d399;
+    background: rgba(255, 255, 255, 0.06);
+}
+
+/* Menu Dropdown 2 cột nổi bên dưới nút DANH MỤC THIẾT BỊ */
+.category-mega-dropdown {
+    display: none;
+    position: absolute;
+    top: calc(100% + 8px);
+    left: 0;
+    background: #ffffff;
+    border: 1px solid #cbd5e1;
+    border-radius: 10px;
+    box-shadow: 0 18px 42px rgba(15, 23, 42, 0.22);
+    z-index: 450;
+    overflow: hidden;
+}
+.category-mega-dropdown.open {
+    display: flex;
+}
+.mega-groups-col {
+    width: 295px;
+    background: #ffffff;
+    border-right: 1px solid #e2e8f0;
+    display: flex;
+    flex-direction: column;
+}
+.mega-group-btn {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 14px 18px;
+    border: none;
+    border-bottom: 1px solid #f1f5f9;
+    border-left: 4px solid transparent;
+    background: transparent;
+    color: #1e293b;
+    font-size: 14px;
+    font-weight: 400;
+    text-align: left;
+    cursor: pointer;
+    transition: background-color 0.14s ease, color 0.14s ease, border-color 0.14s ease;
+}
+.mega-group-btn:last-child {
+    border-bottom: none;
+}
+.mega-group-btn:hover,
+.mega-group-btn.active {
+    background: #ecfdf5;
+    border-left-color: #10b981;
+    color: #065f46;
+    font-weight: 700;
+}
+.mega-group-chevron {
+    color: #94a3b8;
+    font-size: 16px;
+    line-height: 1;
+    flex-shrink: 0;
+    transition: color 0.14s ease, transform 0.14s ease;
+}
+.mega-group-btn:hover .mega-group-chevron,
+.mega-group-btn.active .mega-group-chevron {
+    color: #059669;
+    transform: translateX(2px);
+}
+
+.mega-items-col {
+    width: 235px;
+    background: #fcfdfe;
+    display: flex;
+    flex-direction: column;
+}
+.mega-item-btn {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 13px 20px;
+    border: none;
+    border-bottom: 1px solid #f1f5f9;
+    background: transparent;
+    color: #1e293b;
+    font-size: 14px;
+    font-weight: 500;
+    text-align: left;
+    cursor: pointer;
+    transition: background-color 0.14s ease, color 0.14s ease;
+}
+.mega-item-btn:last-child {
+    border-bottom: none;
+}
+.mega-item-btn:hover {
+    background: #ecfdf5;
+    color: #059669;
+    font-weight: 700;
+}
+
+/* Khung nội dung chính toàn màn hình bên dưới Header */
+.page-main {
+    flex: 1;
+    min-height: 0;
+    width: 100%;
+    padding: 14px 24px 18px 24px;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
 }
 .search-item {
     display: flex;
@@ -395,12 +587,14 @@ body.has-active details:has(> summary.active-item) li a {
 .welcome-dashboard {
     flex: 1;
     min-width: 0;
+    min-height: 0;
+    width: 100%;
     height: 100%;
     display: flex;
     flex-direction: column;
-    gap: 16px;
+    gap: 12px;
     overflow-y: auto;
-    padding-right: 4px;
+    padding-right: 0;
 }
 
 .dashboard-hero {
@@ -477,12 +671,12 @@ body.has-active details:has(> summary.active-item) li a {
     color: #64748b;
 }
 
-/* Lưới 3 cột thẻ hình ảnh danh mục thiết bị theo mẫu CADIVI */
+/* Lưới 4 cột thẻ hình ảnh danh mục thiết bị (giữ nguyên khung thẻ gốc) */
 .category-cards-grid {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 20px;
-    padding-bottom: 18px;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+    padding-bottom: 16px;
 }
 .cat-card {
     background: #ffffff;
@@ -636,6 +830,7 @@ body.has-active details:has(> summary.active-item) li a {
 .main-content {
     flex: 1;
     min-width: 0;
+    min-height: 0;
     height: 100%;
     display: none; 
     flex-direction: column;
@@ -1046,26 +1241,61 @@ td:first-child {
 /* =========================================================================
    5. RESPONSIVE TỰ ĐỘNG FIT MÀN HÌNH NHỎ / ĐIỆN THOẠI / TABLET
    ========================================================================= */
+@media (max-width: 1200px) {
+    .category-cards-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
 @media (max-width: 900px) {
     body {
         flex-direction: column;
         height: auto;
         min-height: 100vh;
         overflow: auto;
-        padding: 10px;
-        gap: 14px;
     }
-    .sidebar {
-        flex: none;
+    .header-top-bar {
+        padding: 10px 14px;
+    }
+    .header-top-bar .header-inner {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 10px;
+    }
+    .search-box-wrapper {
         width: 100%;
-        max-width: 100%;
-        height: auto;
-        max-height: 48vh;
+    }
+    .header-nav-bar {
+        padding: 8px 14px;
+    }
+    .category-mega-dropdown {
+        max-width: calc(100vw - 28px);
+    }
+    .mega-groups-col {
+        width: 56%;
+        min-width: 170px;
+    }
+    .mega-items-col {
+        width: 44%;
+        min-width: 140px;
+    }
+    .page-main {
+        padding: 12px 14px 18px 14px;
+        overflow: visible;
     }
     .welcome-dashboard,
     .main-content {
         width: 100%;
         height: auto;
+        overflow: visible;
+    }
+    .category-cards-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 14px;
+    }
+    .plc3d-wrapper {
+        flex: none;
+        height: 500px;
     }
     .stats-grid {
         grid-template-columns: repeat(2, 1fr);
@@ -1079,6 +1309,24 @@ td:first-child {
     }
 }
 
+@media (max-width: 560px) {
+    .category-cards-grid {
+        grid-template-columns: 1fr;
+    }
+    .category-mega-dropdown.open {
+        flex-direction: column;
+        width: calc(100vw - 28px);
+    }
+    .mega-groups-col,
+    .mega-items-col {
+        width: 100%;
+        border-right: none;
+    }
+    .mega-groups-col {
+        border-bottom: 1px solid #e2e8f0;
+    }
+}
+
 /* =========================================================================
    6. STYLE KHUNG 3D & NÚT CHUYỂN CHẾ ĐỘ 3D/2D
    ========================================================================= */
@@ -1088,6 +1336,7 @@ td:first-child {
     justify-content: space-between;
     flex-wrap: wrap;
     gap: 10px;
+    flex-shrink: 0;
 }
 .dash-title-left {
     display: flex;
@@ -1121,9 +1370,9 @@ td:first-child {
     color: #0f172a;
 }
 .dash-view-btn.active {
-    background: #0f766e;
+    background: #10b981;
     color: #ffffff;
-    box-shadow: 0 2px 6px rgba(15, 118, 110, 0.28);
+    box-shadow: 0 2px 6px rgba(16, 185, 129, 0.28);
 }
 
 .plc3d-wrapper {
@@ -1131,12 +1380,13 @@ td:first-child {
     display: flex;
     flex-direction: column;
     width: 100%;
-    height: clamp(460px, 64vh, 660px);
+    flex: 1;
+    min-height: 360px;
     background: radial-gradient(circle at 50% 35%, #f8fafc 0%, #e2e8f0 100%);
     border: 1px solid #cbd5e1;
-    border-radius: 14px;
+    border-radius: 12px;
     overflow: hidden;
-    box-shadow: 0 10px 28px rgba(15, 23, 42, 0.08);
+    box-shadow: 0 8px 24px rgba(15, 23, 42, 0.08);
 }
 .plc3d-canvas-host {
     flex: 1;
@@ -1310,4 +1560,11 @@ td:first-child {
 }
 .plc3d-link-2d:hover {
     text-decoration: underline;
+}
+
+@media (max-width: 900px) {
+    .plc3d-wrapper {
+        flex: none;
+        height: 500px;
+    }
 }

@@ -106,6 +106,9 @@ function show_info(model, mode, initialSlideIdx = 1, skipSqlFetch = false) {
         });
     }
 
+    // Đóng menu danh mục nếu đang mở
+    closeCategoryDropdown();
+
     // [MỚI THÊM - MỤC 3] Ẩn màn hình Trang chủ Dashboard khi bắt đầu xem thiết bị
     const dashboardEl = document.getElementById('welcomeDashboard');
     if (dashboardEl) dashboardEl.style.display = 'none';
@@ -201,6 +204,7 @@ function updateBreadcrumb(model) {
 
 // Khi click vào "Trang chủ" trên thanh Breadcrumb: về giao diện Dashboard và thu gọn các nhánh con
 function navigateBreadcrumbHome() {
+    closeCategoryDropdown();
     resetToRootDashboard();
     showWelcomeDashboard();
     collapseAllTree();
@@ -422,6 +426,7 @@ function resetToRootDashboard() {
 }
 
 function drillDownToDetails(detailsEl, pushHistory = true) {
+    closeCategoryDropdown();
     if (!detailsEl) return;
     showWelcomeDashboard();
 
@@ -463,7 +468,7 @@ function drillDownToDetails(detailsEl, pushHistory = true) {
     const summaryEl = detailsEl.querySelector(':scope > summary');
     if (summaryEl) {
         summaryEl.classList.add('active-item');
-        summaryEl.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        if (summaryEl.offsetParent !== null) summaryEl.scrollIntoView({ behavior: 'smooth', block: 'center' });
     }
     document.body.classList.add('has-active');
 
@@ -603,7 +608,7 @@ function openSeriesFromDashboard(modelKey) {
         items.forEach(el => el.classList.remove('active-item'));
         targetLink.classList.add('active-item');
         document.body.classList.add('has-active');
-        targetLink.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        if (targetLink.offsetParent !== null) targetLink.scrollIntoView({ behavior: 'smooth', block: 'center' });
     }
 
     show_info(modelKey, 'thongso');
@@ -704,7 +709,7 @@ function selectSearchResult(key, slideIdx) {
         items.forEach(el => el.classList.remove('active-item'));
         targetLink.classList.add('active-item');
         document.body.classList.add('has-active');
-        targetLink.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        if (targetLink.offsetParent !== null) targetLink.scrollIntoView({ behavior: 'smooth', block: 'center' });
     }
 
     // Mở ngay ảnh & bảng thông số kỹ thuật của mã vừa tìm được
@@ -760,12 +765,166 @@ function resetZoom() {
     if (modalImg) modalImg.style.transform = 'scale(1)';
 }
 
+// =========================================================================
+// [MỚI THÊM] MENU DROPDOWN 2 CỘT "DANH MỤC THIẾT BỊ" (ĐỌC TỰ ĐỘNG TỪ CÂY GỐC)
+// Cột trái: 5 nhóm thiết bị chính | Cột phải: Chỉ hiện các khí cụ (không hiện hãng)
+// =========================================================================
+const CATEGORY_GROUP_DISPLAY_NAMES = {
+    'BỘ ĐIỀU KHIỂN TRUNG TÂM & GIÁM SÁT': 'Bộ điều khiển trung tâm & Giám sát',
+    'KHÍ CỤ ĐIỆN ĐÓNG CẮT VÀ BẢO VỆ': 'Khí cụ điện đóng cắt và bảo vệ',
+    'KHÍ CỤ ĐIỆN ĐIỀU KHIỂN': 'Khí cụ điện điều khiển',
+    'CƠ CẤU CHẤP HÀNH': 'Cơ cấu chấp hành',
+    'THIẾT BỊ ĐẦU VÀO & CẢM BIẾN': 'Thiết bị đầu vào & Cảm biến'
+};
+
+let megaMenuGroupsData = [];
+let activeMegaGroupIndex = 0;
+
+function formatGroupDisplayName(rawName) {
+    const key = (rawName || '').trim().toUpperCase();
+    return CATEGORY_GROUP_DISPLAY_NAMES[key] || (rawName || '').trim();
+}
+
+function extractEquipmentItemsForGroup(groupDetailsEl) {
+    const itemsList = [];
+    const level2Details = Array.from(groupDetailsEl.querySelectorAll(':scope > ul > li > details'));
+    level2Details.forEach(d2 => {
+        const s2 = d2.querySelector(':scope > summary');
+        const label2 = s2 ? s2.textContent.trim() : '';
+        const level3Details = Array.from(d2.querySelectorAll(':scope > ul > li > details'));
+        // Nếu node cấp 2 là nhóm trung gian (VD: "Công tắc, nút nhấn", "Cảm biến") bọc các khí cụ gốc -> mở phẳng 1 cấp
+        const isWrapperGroup = level3Details.length > 0 && level3Details.some(d3 => {
+            const s3 = d3.querySelector(':scope > summary');
+            const label3 = s3 ? s3.textContent.trim() : '';
+            return Boolean(ROOT_CATEGORY_IMAGES[label3]);
+        });
+        if (isWrapperGroup) {
+            level3Details.forEach(d3 => {
+                const s3 = d3.querySelector(':scope > summary');
+                const label3 = s3 ? s3.textContent.trim() : '';
+                if (label3) itemsList.push({ label: label3, detailsEl: d3 });
+            });
+        } else if (label2) {
+            itemsList.push({ label: label2, detailsEl: d2 });
+        }
+    });
+    return itemsList;
+}
+
+function renderMegaItemsColumn(groupIdx) {
+    const groupsCol = document.getElementById('megaGroupsCol');
+    const itemsCol = document.getElementById('megaItemsCol');
+    if (!groupsCol || !itemsCol || !megaMenuGroupsData[groupIdx]) return;
+
+    activeMegaGroupIndex = groupIdx;
+    Array.from(groupsCol.querySelectorAll('.mega-group-btn')).forEach((btn, idx) => {
+        btn.classList.toggle('active', idx === groupIdx);
+    });
+
+    const group = megaMenuGroupsData[groupIdx];
+    itemsCol.innerHTML = '';
+    group.items.forEach(item => {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'mega-item-btn';
+        btn.textContent = item.label;
+        btn.addEventListener('click', () => {
+            closeCategoryDropdown();
+            drillDownHistory = [];
+            drillDownToDetails(item.detailsEl, true);
+        });
+        itemsCol.appendChild(btn);
+    });
+}
+
+function buildCategoryDropdownMenu() {
+    const groupsCol = document.getElementById('megaGroupsCol');
+    const itemsCol = document.getElementById('megaItemsCol');
+    if (!groupsCol || !itemsCol) return;
+
+    const groupNodes = Array.from(document.querySelectorAll('.sidebar > details > ul > li > details'));
+    megaMenuGroupsData = groupNodes.map(groupEl => {
+        const sumEl = groupEl.querySelector(':scope > summary');
+        const rawTitle = sumEl ? sumEl.textContent.trim() : '';
+        return {
+            title: formatGroupDisplayName(rawTitle),
+            detailsEl: groupEl,
+            items: extractEquipmentItemsForGroup(groupEl)
+        };
+    }).filter(g => g.title && g.items.length > 0);
+
+    groupsCol.innerHTML = '';
+    megaMenuGroupsData.forEach((group, idx) => {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'mega-group-btn' + (idx === 0 ? ' active' : '');
+        btn.innerHTML = `<span>${group.title}</span><span class="mega-group-chevron">&#8250;</span>`;
+        btn.addEventListener('mouseenter', () => renderMegaItemsColumn(idx));
+        btn.addEventListener('click', (e) => {
+            e.stopPropagation();
+            renderMegaItemsColumn(idx);
+        });
+        groupsCol.appendChild(btn);
+    });
+
+    if (megaMenuGroupsData.length > 0) {
+        renderMegaItemsColumn(0);
+    }
+}
+
+function toggleCategoryDropdown(e) {
+    if (e) e.stopPropagation();
+    const panel = document.getElementById('categoryDropdownPanel');
+    const btn = document.getElementById('btnCategoryDropdown');
+    if (!panel || !btn) return;
+    const isOpening = !panel.classList.contains('open');
+    panel.classList.toggle('open', isOpening);
+    btn.classList.toggle('open', isOpening);
+    btn.setAttribute('aria-expanded', isOpening ? 'true' : 'false');
+
+    if (isOpening) {
+        const searchDd = document.getElementById('searchResultsDropdown');
+        if (searchDd) searchDd.style.display = 'none';
+        if (megaMenuGroupsData.length > 0) {
+            renderMegaItemsColumn(activeMegaGroupIndex);
+        }
+    }
+}
+
+function closeCategoryDropdown() {
+    const panel = document.getElementById('categoryDropdownPanel');
+    const btn = document.getElementById('btnCategoryDropdown');
+    if (panel) panel.classList.remove('open');
+    if (btn) {
+        btn.classList.remove('open');
+        btn.setAttribute('aria-expanded', 'false');
+    }
+}
+
+function triggerSearchFocus() {
+    const input = document.getElementById('treeSearchInput');
+    if (!input) return;
+    input.focus();
+    if (input.value.trim().length > 0) {
+        input.dispatchEvent(new Event('input'));
+    }
+}
+
 // Khởi tạo sự kiện Tìm kiếm, Phím tắt bàn phím và Lăn chuột Zoom khi trang tải xong
 window.addEventListener('DOMContentLoaded', () => {
     const catGrid = document.getElementById('dashboardCategoryGrid');
     if (catGrid) initialRootGridHTML = catGrid.innerHTML;
 
     buildSearchIndex();
+    buildCategoryDropdownMenu();
+    requestAnimationFrame(() => {
+        if (window.plc3dResize) window.plc3dResize();
+    });
+    window.addEventListener('resize', () => {
+        requestAnimationFrame(() => {
+            if (window.plc3dResize) window.plc3dResize();
+        });
+    });
 
     const searchInput = document.getElementById('treeSearchInput');
     const clearBtn = document.getElementById('clearSearchBtn');
@@ -820,6 +979,9 @@ window.addEventListener('DOMContentLoaded', () => {
 
     // Đóng dropdown tìm kiếm khi click ra ngoài
     document.addEventListener('click', (e) => {
+        if (!e.target.closest('#categoryMenuAnchor')) {
+            closeCategoryDropdown();
+        }
         if (dropdown && !e.target.closest('.search-box-wrapper')) {
             dropdown.style.display = 'none';
         }
@@ -828,6 +990,7 @@ window.addEventListener('DOMContentLoaded', () => {
     // Hỗ trợ phím mũi tên Trái / Phải để chuyển ảnh và phím ESC để đóng Zoom
     document.addEventListener('keydown', (e) => {
         if (e.target.tagName === 'INPUT') return;
+        if (e.key === 'Escape') closeCategoryDropdown();
         const zoomModal = document.getElementById('imageZoomModal');
         if (zoomModal && zoomModal.style.display === 'flex') {
             if (e.key === 'Escape') closeZoomModal();

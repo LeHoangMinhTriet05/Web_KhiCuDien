@@ -1,4 +1,4 @@
-﻿            const Data = {
+            const Data = {
             // ------ DỮ LIỆU PLC ------
                 // --- Delta - AS Series (AS200, AS300) ---
                 'PLC_DELTA_AS Series': {
@@ -68319,6 +68319,24 @@
                         ]
                     ]
                 },
+                // --- Servo Bộ điều khiển - Mitsubishi - MR-J2S Series ---
+                'SERVO_DRIVER_MITSUBISHI_MR-J2S Series': {
+                    images: [
+                        'Picture/Servo/Mitsubishi/Bo_Dieu_Khien/MR-J2S Series/MR-J2S-20A.jpg'
+                    ],
+                    specs: [
+                        [
+                            ['Mã sản phẩm', 'MR-J2S-20A - Bộ điều khiển Servo Driver (Servo Amplifier) Mitsubishi'],
+                            ['Hãng sản xuất', 'Mitsubishi Electric (Nhật Bản)'],
+                            ['Chủng loại & Dòng Driver', 'Bộ điều khiển Servo số đa năng dòng Mitsubishi MELSERVO-J2-Super (MR-J2S Series)'],
+                            ['Công suất động cơ tương thích', '200 W (0.2 kW)'],
+                            ['Điện áp nguồn cấp vào', '1 Pha / 3 Pha 200 ~ 230 VAC (-15% ~ +10%), 50/60 Hz'],
+                            ['Chế độ điều khiển (Control Modes)', 'Vị trí (Position) / Tốc độ (Speed) / Mô-men xoắn (Torque) / Chuyển đổi linh hoạt'],
+                            ['Giao thức truyền thông & Ngõ vào', 'Hỗ trợ ngõ vào xung tốc độ cao + Ngõ vào Analog + Cổng giao tiếp RS-232C / RS-422'],
+                            ['Tính năng an toàn & Cấp bảo vệ', 'Tự động dò tìm thông số Auto-tuning thời gian thực | Bảo vệ quá dòng, quá áp, quá nhiệt | IP20']
+                        ]
+                    ]
+                },
                 // --- Servo Bộ điều khiển - Mitsubishi - MR-J4 Series ---
                 'SERVO_DRIVER_MITSUBISHI_MR-J4 Series': {
                     images: [
@@ -93112,6 +93130,6889 @@
                             ['Điện áp định mức', '230V'],
                             ['Công nghệ chiếu sáng & Tuổi thọ', 'Đèn LED siêu sáng tiết kiệm điện, chống rung | Tuổi thọ LED > 30.000 ~ 50.000 giờ'],
                             ['Cấp bảo vệ & Tiêu chuẩn', 'Cấp bảo vệ IP65 (Chống bụi & tia nước mặt trước) | Nhiệt độ -25°C ~ +70°C | Tiêu chuẩn IEC/EN 60947-5-1']
+                        ]
+                    ]
+                },
+
+                // ====== DỮ LIỆU BỔ SUNG TỪ HANMYVIET.VN (13 KHÍ CỤ / CÁC HÃNG MỚI) ======
+                // --- BienTan - CHINT - NVF2G Series ---
+                'BIENTAN_CHINT_NVF2G Series': {
+                    images: [
+                        'Picture/BienTan/CHINT/NVF2G Series/NVF2G-S-2.2-TS4.jpg',
+                        'Picture/BienTan/CHINT/NVF2G Series/NVF2G-S-200-PS4.jpg',
+                        'Picture/BienTan/CHINT/NVF2G Series/NVF2G-S-200-TS4.jpg',
+                        'Picture/BienTan/CHINT/NVF2G Series/NVF2G-S-220-PS4.jpg',
+                        'Picture/BienTan/CHINT/NVF2G Series/NVF2G-S-220-TS4.jpg',
+                        'Picture/BienTan/CHINT/NVF2G Series/NVF2G-S-22-PS4.jpg',
+                        'Picture/BienTan/CHINT/NVF2G Series/NVF2G-S-22-TS4.jpg',
+                        'Picture/BienTan/CHINT/NVF2G Series/NVF2G-S-245-PS4.jpg',
+                        'Picture/BienTan/CHINT/NVF2G Series/NVF2G-S-245-TS4.jpg',
+                        'Picture/BienTan/CHINT/NVF2G Series/NVF2G-S-280-PS4.jpg',
+                        'Picture/BienTan/CHINT/NVF2G Series/NVF2G-S-280-TS4.jpg',
+                        'Picture/BienTan/CHINT/NVF2G Series/NVF2G-S-3.7-PS4.jpg',
+                        'Picture/BienTan/CHINT/NVF2G Series/NVF2G-S-3.7-TS4.jpg',
+                        'Picture/BienTan/CHINT/NVF2G Series/NVF2G-S-30-PS4.jpg',
+                        'Picture/BienTan/CHINT/NVF2G Series/NVF2G-S-30-TS4.jpg',
+                        'Picture/BienTan/CHINT/NVF2G Series/NVF2G-S-315-PS4.jpg',
+                        'Picture/BienTan/CHINT/NVF2G Series/NVF2G-S-37-PS4.jpg',
+                        'Picture/BienTan/CHINT/NVF2G Series/NVF2G-S-37-TS4.jpg',
+                        'Picture/BienTan/CHINT/NVF2G Series/NVF2G-S-45-PS4.jpg',
+                        'Picture/BienTan/CHINT/NVF2G Series/NVF2G-S-45-TS4.jpg',
+                        'Picture/BienTan/CHINT/NVF2G Series/NVF2G-S-5.5-PS4.jpg',
+                        'Picture/BienTan/CHINT/NVF2G Series/NVF2G-S-5.5-TS4.jpg',
+                        'Picture/BienTan/CHINT/NVF2G Series/NVF2G-S-55-PS4.jpg',
+                        'Picture/BienTan/CHINT/NVF2G Series/NVF2G-S-55-TS4.jpg',
+                        'Picture/BienTan/CHINT/NVF2G Series/NVF2G-S-7.5-PS4.jpg',
+                        'Picture/BienTan/CHINT/NVF2G Series/NVF2G-S-7.5-TS4.jpg',
+                        'Picture/BienTan/CHINT/NVF2G Series/NVF2G-S-75-PS4.jpg',
+                        'Picture/BienTan/CHINT/NVF2G Series/NVF2G-S-75-TS4.jpg',
+                        'Picture/BienTan/CHINT/NVF2G Series/NVF2G-S-90-PS4.jpg',
+                        'Picture/BienTan/CHINT/NVF2G Series/NVF2G-S-90-TS4.jpg'
+                    ],
+                    specs: [
+                        [
+                            ['Mã sản phẩm', 'NVF2G-S-2.2-TS4 - Biến tần CHINT NVF2G-S-2.2/TS4  công suất 2.2kW'],
+                            ['Hãng sản xuất', 'CHINT Electric (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'NVF2G Series'],
+                            ['Công suất định mức', '2.2kW'],
+                            ['Điện áp nguồn cấp', 'Theo thông số tiêu chuẩn của mã thiết bị'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'NVF2G-S-200-PS4 - Biến tần CHINT NVF2G-S-200/PS4  công suất 200kW'],
+                            ['Hãng sản xuất', 'CHINT Electric (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'NVF2G Series'],
+                            ['Công suất định mức', '200kW'],
+                            ['Điện áp nguồn cấp', 'Theo thông số tiêu chuẩn của mã thiết bị'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'NVF2G-S-200-TS4 - Biến tần CHINT NVF2G-S-200/TS4  công suất 200kW'],
+                            ['Hãng sản xuất', 'CHINT Electric (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'NVF2G Series'],
+                            ['Công suất định mức', '200kW'],
+                            ['Điện áp nguồn cấp', 'Theo thông số tiêu chuẩn của mã thiết bị'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'NVF2G-S-220-PS4 - Biến tần CHINT NVF2G-S-220/PS4  công suất 220kW'],
+                            ['Hãng sản xuất', 'CHINT Electric (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'NVF2G Series'],
+                            ['Công suất định mức', '220kW'],
+                            ['Điện áp nguồn cấp', 'Theo thông số tiêu chuẩn của mã thiết bị'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'NVF2G-S-220-TS4 - Biến tần CHINT NVF2G-S-220/TS4  công suất 220kW'],
+                            ['Hãng sản xuất', 'CHINT Electric (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'NVF2G Series'],
+                            ['Công suất định mức', '220kW'],
+                            ['Điện áp nguồn cấp', 'Theo thông số tiêu chuẩn của mã thiết bị'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'NVF2G-S-22-PS4 - Biến tần CHINT NVF2G-S-22/PS4  công suất 22kW'],
+                            ['Hãng sản xuất', 'CHINT Electric (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'NVF2G Series'],
+                            ['Công suất định mức', '22kW'],
+                            ['Điện áp nguồn cấp', 'Theo thông số tiêu chuẩn của mã thiết bị'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'NVF2G-S-22-TS4 - Biến tần CHINT NVF2G-S-22/TS4  công suất 22kW'],
+                            ['Hãng sản xuất', 'CHINT Electric (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'NVF2G Series'],
+                            ['Công suất định mức', '22kW'],
+                            ['Điện áp nguồn cấp', 'Theo thông số tiêu chuẩn của mã thiết bị'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'NVF2G-S-245-PS4 - Biến tần CHINT NVF2G-S-245/PS4  công suất 245kW'],
+                            ['Hãng sản xuất', 'CHINT Electric (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'NVF2G Series'],
+                            ['Công suất định mức', '245kW'],
+                            ['Điện áp nguồn cấp', 'Theo thông số tiêu chuẩn của mã thiết bị'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'NVF2G-S-245-TS4 - Biến tần CHINT NVF2G-S-245/TS4  công suất 245kW'],
+                            ['Hãng sản xuất', 'CHINT Electric (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'NVF2G Series'],
+                            ['Công suất định mức', '245kW'],
+                            ['Điện áp nguồn cấp', 'Theo thông số tiêu chuẩn của mã thiết bị'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'NVF2G-S-280-PS4 - Biến tần CHINT NVF2G-S-280/PS4  công suất 280kW'],
+                            ['Hãng sản xuất', 'CHINT Electric (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'NVF2G Series'],
+                            ['Công suất định mức', '280kW'],
+                            ['Điện áp nguồn cấp', 'Theo thông số tiêu chuẩn của mã thiết bị'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'NVF2G-S-280-TS4 - Biến tần CHINT NVF2G-S-280/TS4  công suất 280kW'],
+                            ['Hãng sản xuất', 'CHINT Electric (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'NVF2G Series'],
+                            ['Công suất định mức', '280kW'],
+                            ['Điện áp nguồn cấp', 'Theo thông số tiêu chuẩn của mã thiết bị'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'NVF2G-S-3.7-PS4 - Biến tần CHINT NVF2G-S-3.7/PS4  công suất 3.7kW'],
+                            ['Hãng sản xuất', 'CHINT Electric (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'NVF2G Series'],
+                            ['Công suất định mức', '3.7kW'],
+                            ['Điện áp nguồn cấp', 'Theo thông số tiêu chuẩn của mã thiết bị'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'NVF2G-S-3.7-TS4 - Biến tần CHINT NVF2G-S-3.7/TS4  công suất 3.7kW'],
+                            ['Hãng sản xuất', 'CHINT Electric (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'NVF2G Series'],
+                            ['Công suất định mức', '3.7kW'],
+                            ['Điện áp nguồn cấp', 'Theo thông số tiêu chuẩn của mã thiết bị'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'NVF2G-S-30-PS4 - Biến tần CHINT NVF2G-S-30/PS4  công suất 30kW'],
+                            ['Hãng sản xuất', 'CHINT Electric (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'NVF2G Series'],
+                            ['Công suất định mức', '30kW'],
+                            ['Điện áp nguồn cấp', 'Theo thông số tiêu chuẩn của mã thiết bị'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'NVF2G-S-30-TS4 - Biến tần CHINT NVF2G-S-30/TS4  công suất 30kW'],
+                            ['Hãng sản xuất', 'CHINT Electric (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'NVF2G Series'],
+                            ['Công suất định mức', '30kW'],
+                            ['Điện áp nguồn cấp', 'Theo thông số tiêu chuẩn của mã thiết bị'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'NVF2G-S-315-PS4 - Biến tần CHINT NVF2G-S-315/PS4  công suất 315kW'],
+                            ['Hãng sản xuất', 'CHINT Electric (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'NVF2G Series'],
+                            ['Công suất định mức', '315kW'],
+                            ['Điện áp nguồn cấp', 'Theo thông số tiêu chuẩn của mã thiết bị'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'NVF2G-S-37-PS4 - Biến tần CHINT NVF2G-S-37/PS4  công suất 37kW'],
+                            ['Hãng sản xuất', 'CHINT Electric (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'NVF2G Series'],
+                            ['Công suất định mức', '37kW'],
+                            ['Điện áp nguồn cấp', 'Theo thông số tiêu chuẩn của mã thiết bị'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'NVF2G-S-37-TS4 - Biến tần CHINT NVF2G-S-37/TS4  công suất 37kW'],
+                            ['Hãng sản xuất', 'CHINT Electric (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'NVF2G Series'],
+                            ['Công suất định mức', '37kW'],
+                            ['Điện áp nguồn cấp', 'Theo thông số tiêu chuẩn của mã thiết bị'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'NVF2G-S-45-PS4 - Biến tần CHINT NVF2G-S-45/PS4  công suất 45kW'],
+                            ['Hãng sản xuất', 'CHINT Electric (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'NVF2G Series'],
+                            ['Công suất định mức', '45kW'],
+                            ['Điện áp nguồn cấp', 'Theo thông số tiêu chuẩn của mã thiết bị'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'NVF2G-S-45-TS4 - Biến tần CHINT NVF2G-S-45/TS4  công suất 45kW'],
+                            ['Hãng sản xuất', 'CHINT Electric (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'NVF2G Series'],
+                            ['Công suất định mức', '45kW'],
+                            ['Điện áp nguồn cấp', 'Theo thông số tiêu chuẩn của mã thiết bị'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'NVF2G-S-5.5-PS4 - Biến tần CHINT NVF2G-S-5.5/PS4  công suất 5.5kW'],
+                            ['Hãng sản xuất', 'CHINT Electric (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'NVF2G Series'],
+                            ['Công suất định mức', '5.5kW'],
+                            ['Điện áp nguồn cấp', 'Theo thông số tiêu chuẩn của mã thiết bị'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'NVF2G-S-5.5-TS4 - Biến tần CHINT NVF2G-S-5.5/TS4  công suất 5.5kW'],
+                            ['Hãng sản xuất', 'CHINT Electric (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'NVF2G Series'],
+                            ['Công suất định mức', '5.5kW'],
+                            ['Điện áp nguồn cấp', 'Theo thông số tiêu chuẩn của mã thiết bị'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'NVF2G-S-55-PS4 - Biến tần CHINT NVF2G-S-55/PS4  công suất 55kW'],
+                            ['Hãng sản xuất', 'CHINT Electric (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'NVF2G Series'],
+                            ['Công suất định mức', '55kW'],
+                            ['Điện áp nguồn cấp', 'Theo thông số tiêu chuẩn của mã thiết bị'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'NVF2G-S-55-TS4 - Biến tần CHINT NVF2G-S-55/TS4  công suất 55kW'],
+                            ['Hãng sản xuất', 'CHINT Electric (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'NVF2G Series'],
+                            ['Công suất định mức', '55kW'],
+                            ['Điện áp nguồn cấp', 'Theo thông số tiêu chuẩn của mã thiết bị'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'NVF2G-S-7.5-PS4 - Biến tần CHINT NVF2G-S-7.5/PS4  công suất 7.5kW'],
+                            ['Hãng sản xuất', 'CHINT Electric (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'NVF2G Series'],
+                            ['Công suất định mức', '7.5kW'],
+                            ['Điện áp nguồn cấp', 'Theo thông số tiêu chuẩn của mã thiết bị'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'NVF2G-S-7.5-TS4 - Biến tần CHINT NVF2G-S-7.5/TS4  công suất 7.5kW'],
+                            ['Hãng sản xuất', 'CHINT Electric (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'NVF2G Series'],
+                            ['Công suất định mức', '7.5kW'],
+                            ['Điện áp nguồn cấp', 'Theo thông số tiêu chuẩn của mã thiết bị'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'NVF2G-S-75-PS4 - Biến tần CHINT NVF2G-S-75/PS4  công suất 75kW'],
+                            ['Hãng sản xuất', 'CHINT Electric (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'NVF2G Series'],
+                            ['Công suất định mức', '75kW'],
+                            ['Điện áp nguồn cấp', 'Theo thông số tiêu chuẩn của mã thiết bị'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'NVF2G-S-75-TS4 - Biến tần CHINT NVF2G-S-75/TS4  công suất 75kW'],
+                            ['Hãng sản xuất', 'CHINT Electric (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'NVF2G Series'],
+                            ['Công suất định mức', '75kW'],
+                            ['Điện áp nguồn cấp', 'Theo thông số tiêu chuẩn của mã thiết bị'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'NVF2G-S-90-PS4 - Biến tần CHINT NVF2G-S-90/PS4  công suất 90kW'],
+                            ['Hãng sản xuất', 'CHINT Electric (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'NVF2G Series'],
+                            ['Công suất định mức', '90kW'],
+                            ['Điện áp nguồn cấp', 'Theo thông số tiêu chuẩn của mã thiết bị'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'NVF2G-S-90-TS4 - Biến tần CHINT NVF2G-S-90/TS4  công suất 90kW'],
+                            ['Hãng sản xuất', 'CHINT Electric (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'NVF2G Series'],
+                            ['Công suất định mức', '90kW'],
+                            ['Điện áp nguồn cấp', 'Theo thông số tiêu chuẩn của mã thiết bị'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ]
+                    ]
+                },
+                // --- BienTan - Control Techniques - Unidrive M Series ---
+                'BIENTAN_CONTROL_TECHNIQUES_Unidrive M Series': {
+                    images: [
+                        'Picture/BienTan/Control Techniques/Unidrive M Series/M400-06500150.jpg',
+                        'Picture/BienTan/Control Techniques/Unidrive M Series/M400-06500190.jpg',
+                        'Picture/BienTan/Control Techniques/Unidrive M Series/M400-06500230.jpg',
+                        'Picture/BienTan/Control Techniques/Unidrive M Series/M400-06500290.jpg',
+                        'Picture/BienTan/Control Techniques/Unidrive M Series/M400-06500350.jpg',
+                        'Picture/BienTan/Control Techniques/Unidrive M Series/M400-07200610.jpg',
+                        'Picture/BienTan/Control Techniques/Unidrive M Series/M400-07200750.jpg',
+                        'Picture/BienTan/Control Techniques/Unidrive M Series/M400-07200830.jpg',
+                        'Picture/BienTan/Control Techniques/Unidrive M Series/M400-07400660.jpg',
+                        'Picture/BienTan/Control Techniques/Unidrive M Series/M400-07400770.jpg',
+                        'Picture/BienTan/Control Techniques/Unidrive M Series/M400-07401000.jpg',
+                        'Picture/BienTan/Control Techniques/Unidrive M Series/M400-07500440.jpg',
+                        'Picture/BienTan/Control Techniques/Unidrive M Series/M400-07500550.jpg',
+                        'Picture/BienTan/Control Techniques/Unidrive M Series/M400-07600190.jpg',
+                        'Picture/BienTan/Control Techniques/Unidrive M Series/M400-07600240.jpg',
+                        'Picture/BienTan/Control Techniques/Unidrive M Series/M400-07600290.jpg',
+                        'Picture/BienTan/Control Techniques/Unidrive M Series/M400-07600380.jpg',
+                        'Picture/BienTan/Control Techniques/Unidrive M Series/M400-07600440.jpg',
+                        'Picture/BienTan/Control Techniques/Unidrive M Series/M400-07600540.jpg',
+                        'Picture/BienTan/Control Techniques/Unidrive M Series/M400-08201160.jpg',
+                        'Picture/BienTan/Control Techniques/Unidrive M Series/M400-08201320.jpg',
+                        'Picture/BienTan/Control Techniques/Unidrive M Series/M400-08401340.jpg',
+                        'Picture/BienTan/Control Techniques/Unidrive M Series/M400-08401570.jpg',
+                        'Picture/BienTan/Control Techniques/Unidrive M Series/M400-08500630.jpg',
+                        'Picture/BienTan/Control Techniques/Unidrive M Series/M400-08500860.jpg',
+                        'Picture/BienTan/Control Techniques/Unidrive M Series/M400-08600630.jpg',
+                        'Picture/BienTan/Control Techniques/Unidrive M Series/M400-08600860.jpg',
+                        'Picture/BienTan/Control Techniques/Unidrive M Series/M400-09201760A.jpg',
+                        'Picture/BienTan/Control Techniques/Unidrive M Series/M400-09202190A.jpg',
+                        'Picture/BienTan/Control Techniques/Unidrive M Series/M400-09402000A.jpg',
+                        'Picture/BienTan/Control Techniques/Unidrive M Series/M400-09402240A.jpg',
+                        'Picture/BienTan/Control Techniques/Unidrive M Series/M400-09501040A.jpg',
+                        'Picture/BienTan/Control Techniques/Unidrive M Series/M400-09501310A.jpg',
+                        'Picture/BienTan/Control Techniques/Unidrive M Series/M400-09601040A.jpg',
+                        'Picture/BienTan/Control Techniques/Unidrive M Series/M400-09601310A.jpg'
+                    ],
+                    specs: [
+                        [
+                            ['Mã sản phẩm', 'M400-06500150 - Control Techniques M400-06500150 - Biến tần công suất 7.5kW[10Hp]'],
+                            ['Hãng sản xuất', 'Control Techniques - Nidec (Anh Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'Unidrive M Series'],
+                            ['Công suất định mức', '7.5kW'],
+                            ['Điện áp nguồn cấp', 'Theo thông số tiêu chuẩn của mã thiết bị'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'M400-06500190 - Control Techniques M400-06500190 - Biến tần công suất 11kW[15Hp]'],
+                            ['Hãng sản xuất', 'Control Techniques - Nidec (Anh Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'Unidrive M Series'],
+                            ['Công suất định mức', '11kW'],
+                            ['Điện áp nguồn cấp', 'Theo thông số tiêu chuẩn của mã thiết bị'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'M400-06500230 - Control Techniques M400-06500230 - Biến tần công suất 15kW[20Hp]'],
+                            ['Hãng sản xuất', 'Control Techniques - Nidec (Anh Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'Unidrive M Series'],
+                            ['Công suất định mức', '15kW'],
+                            ['Điện áp nguồn cấp', 'Theo thông số tiêu chuẩn của mã thiết bị'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'M400-06500290 - Control Techniques M400-06500290 - Biến tần công suất 18.5kW[25Hp]'],
+                            ['Hãng sản xuất', 'Control Techniques - Nidec (Anh Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'Unidrive M Series'],
+                            ['Công suất định mức', '18.5kW'],
+                            ['Điện áp nguồn cấp', 'Theo thông số tiêu chuẩn của mã thiết bị'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'M400-06500350 - Control Techniques M400-06500350 - Biến tần công suất 22kW[30Hp]'],
+                            ['Hãng sản xuất', 'Control Techniques - Nidec (Anh Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'Unidrive M Series'],
+                            ['Công suất định mức', '22kW'],
+                            ['Điện áp nguồn cấp', 'Theo thông số tiêu chuẩn của mã thiết bị'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'M400-07200610 - Control Techniques M400-07200610 - Biến tần công suất 15kW[20Hp]'],
+                            ['Hãng sản xuất', 'Control Techniques - Nidec (Anh Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'Unidrive M Series'],
+                            ['Công suất định mức', '15kW'],
+                            ['Điện áp nguồn cấp', 'Theo thông số tiêu chuẩn của mã thiết bị'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'M400-07200750 - Control Techniques M400-07200750 - Biến tần công suất 18.5kW[25Hp]'],
+                            ['Hãng sản xuất', 'Control Techniques - Nidec (Anh Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'Unidrive M Series'],
+                            ['Công suất định mức', '18.5kW'],
+                            ['Điện áp nguồn cấp', 'Theo thông số tiêu chuẩn của mã thiết bị'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'M400-07200830 - Control Techniques M400-07200830 - Biến tần công suất 22kW[30Hp]'],
+                            ['Hãng sản xuất', 'Control Techniques - Nidec (Anh Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'Unidrive M Series'],
+                            ['Công suất định mức', '22kW'],
+                            ['Điện áp nguồn cấp', 'Theo thông số tiêu chuẩn của mã thiết bị'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'M400-07400660 - Control Techniques M400-07400660 - Biến tần công suất 30kW[50Hp]'],
+                            ['Hãng sản xuất', 'Control Techniques - Nidec (Anh Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'Unidrive M Series'],
+                            ['Công suất định mức', '30kW'],
+                            ['Điện áp nguồn cấp', 'Theo thông số tiêu chuẩn của mã thiết bị'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'M400-07400770 - Control Techniques M400-07400770 - Biến tần công suất 37kW[60Hp]'],
+                            ['Hãng sản xuất', 'Control Techniques - Nidec (Anh Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'Unidrive M Series'],
+                            ['Công suất định mức', '37kW'],
+                            ['Điện áp nguồn cấp', 'Theo thông số tiêu chuẩn của mã thiết bị'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'M400-07401000 - Control Techniques M400-07401000 - Biến tần công suất 45kW[75Hp]'],
+                            ['Hãng sản xuất', 'Control Techniques - Nidec (Anh Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'Unidrive M Series'],
+                            ['Công suất định mức', '45kW'],
+                            ['Điện áp nguồn cấp', 'Theo thông số tiêu chuẩn của mã thiết bị'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'M400-07500440 - Control Techniques M400-07500440 - Biến tần công suất 30kW[40Hp]'],
+                            ['Hãng sản xuất', 'Control Techniques - Nidec (Anh Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'Unidrive M Series'],
+                            ['Công suất định mức', '30kW'],
+                            ['Điện áp nguồn cấp', 'Theo thông số tiêu chuẩn của mã thiết bị'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'M400-07500550 - Control Techniques M400-07500550 - Biến tần công suất 37kW[50Hp]'],
+                            ['Hãng sản xuất', 'Control Techniques - Nidec (Anh Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'Unidrive M Series'],
+                            ['Công suất định mức', '37kW'],
+                            ['Điện áp nguồn cấp', 'Theo thông số tiêu chuẩn của mã thiết bị'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'M400-07600190 - Control Techniques M400-07600190 - Biến tần công suất 15kW[20Hp]'],
+                            ['Hãng sản xuất', 'Control Techniques - Nidec (Anh Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'Unidrive M Series'],
+                            ['Công suất định mức', '15kW'],
+                            ['Điện áp nguồn cấp', 'Theo thông số tiêu chuẩn của mã thiết bị'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'M400-07600240 - Control Techniques M400-07600240 - Biến tần công suất 18.5kW[25Hp]'],
+                            ['Hãng sản xuất', 'Control Techniques - Nidec (Anh Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'Unidrive M Series'],
+                            ['Công suất định mức', '18.5kW'],
+                            ['Điện áp nguồn cấp', 'Theo thông số tiêu chuẩn của mã thiết bị'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'M400-07600290 - Control Techniques M400-07600290 - Biến tần công suất 22kW[30Hp]'],
+                            ['Hãng sản xuất', 'Control Techniques - Nidec (Anh Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'Unidrive M Series'],
+                            ['Công suất định mức', '22kW'],
+                            ['Điện áp nguồn cấp', 'Theo thông số tiêu chuẩn của mã thiết bị'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'M400-07600380 - Control Techniques M400-07600380 - Biến tần công suất 30kW[40Hp]'],
+                            ['Hãng sản xuất', 'Control Techniques - Nidec (Anh Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'Unidrive M Series'],
+                            ['Công suất định mức', '30kW'],
+                            ['Điện áp nguồn cấp', 'Theo thông số tiêu chuẩn của mã thiết bị'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'M400-07600440 - Control Techniques M400-07600440 - Biến tần công suất 37kW[50Hp]'],
+                            ['Hãng sản xuất', 'Control Techniques - Nidec (Anh Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'Unidrive M Series'],
+                            ['Công suất định mức', '37kW'],
+                            ['Điện áp nguồn cấp', 'Theo thông số tiêu chuẩn của mã thiết bị'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'M400-07600540 - Control Techniques M400-07600540 - Biến tần công suất 45kW[60Hp]'],
+                            ['Hãng sản xuất', 'Control Techniques - Nidec (Anh Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'Unidrive M Series'],
+                            ['Công suất định mức', '45kW'],
+                            ['Điện áp nguồn cấp', 'Theo thông số tiêu chuẩn của mã thiết bị'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'M400-08201160 - Control Techniques M400-08201160 - Biến tần công suất 30kW[40Hp]'],
+                            ['Hãng sản xuất', 'Control Techniques - Nidec (Anh Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'Unidrive M Series'],
+                            ['Công suất định mức', '30kW'],
+                            ['Điện áp nguồn cấp', 'Theo thông số tiêu chuẩn của mã thiết bị'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'M400-08201320 - Control Techniques M400-08201320 - Biến tần công suất 37kW[50Hp]'],
+                            ['Hãng sản xuất', 'Control Techniques - Nidec (Anh Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'Unidrive M Series'],
+                            ['Công suất định mức', '37kW'],
+                            ['Điện áp nguồn cấp', 'Theo thông số tiêu chuẩn của mã thiết bị'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'M400-08401340 - Control Techniques M400-08401340 - Biến tần công suất 55kW[100Hp]'],
+                            ['Hãng sản xuất', 'Control Techniques - Nidec (Anh Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'Unidrive M Series'],
+                            ['Công suất định mức', '55kW'],
+                            ['Điện áp nguồn cấp', 'Theo thông số tiêu chuẩn của mã thiết bị'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'M400-08401570 - Control Techniques M400-08401570 - Biến tần công suất 75kW[125Hp]'],
+                            ['Hãng sản xuất', 'Control Techniques - Nidec (Anh Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'Unidrive M Series'],
+                            ['Công suất định mức', '75kW'],
+                            ['Điện áp nguồn cấp', 'Theo thông số tiêu chuẩn của mã thiết bị'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'M400-08500630 - Control Techniques M400-08500630 - Biến tần công suất 45kW[60Hp]'],
+                            ['Hãng sản xuất', 'Control Techniques - Nidec (Anh Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'Unidrive M Series'],
+                            ['Công suất định mức', '45kW'],
+                            ['Điện áp nguồn cấp', 'Theo thông số tiêu chuẩn của mã thiết bị'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'M400-08500860 - Control Techniques M400-08500860 - Biến tần công suất 55kW[75Hp]'],
+                            ['Hãng sản xuất', 'Control Techniques - Nidec (Anh Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'Unidrive M Series'],
+                            ['Công suất định mức', '55kW'],
+                            ['Điện áp nguồn cấp', 'Theo thông số tiêu chuẩn của mã thiết bị'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'M400-08600630 - Control Techniques M400-08600630 - Biến tần công suất 55kW[75Hp]'],
+                            ['Hãng sản xuất', 'Control Techniques - Nidec (Anh Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'Unidrive M Series'],
+                            ['Công suất định mức', '55kW'],
+                            ['Điện áp nguồn cấp', 'Theo thông số tiêu chuẩn của mã thiết bị'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'M400-08600860 - Control Techniques M400-08600860 - Biến tần công suất 75kW[100Hp]'],
+                            ['Hãng sản xuất', 'Control Techniques - Nidec (Anh Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'Unidrive M Series'],
+                            ['Công suất định mức', '75kW'],
+                            ['Điện áp nguồn cấp', 'Theo thông số tiêu chuẩn của mã thiết bị'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'M400-09201760A - Control Techniques M400-09201760A - Biến tần công suất 45kW[60Hp]'],
+                            ['Hãng sản xuất', 'Control Techniques - Nidec (Anh Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'Unidrive M Series'],
+                            ['Công suất định mức', '45kW'],
+                            ['Điện áp nguồn cấp', 'Theo thông số tiêu chuẩn của mã thiết bị'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'M400-09202190A - Control Techniques M400-09202190A - Biến tần công suất 55kW[75Hp]'],
+                            ['Hãng sản xuất', 'Control Techniques - Nidec (Anh Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'Unidrive M Series'],
+                            ['Công suất định mức', '55kW'],
+                            ['Điện áp nguồn cấp', 'Theo thông số tiêu chuẩn của mã thiết bị'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'M400-09402000A - Control Techniques M400-09402000A - Biến tần công suất 90kW[150Hp]'],
+                            ['Hãng sản xuất', 'Control Techniques - Nidec (Anh Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'Unidrive M Series'],
+                            ['Công suất định mức', '90kW'],
+                            ['Điện áp nguồn cấp', 'Theo thông số tiêu chuẩn của mã thiết bị'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'M400-09402240A - Control Techniques M400-09402240A - Biến tần công suất 110kW[150Hp]'],
+                            ['Hãng sản xuất', 'Control Techniques - Nidec (Anh Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'Unidrive M Series'],
+                            ['Công suất định mức', '110kW'],
+                            ['Điện áp nguồn cấp', 'Theo thông số tiêu chuẩn của mã thiết bị'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'M400-09501040A - Control Techniques M400-09501040A - Biến tần công suất 75kW[100Hp]'],
+                            ['Hãng sản xuất', 'Control Techniques - Nidec (Anh Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'Unidrive M Series'],
+                            ['Công suất định mức', '75kW'],
+                            ['Điện áp nguồn cấp', 'Theo thông số tiêu chuẩn của mã thiết bị'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'M400-09501310A - Control Techniques M400-09501310A - Biến tần công suất 90kW[125Hp]'],
+                            ['Hãng sản xuất', 'Control Techniques - Nidec (Anh Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'Unidrive M Series'],
+                            ['Công suất định mức', '90kW'],
+                            ['Điện áp nguồn cấp', 'Theo thông số tiêu chuẩn của mã thiết bị'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'M400-09601040A - Control Techniques M400-09601040A - Biến tần công suất 90kW[125Hp]'],
+                            ['Hãng sản xuất', 'Control Techniques - Nidec (Anh Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'Unidrive M Series'],
+                            ['Công suất định mức', '90kW'],
+                            ['Điện áp nguồn cấp', 'Theo thông số tiêu chuẩn của mã thiết bị'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'M400-09601310A - Control Techniques M400-09601310A - Biến tần công suất 110kW[150Hp]'],
+                            ['Hãng sản xuất', 'Control Techniques - Nidec (Anh Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'Unidrive M Series'],
+                            ['Công suất định mức', '110kW'],
+                            ['Điện áp nguồn cấp', 'Theo thông số tiêu chuẩn của mã thiết bị'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ]
+                    ]
+                },
+                // --- BienTan - Dorna - DLF Series ---
+                'BIENTAN_DORNA_DLF Series': {
+                    images: [
+                        'Picture/BienTan/Dorna/DLF Series/DLF1-0075T4G.jpg',
+                        'Picture/BienTan/Dorna/DLF Series/DLF1-0400T4G.jpg'
+                    ],
+                    specs: [
+                        [
+                            ['Mã sản phẩm', 'DLF1-0075T4G - Biến tần Dorna DLF1-0075T4G'],
+                            ['Hãng sản xuất', 'Dorna Technology (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'DLF Series'],
+                            ['Công suất định mức', 'Theo công suất định mức dòng DLF Series'],
+                            ['Điện áp nguồn cấp', 'Theo thông số tiêu chuẩn của mã thiết bị'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'DLF1-0400T4G - Biến tần Dorna DLF1-0400T4G'],
+                            ['Hãng sản xuất', 'Dorna Technology (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'DLF Series'],
+                            ['Công suất định mức', 'Theo công suất định mức dòng DLF Series'],
+                            ['Điện áp nguồn cấp', 'Theo thông số tiêu chuẩn của mã thiết bị'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ]
+                    ]
+                },
+                // --- BienTan - Dorna - Dorna Inverter Series ---
+                'BIENTAN_DORNA_Dorna Inverter Series': {
+                    images: [
+                        'Picture/BienTan/Dorna/Dorna Inverter Series/DLA1-02D2T4G.jpg'
+                    ],
+                    specs: [
+                        [
+                            ['Mã sản phẩm', 'DLA1-02D2T4G - Biến tần Dorna DLA1-02D2T4G'],
+                            ['Hãng sản xuất', 'Dorna Technology (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'Dorna Inverter Series'],
+                            ['Công suất định mức', 'Theo công suất định mức dòng Dorna Inverter Series'],
+                            ['Điện áp nguồn cấp', 'Theo thông số tiêu chuẩn của mã thiết bị'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ]
+                    ]
+                },
+                // --- BienTan - Gtake - GK620 Series ---
+                'BIENTAN_GTAKE_GK620 Series': {
+                    images: [
+                        'Picture/BienTan/Gtake/GK620 Series/GK620-4T2.2G-4.0LB.jpg',
+                        'Picture/BienTan/Gtake/GK620 Series/GK620-4T200G-220L.jpg',
+                        'Picture/BienTan/Gtake/GK620 Series/GK620-4T220G-250L.jpg',
+                        'Picture/BienTan/Gtake/GK620 Series/GK620-4T22G-30LB.jpg',
+                        'Picture/BienTan/Gtake/GK620 Series/GK620-4T250G-280L.jpg',
+                        'Picture/BienTan/Gtake/GK620 Series/GK620-4T280G-315L.jpg',
+                        'Picture/BienTan/Gtake/GK620 Series/GK620-4T30G-37L.jpg',
+                        'Picture/BienTan/Gtake/GK620 Series/GK620-4T30G-37LB.jpg',
+                        'Picture/BienTan/Gtake/GK620 Series/GK620-4T315G-355L.jpg',
+                        'Picture/BienTan/Gtake/GK620 Series/GK620-4T355G-400L.jpg',
+                        'Picture/BienTan/Gtake/GK620 Series/GK620-4T37G-45L.jpg',
+                        'Picture/BienTan/Gtake/GK620 Series/GK620-4T37G-45LB.jpg',
+                        'Picture/BienTan/Gtake/GK620 Series/GK620-4T4.0G-5.5LB.jpg',
+                        'Picture/BienTan/Gtake/GK620 Series/GK620-4T400G-450L.jpg',
+                        'Picture/BienTan/Gtake/GK620 Series/GK620-4T450G-500L.jpg',
+                        'Picture/BienTan/Gtake/GK620 Series/GK620-4T45G-55L.jpg',
+                        'Picture/BienTan/Gtake/GK620 Series/GK620-4T45G-55LB.jpg',
+                        'Picture/BienTan/Gtake/GK620 Series/GK620-4T5.5G-7.5LB.jpg',
+                        'Picture/BienTan/Gtake/GK620 Series/GK620-4T500G.jpg',
+                        'Picture/BienTan/Gtake/GK620 Series/GK620-4T55G-75L.jpg',
+                        'Picture/BienTan/Gtake/GK620 Series/GK620-4T55G-75LB.jpg',
+                        'Picture/BienTan/Gtake/GK620 Series/GK620-4T630G.jpg',
+                        'Picture/BienTan/Gtake/GK620 Series/GK620-4T7.5G-11LB.jpg',
+                        'Picture/BienTan/Gtake/GK620 Series/GK620-4T75G-90L.jpg',
+                        'Picture/BienTan/Gtake/GK620 Series/GK620-4T90G-110L.jpg'
+                    ],
+                    specs: [
+                        [
+                            ['Mã sản phẩm', 'GK620-4T2.2G-4.0LB - Biến tần đa năng Gtake GK620-4T2.2G/4.0LB công suất 2.2/4.0kW'],
+                            ['Hãng sản xuất', 'Gtake Electric (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'GK620 Series'],
+                            ['Công suất định mức', '4.0kW'],
+                            ['Điện áp nguồn cấp', 'Theo thông số tiêu chuẩn của mã thiết bị'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'GK620-4T200G-220L - Biến tần đa năng Gtake GK620-4T200G/220L công suất 200/220kW'],
+                            ['Hãng sản xuất', 'Gtake Electric (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'GK620 Series'],
+                            ['Công suất định mức', '220kW'],
+                            ['Điện áp nguồn cấp', 'Theo thông số tiêu chuẩn của mã thiết bị'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'GK620-4T220G-250L - Biến tần đa năng Gtake GK620-4T220G/250L công suất 220/250kW'],
+                            ['Hãng sản xuất', 'Gtake Electric (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'GK620 Series'],
+                            ['Công suất định mức', '250kW'],
+                            ['Điện áp nguồn cấp', 'Theo thông số tiêu chuẩn của mã thiết bị'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'GK620-4T22G-30LB - Biến tần đa năng Gtake GK620-4T22G/30LB công suất 22/30kW'],
+                            ['Hãng sản xuất', 'Gtake Electric (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'GK620 Series'],
+                            ['Công suất định mức', '30kW'],
+                            ['Điện áp nguồn cấp', 'Theo thông số tiêu chuẩn của mã thiết bị'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'GK620-4T250G-280L - Biến tần đa năng Gtake GK620-4T250G/280L công suất 250/280kW'],
+                            ['Hãng sản xuất', 'Gtake Electric (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'GK620 Series'],
+                            ['Công suất định mức', '280kW'],
+                            ['Điện áp nguồn cấp', 'Theo thông số tiêu chuẩn của mã thiết bị'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'GK620-4T280G-315L - Biến tần đa năng Gtake GK620-4T280G/315L công suất 280/315kW'],
+                            ['Hãng sản xuất', 'Gtake Electric (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'GK620 Series'],
+                            ['Công suất định mức', '315kW'],
+                            ['Điện áp nguồn cấp', 'Theo thông số tiêu chuẩn của mã thiết bị'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'GK620-4T30G-37L - Biến tần đa năng Gtake GK620-4T30G/37L công suất 30/37kW'],
+                            ['Hãng sản xuất', 'Gtake Electric (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'GK620 Series'],
+                            ['Công suất định mức', '37kW'],
+                            ['Điện áp nguồn cấp', 'Theo thông số tiêu chuẩn của mã thiết bị'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'GK620-4T30G-37LB - Biến tần đa năng Gtake GK620-4T30G/37LB  công suất 30/37kW'],
+                            ['Hãng sản xuất', 'Gtake Electric (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'GK620 Series'],
+                            ['Công suất định mức', '37kW'],
+                            ['Điện áp nguồn cấp', 'Theo thông số tiêu chuẩn của mã thiết bị'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'GK620-4T315G-355L - Biến tần đa năng Gtake GK620-4T315G/355L công suất'],
+                            ['Hãng sản xuất', 'Gtake Electric (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'GK620 Series'],
+                            ['Công suất định mức', 'Theo công suất định mức dòng GK620 Series'],
+                            ['Điện áp nguồn cấp', 'Theo thông số tiêu chuẩn của mã thiết bị'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'GK620-4T355G-400L - Biến tần đa năng Gtake GK620-4T355G/400L công suất 355/400kW'],
+                            ['Hãng sản xuất', 'Gtake Electric (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'GK620 Series'],
+                            ['Công suất định mức', '400kW'],
+                            ['Điện áp nguồn cấp', 'Theo thông số tiêu chuẩn của mã thiết bị'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'GK620-4T37G-45L - Biến tần đa năng Gtake GK620-4T37G/45L công suất 37/45kW'],
+                            ['Hãng sản xuất', 'Gtake Electric (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'GK620 Series'],
+                            ['Công suất định mức', '45kW'],
+                            ['Điện áp nguồn cấp', 'Theo thông số tiêu chuẩn của mã thiết bị'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'GK620-4T37G-45LB - Biến tần đa năng Gtake GK620-4T37G/45LB công suất 37/45kW'],
+                            ['Hãng sản xuất', 'Gtake Electric (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'GK620 Series'],
+                            ['Công suất định mức', '45kW'],
+                            ['Điện áp nguồn cấp', 'Theo thông số tiêu chuẩn của mã thiết bị'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'GK620-4T4.0G-5.5LB - Biến tần đa năng Gtake GK620-4T4.0G/5.5LB công suất 4.0/5.5kW'],
+                            ['Hãng sản xuất', 'Gtake Electric (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'GK620 Series'],
+                            ['Công suất định mức', '5.5kW'],
+                            ['Điện áp nguồn cấp', 'Theo thông số tiêu chuẩn của mã thiết bị'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'GK620-4T400G-450L - Biến tần đa năng Gtake GK620-4T400G/450L công suất 400/450kW'],
+                            ['Hãng sản xuất', 'Gtake Electric (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'GK620 Series'],
+                            ['Công suất định mức', '450kW'],
+                            ['Điện áp nguồn cấp', 'Theo thông số tiêu chuẩn của mã thiết bị'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'GK620-4T450G-500L - Biến tần đa năng Gtake GK620-4T450G/500L  công suất 450/500kW'],
+                            ['Hãng sản xuất', 'Gtake Electric (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'GK620 Series'],
+                            ['Công suất định mức', '500kW'],
+                            ['Điện áp nguồn cấp', 'Theo thông số tiêu chuẩn của mã thiết bị'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'GK620-4T45G-55L - Biến tần đa năng Gtake GK620-4T45G/55L công suất 45/55kW'],
+                            ['Hãng sản xuất', 'Gtake Electric (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'GK620 Series'],
+                            ['Công suất định mức', '55kW'],
+                            ['Điện áp nguồn cấp', 'Theo thông số tiêu chuẩn của mã thiết bị'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'GK620-4T45G-55LB - Biến tần đa năng Gtake GK620-4T45G/55LB công suất 45/55kW'],
+                            ['Hãng sản xuất', 'Gtake Electric (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'GK620 Series'],
+                            ['Công suất định mức', '55kW'],
+                            ['Điện áp nguồn cấp', 'Theo thông số tiêu chuẩn của mã thiết bị'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'GK620-4T5.5G-7.5LB - Biến tần đa năng Gtake GK620-4T5.5G/7.5LB  công suất 5.5/7.5kW'],
+                            ['Hãng sản xuất', 'Gtake Electric (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'GK620 Series'],
+                            ['Công suất định mức', '7.5kW'],
+                            ['Điện áp nguồn cấp', 'Theo thông số tiêu chuẩn của mã thiết bị'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'GK620-4T500G - Biến tần đa năng Gtake GK620-4T500G công suất 500kW'],
+                            ['Hãng sản xuất', 'Gtake Electric (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'GK620 Series'],
+                            ['Công suất định mức', '500kW'],
+                            ['Điện áp nguồn cấp', 'Theo thông số tiêu chuẩn của mã thiết bị'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'GK620-4T55G-75L - Biến tần đa năng Gtake GK620-4T55G/75L công suất 55/75kW'],
+                            ['Hãng sản xuất', 'Gtake Electric (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'GK620 Series'],
+                            ['Công suất định mức', '75kW'],
+                            ['Điện áp nguồn cấp', 'Theo thông số tiêu chuẩn của mã thiết bị'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'GK620-4T55G-75LB - Biến tần đa năng Gtake GK620-4T55G/75LB công suất 55/75kW'],
+                            ['Hãng sản xuất', 'Gtake Electric (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'GK620 Series'],
+                            ['Công suất định mức', '75kW'],
+                            ['Điện áp nguồn cấp', 'Theo thông số tiêu chuẩn của mã thiết bị'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'GK620-4T630G - Biến tần đa năng Gtake GK620-4T630G công suất 630kW'],
+                            ['Hãng sản xuất', 'Gtake Electric (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'GK620 Series'],
+                            ['Công suất định mức', '630kW'],
+                            ['Điện áp nguồn cấp', 'Theo thông số tiêu chuẩn của mã thiết bị'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'GK620-4T7.5G-11LB - Biến tần đa năng Gtake GK620-4T7.5G/11LB   công suất 7.5/11kW'],
+                            ['Hãng sản xuất', 'Gtake Electric (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'GK620 Series'],
+                            ['Công suất định mức', '11kW'],
+                            ['Điện áp nguồn cấp', 'Theo thông số tiêu chuẩn của mã thiết bị'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'GK620-4T75G-90L - Biến tần đa năng Gtake GK620-4T75G/90L công suất 75/90kW'],
+                            ['Hãng sản xuất', 'Gtake Electric (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'GK620 Series'],
+                            ['Công suất định mức', '90kW'],
+                            ['Điện áp nguồn cấp', 'Theo thông số tiêu chuẩn của mã thiết bị'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'GK620-4T90G-110L - Biến tần đa năng Gtake GK620-4T90G/110L công suất 90/110kW'],
+                            ['Hãng sản xuất', 'Gtake Electric (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'GK620 Series'],
+                            ['Công suất định mức', '110kW'],
+                            ['Điện áp nguồn cấp', 'Theo thông số tiêu chuẩn của mã thiết bị'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ]
+                    ]
+                },
+                // --- BienTan - Hitachi - CsH100 Series ---
+                'BIENTAN_HITACHI_CsH100 Series': {
+                    images: [
+                        'Picture/BienTan/Hitachi/CsH100 Series/CsH100-004SF.jpg',
+                        'Picture/BienTan/Hitachi/CsH100 Series/CsH100-007HF.jpg',
+                        'Picture/BienTan/Hitachi/CsH100 Series/CsH100-007SF.jpg',
+                        'Picture/BienTan/Hitachi/CsH100 Series/CsH100-015HF.jpg',
+                        'Picture/BienTan/Hitachi/CsH100 Series/CsH100-015SF.jpg',
+                        'Picture/BienTan/Hitachi/CsH100 Series/CsH100-022HF.jpg',
+                        'Picture/BienTan/Hitachi/CsH100 Series/CsH100-022SF.jpg',
+                        'Picture/BienTan/Hitachi/CsH100 Series/CsH100-040HF.jpg',
+                        'Picture/BienTan/Hitachi/CsH100 Series/CsH100-040SF.jpg',
+                        'Picture/BienTan/Hitachi/CsH100 Series/CsH100-055HF.jpg',
+                        'Picture/BienTan/Hitachi/CsH100 Series/CsH100-075HF.jpg',
+                        'Picture/BienTan/Hitachi/CsH100 Series/CsH100-110HF.jpg',
+                        'Picture/BienTan/Hitachi/CsH100 Series/CsH100-110HFS.jpg',
+                        'Picture/BienTan/Hitachi/CsH100 Series/CsH100-150HF.jpg',
+                        'Picture/BienTan/Hitachi/CsH100 Series/CsH100-150HFS.jpg',
+                        'Picture/BienTan/Hitachi/CsH100 Series/CsH100-185HF.jpg',
+                        'Picture/BienTan/Hitachi/CsH100 Series/CsH100-185HFS.jpg',
+                        'Picture/BienTan/Hitachi/CsH100 Series/CsH100-220HF.jpg',
+                        'Picture/BienTan/Hitachi/CsH100 Series/CsH100-220HFS.jpg'
+                    ],
+                    specs: [
+                        [
+                            ['Mã sản phẩm', 'CsH100-004SF - Biến tần Hitachi CsH100-004SF 0.4kW vào 1 Pha 220VAC ra 3 Pha 220VAC'],
+                            ['Hãng sản xuất', 'Hitachi Industrial Equipment Systems (Nhật Bản)'],
+                            ['Dòng sản phẩm (Series)', 'CsH100 Series'],
+                            ['Công suất định mức', '0.4kW'],
+                            ['Điện áp nguồn cấp', '220VAC'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'CsH100-007HF - Biến tần Hitachi CsH100-007HF 0.75kW 3 Pha 400VAC'],
+                            ['Hãng sản xuất', 'Hitachi Industrial Equipment Systems (Nhật Bản)'],
+                            ['Dòng sản phẩm (Series)', 'CsH100 Series'],
+                            ['Công suất định mức', '0.75kW'],
+                            ['Điện áp nguồn cấp', '400VAC'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'CsH100-007SF - Biến tần Hitachi CsH100-007SF 0.75kW vào 1 Pha 220VAC ra 3 Pha 220VAC'],
+                            ['Hãng sản xuất', 'Hitachi Industrial Equipment Systems (Nhật Bản)'],
+                            ['Dòng sản phẩm (Series)', 'CsH100 Series'],
+                            ['Công suất định mức', '0.75kW'],
+                            ['Điện áp nguồn cấp', '220VAC'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'CsH100-015HF - Biến tần Hitachi CsH100-015HF 1.5kW 3 Pha 400VAC'],
+                            ['Hãng sản xuất', 'Hitachi Industrial Equipment Systems (Nhật Bản)'],
+                            ['Dòng sản phẩm (Series)', 'CsH100 Series'],
+                            ['Công suất định mức', '1.5kW'],
+                            ['Điện áp nguồn cấp', '400VAC'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'CsH100-015SF - Biến tần Hitachi CsH100-015SF 1.5kW vào 1 Pha 220VAC ra 3 Pha 220VAC'],
+                            ['Hãng sản xuất', 'Hitachi Industrial Equipment Systems (Nhật Bản)'],
+                            ['Dòng sản phẩm (Series)', 'CsH100 Series'],
+                            ['Công suất định mức', '1.5kW'],
+                            ['Điện áp nguồn cấp', '220VAC'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'CsH100-022HF - Biến tần Hitachi CsH100-022HF 2.2kW 3 Pha 400VAC'],
+                            ['Hãng sản xuất', 'Hitachi Industrial Equipment Systems (Nhật Bản)'],
+                            ['Dòng sản phẩm (Series)', 'CsH100 Series'],
+                            ['Công suất định mức', '2.2kW'],
+                            ['Điện áp nguồn cấp', '400VAC'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'CsH100-022SF - Biến tần Hitachi CsH100-022SF 2.2kW vào 1 Pha 220VAC ra 3 Pha 220VAC'],
+                            ['Hãng sản xuất', 'Hitachi Industrial Equipment Systems (Nhật Bản)'],
+                            ['Dòng sản phẩm (Series)', 'CsH100 Series'],
+                            ['Công suất định mức', '2.2kW'],
+                            ['Điện áp nguồn cấp', '220VAC'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'CsH100-040HF - Biến tần Hitachi CsH100-040HF 4.0kW 3 Pha 400VAC'],
+                            ['Hãng sản xuất', 'Hitachi Industrial Equipment Systems (Nhật Bản)'],
+                            ['Dòng sản phẩm (Series)', 'CsH100 Series'],
+                            ['Công suất định mức', '4.0kW'],
+                            ['Điện áp nguồn cấp', '400VAC'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'CsH100-040SF - Biến tần Hitachi CsH100-040SF 4.0kW vào 1 Pha 220VAC ra 3 Pha 220VAC'],
+                            ['Hãng sản xuất', 'Hitachi Industrial Equipment Systems (Nhật Bản)'],
+                            ['Dòng sản phẩm (Series)', 'CsH100 Series'],
+                            ['Công suất định mức', '4.0kW'],
+                            ['Điện áp nguồn cấp', '220VAC'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'CsH100-055HF - Biến tần Hitachi CsH100-055HF 5.5kW 3 Pha 400VAC'],
+                            ['Hãng sản xuất', 'Hitachi Industrial Equipment Systems (Nhật Bản)'],
+                            ['Dòng sản phẩm (Series)', 'CsH100 Series'],
+                            ['Công suất định mức', '5.5kW'],
+                            ['Điện áp nguồn cấp', '400VAC'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'CsH100-075HF - Biến tần Hitachi CsH100-075HF 7.5kW 3 Pha 400VAC'],
+                            ['Hãng sản xuất', 'Hitachi Industrial Equipment Systems (Nhật Bản)'],
+                            ['Dòng sản phẩm (Series)', 'CsH100 Series'],
+                            ['Công suất định mức', '7.5kW'],
+                            ['Điện áp nguồn cấp', '400VAC'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'CsH100-110HF - Biến tần Hitachi CsH100-110HF 11kW 3 Pha 400VAC'],
+                            ['Hãng sản xuất', 'Hitachi Industrial Equipment Systems (Nhật Bản)'],
+                            ['Dòng sản phẩm (Series)', 'CsH100 Series'],
+                            ['Công suất định mức', '11kW'],
+                            ['Điện áp nguồn cấp', '400VAC'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'CsH100-110HFS - Biến tần Hitachi CsH100-110HFS 11kW 3 Pha 400VAC'],
+                            ['Hãng sản xuất', 'Hitachi Industrial Equipment Systems (Nhật Bản)'],
+                            ['Dòng sản phẩm (Series)', 'CsH100 Series'],
+                            ['Công suất định mức', '11kW'],
+                            ['Điện áp nguồn cấp', '400VAC'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'CsH100-150HF - Biến tần Hitachi CsH100-150HF 15kW 3 Pha 400VAC'],
+                            ['Hãng sản xuất', 'Hitachi Industrial Equipment Systems (Nhật Bản)'],
+                            ['Dòng sản phẩm (Series)', 'CsH100 Series'],
+                            ['Công suất định mức', '15kW'],
+                            ['Điện áp nguồn cấp', '400VAC'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'CsH100-150HFS - Biến tần Hitachi CsH100-150HFS 15kW 3 Pha 400VAC'],
+                            ['Hãng sản xuất', 'Hitachi Industrial Equipment Systems (Nhật Bản)'],
+                            ['Dòng sản phẩm (Series)', 'CsH100 Series'],
+                            ['Công suất định mức', '15kW'],
+                            ['Điện áp nguồn cấp', '400VAC'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'CsH100-185HF - Biến tần Hitachi CsH100-185HF 18.5kW 3 Pha 400VAC'],
+                            ['Hãng sản xuất', 'Hitachi Industrial Equipment Systems (Nhật Bản)'],
+                            ['Dòng sản phẩm (Series)', 'CsH100 Series'],
+                            ['Công suất định mức', '18.5kW'],
+                            ['Điện áp nguồn cấp', '400VAC'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'CsH100-185HFS - Biến tần Hitachi CsH100-185HFS 18.5kW 3 Pha 400VAC'],
+                            ['Hãng sản xuất', 'Hitachi Industrial Equipment Systems (Nhật Bản)'],
+                            ['Dòng sản phẩm (Series)', 'CsH100 Series'],
+                            ['Công suất định mức', '18.5kW'],
+                            ['Điện áp nguồn cấp', '400VAC'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'CsH100-220HF - Biến tần Hitachi CsH100-220HF 22kW 3 Pha 400VAC'],
+                            ['Hãng sản xuất', 'Hitachi Industrial Equipment Systems (Nhật Bản)'],
+                            ['Dòng sản phẩm (Series)', 'CsH100 Series'],
+                            ['Công suất định mức', '22kW'],
+                            ['Điện áp nguồn cấp', '400VAC'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'CsH100-220HFS - Biến tần Hitachi CsH100-220HFS 22kW 3 Pha 400VAC'],
+                            ['Hãng sản xuất', 'Hitachi Industrial Equipment Systems (Nhật Bản)'],
+                            ['Dòng sản phẩm (Series)', 'CsH100 Series'],
+                            ['Công suất định mức', '22kW'],
+                            ['Điện áp nguồn cấp', '400VAC'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ]
+                    ]
+                },
+                // --- BienTan - Hitachi - Hitachi Inverter Series ---
+                'BIENTAN_HITACHI_Hitachi Inverter Series': {
+                    images: [
+                        'Picture/BienTan/Hitachi/Hitachi Inverter Series/C1N-004HFC2.jpg',
+                        'Picture/BienTan/Hitachi/Hitachi Inverter Series/C1N-007HFC2.jpg',
+                        'Picture/BienTan/Hitachi/Hitachi Inverter Series/C1N-015HFC2.jpg',
+                        'Picture/BienTan/Hitachi/Hitachi Inverter Series/C1N-022HFC2.jpg',
+                        'Picture/BienTan/Hitachi/Hitachi Inverter Series/C1N-040HFC2.jpg',
+                        'Picture/BienTan/Hitachi/Hitachi Inverter Series/C1N-055HFC2.jpg',
+                        'Picture/BienTan/Hitachi/Hitachi Inverter Series/C1N-075HFC2.jpg',
+                        'Picture/BienTan/Hitachi/Hitachi Inverter Series/C1N-110HFC2.jpg',
+                        'Picture/BienTan/Hitachi/Hitachi Inverter Series/C1N-150HFC2.jpg',
+                        'Picture/BienTan/Hitachi/Hitachi Inverter Series/PsH100-0610HFC.jpg',
+                        'Picture/BienTan/Hitachi/Hitachi Inverter Series/PsH100-0750HFC.jpg',
+                        'Picture/BienTan/Hitachi/Hitachi Inverter Series/PsH100-0910HFC.jpg',
+                        'Picture/BienTan/Hitachi/Hitachi Inverter Series/PsH100-1120HFC.jpg',
+                        'Picture/BienTan/Hitachi/Hitachi Inverter Series/PsH100-1500HFC.jpg',
+                        'Picture/BienTan/Hitachi/Hitachi Inverter Series/PsH100-1800HFC.jpg',
+                        'Picture/BienTan/Hitachi/Hitachi Inverter Series/PsH100-2170HFC.jpg'
+                    ],
+                    specs: [
+                        [
+                            ['Mã sản phẩm', 'C1N-004HFC2 - Biến tần 0.4kW Hitachi C1N-004HFC2| Biến tần cho bơm, quạt, băng tải'],
+                            ['Hãng sản xuất', 'Hitachi Industrial Equipment Systems (Nhật Bản)'],
+                            ['Dòng sản phẩm (Series)', 'Hitachi Inverter Series'],
+                            ['Công suất định mức', '0.4kW'],
+                            ['Điện áp nguồn cấp', 'Theo thông số tiêu chuẩn của mã thiết bị'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'C1N-007HFC2 - Biến tần 0.75KW Hitachi C1N-007HFC2| Biến tần cho bơm, quạt, băng tải'],
+                            ['Hãng sản xuất', 'Hitachi Industrial Equipment Systems (Nhật Bản)'],
+                            ['Dòng sản phẩm (Series)', 'Hitachi Inverter Series'],
+                            ['Công suất định mức', '0.75KW'],
+                            ['Điện áp nguồn cấp', 'Theo thông số tiêu chuẩn của mã thiết bị'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'C1N-015HFC2 - Biến tần 1.5kW Hitachi C1N-015HFC2| Biến tần cho bơm, quạt, băng tải'],
+                            ['Hãng sản xuất', 'Hitachi Industrial Equipment Systems (Nhật Bản)'],
+                            ['Dòng sản phẩm (Series)', 'Hitachi Inverter Series'],
+                            ['Công suất định mức', '1.5kW'],
+                            ['Điện áp nguồn cấp', 'Theo thông số tiêu chuẩn của mã thiết bị'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'C1N-022HFC2 - Biến tần 2.2kW Hitachi C1N-022HFC2| Biến tần cho bơm, quạt, băng tải'],
+                            ['Hãng sản xuất', 'Hitachi Industrial Equipment Systems (Nhật Bản)'],
+                            ['Dòng sản phẩm (Series)', 'Hitachi Inverter Series'],
+                            ['Công suất định mức', '2.2kW'],
+                            ['Điện áp nguồn cấp', 'Theo thông số tiêu chuẩn của mã thiết bị'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'C1N-040HFC2 - Biến tần 4.0kW Hitachi C1N-040HFC2 | Biến tần cho bơm, quạt, băng tải'],
+                            ['Hãng sản xuất', 'Hitachi Industrial Equipment Systems (Nhật Bản)'],
+                            ['Dòng sản phẩm (Series)', 'Hitachi Inverter Series'],
+                            ['Công suất định mức', '4.0kW'],
+                            ['Điện áp nguồn cấp', 'Theo thông số tiêu chuẩn của mã thiết bị'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'C1N-055HFC2 - Biến tần 5.5kW Hitachi C1N-055HFC2| Biến tần cho bơm, quạt, băng tải'],
+                            ['Hãng sản xuất', 'Hitachi Industrial Equipment Systems (Nhật Bản)'],
+                            ['Dòng sản phẩm (Series)', 'Hitachi Inverter Series'],
+                            ['Công suất định mức', '5.5kW'],
+                            ['Điện áp nguồn cấp', 'Theo thông số tiêu chuẩn của mã thiết bị'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'C1N-075HFC2 - Biến tần 7.5KW Hitachi C1N-075HFC2| Biến tần cho bơm, quạt, băng tải'],
+                            ['Hãng sản xuất', 'Hitachi Industrial Equipment Systems (Nhật Bản)'],
+                            ['Dòng sản phẩm (Series)', 'Hitachi Inverter Series'],
+                            ['Công suất định mức', '7.5KW'],
+                            ['Điện áp nguồn cấp', 'Theo thông số tiêu chuẩn của mã thiết bị'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'C1N-110HFC2 - Biến tần 11kW Hitachi C1N-110HFC2| Biến tần cho bơm, quạt, băng tải'],
+                            ['Hãng sản xuất', 'Hitachi Industrial Equipment Systems (Nhật Bản)'],
+                            ['Dòng sản phẩm (Series)', 'Hitachi Inverter Series'],
+                            ['Công suất định mức', '11kW'],
+                            ['Điện áp nguồn cấp', 'Theo thông số tiêu chuẩn của mã thiết bị'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'C1N-150HFC2 - Biến tần 15kW Hitachi C1N-150HFC2 - Giải pháp cho bơm, quạt, băng tải'],
+                            ['Hãng sản xuất', 'Hitachi Industrial Equipment Systems (Nhật Bản)'],
+                            ['Dòng sản phẩm (Series)', 'Hitachi Inverter Series'],
+                            ['Công suất định mức', '15kW'],
+                            ['Điện áp nguồn cấp', 'Theo thông số tiêu chuẩn của mã thiết bị'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'PsH100-0610HFC - Biến tần PsH100-0610HFC Hitachi dùng cho tải nặng'],
+                            ['Hãng sản xuất', 'Hitachi Industrial Equipment Systems (Nhật Bản)'],
+                            ['Dòng sản phẩm (Series)', 'Hitachi Inverter Series'],
+                            ['Công suất định mức', 'Theo công suất định mức dòng Hitachi Inverter Series'],
+                            ['Điện áp nguồn cấp', 'Theo thông số tiêu chuẩn của mã thiết bị'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'PsH100-0750HFC - Biến tần PsH100-0750HFC Hitachi dùng cho tải nặng'],
+                            ['Hãng sản xuất', 'Hitachi Industrial Equipment Systems (Nhật Bản)'],
+                            ['Dòng sản phẩm (Series)', 'Hitachi Inverter Series'],
+                            ['Công suất định mức', 'Theo công suất định mức dòng Hitachi Inverter Series'],
+                            ['Điện áp nguồn cấp', 'Theo thông số tiêu chuẩn của mã thiết bị'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'PsH100-0910HFC - Biến tần PsH100-0910HFC Hitachi dùng cho tải nặng'],
+                            ['Hãng sản xuất', 'Hitachi Industrial Equipment Systems (Nhật Bản)'],
+                            ['Dòng sản phẩm (Series)', 'Hitachi Inverter Series'],
+                            ['Công suất định mức', 'Theo công suất định mức dòng Hitachi Inverter Series'],
+                            ['Điện áp nguồn cấp', 'Theo thông số tiêu chuẩn của mã thiết bị'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'PsH100-1120HFC - Biến tần PsH100-1120HFC Hitachi dùng cho tải nặng'],
+                            ['Hãng sản xuất', 'Hitachi Industrial Equipment Systems (Nhật Bản)'],
+                            ['Dòng sản phẩm (Series)', 'Hitachi Inverter Series'],
+                            ['Công suất định mức', 'Theo công suất định mức dòng Hitachi Inverter Series'],
+                            ['Điện áp nguồn cấp', 'Theo thông số tiêu chuẩn của mã thiết bị'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'PsH100-1500HFC - Biến tần PsH100-1500HFC Hitachi dùng cho tải nặng'],
+                            ['Hãng sản xuất', 'Hitachi Industrial Equipment Systems (Nhật Bản)'],
+                            ['Dòng sản phẩm (Series)', 'Hitachi Inverter Series'],
+                            ['Công suất định mức', 'Theo công suất định mức dòng Hitachi Inverter Series'],
+                            ['Điện áp nguồn cấp', 'Theo thông số tiêu chuẩn của mã thiết bị'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'PsH100-1800HFC - Biến tần PsH100-1800HFC Hitachi dùng cho tải nặng'],
+                            ['Hãng sản xuất', 'Hitachi Industrial Equipment Systems (Nhật Bản)'],
+                            ['Dòng sản phẩm (Series)', 'Hitachi Inverter Series'],
+                            ['Công suất định mức', 'Theo công suất định mức dòng Hitachi Inverter Series'],
+                            ['Điện áp nguồn cấp', 'Theo thông số tiêu chuẩn của mã thiết bị'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'PsH100-2170HFC - Biến tần PsH100-2170HFC Hitachi dùng cho tải nặng'],
+                            ['Hãng sản xuất', 'Hitachi Industrial Equipment Systems (Nhật Bản)'],
+                            ['Dòng sản phẩm (Series)', 'Hitachi Inverter Series'],
+                            ['Công suất định mức', 'Theo công suất định mức dòng Hitachi Inverter Series'],
+                            ['Điện áp nguồn cấp', 'Theo thông số tiêu chuẩn của mã thiết bị'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ]
+                    ]
+                },
+                // --- BienTan - Hyosung - FM5 Series ---
+                'BIENTAN_HYOSUNG_FM5 Series': {
+                    images: [
+                        'Picture/BienTan/Hyosung/FM5 Series/FM5-055LF-032A.jpg',
+                        'Picture/BienTan/Hyosung/FM5 Series/FM5-075HF-023A.jpg',
+                        'Picture/BienTan/Hyosung/FM5 Series/FM5-075LF-045A.jpg',
+                        'Picture/BienTan/Hyosung/FM5 Series/FM5-1100HF-260A.jpg',
+                        'Picture/BienTan/Hyosung/FM5 Series/FM5-110HF-032A.jpg',
+                        'Picture/BienTan/Hyosung/FM5 Series/FM5-110LF-064A.jpg',
+                        'Picture/BienTan/Hyosung/FM5 Series/FM5-1320HF-296A.jpg',
+                        'Picture/BienTan/Hyosung/FM5 Series/FM5-150HF-038A.jpg',
+                        'Picture/BienTan/Hyosung/FM5 Series/FM5-150LF-076A.jpg',
+                        'Picture/BienTan/Hyosung/FM5 Series/FM5-1600HF-325A.jpg',
+                        'Picture/BienTan/Hyosung/FM5 Series/FM5-185HF-045A.jpg',
+                        'Picture/BienTan/Hyosung/FM5 Series/FM5-185LF-090A.jpg',
+                        'Picture/BienTan/Hyosung/FM5 Series/FM5-220HF-058A.jpg',
+                        'Picture/BienTan/Hyosung/FM5 Series/FM5-220LF-114A.jpg',
+                        'Picture/BienTan/Hyosung/FM5 Series/FM5-300HF-075A.jpg',
+                        'Picture/BienTan/Hyosung/FM5 Series/FM5-300LF-140A.jpg',
+                        'Picture/BienTan/Hyosung/FM5 Series/FM5-370HF-090A.jpg',
+                        'Picture/BienTan/Hyosung/FM5 Series/FM5-370LF-170A.jpg',
+                        'Picture/BienTan/Hyosung/FM5 Series/FM5-450HF-110A.jpg',
+                        'Picture/BienTan/Hyosung/FM5 Series/FM5-450LF-205A.jpg',
+                        'Picture/BienTan/Hyosung/FM5 Series/FM5-550HF-149A.jpg',
+                        'Picture/BienTan/Hyosung/FM5 Series/FM5-550LF-261A.jpg',
+                        'Picture/BienTan/Hyosung/FM5 Series/FM5-750HF-176A.jpg',
+                        'Picture/BienTan/Hyosung/FM5 Series/FM5-750LF-310A.jpg',
+                        'Picture/BienTan/Hyosung/FM5 Series/FM5-900HF-217A.jpg'
+                    ],
+                    specs: [
+                        [
+                            ['Mã sản phẩm', 'FM5-055LF-032A - Biến tần Hyosung FM5-055LF-032A 5.5kW 3 Pha 220V'],
+                            ['Hãng sản xuất', 'Hyosung Heavy Industries (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'FM5 Series'],
+                            ['Công suất định mức', '5.5kW'],
+                            ['Điện áp nguồn cấp', '220V'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'FM5-075HF-023A - Biến tần Hyosung FM5-075HF-023A  3 Pha 440V'],
+                            ['Hãng sản xuất', 'Hyosung Heavy Industries (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'FM5 Series'],
+                            ['Công suất định mức', 'Theo công suất định mức dòng FM5 Series'],
+                            ['Điện áp nguồn cấp', '440V'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'FM5-075LF-045A - Biến tần Hyosung FM5-075LF-045A 7.5kW 3 Pha 220V'],
+                            ['Hãng sản xuất', 'Hyosung Heavy Industries (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'FM5 Series'],
+                            ['Công suất định mức', '7.5kW'],
+                            ['Điện áp nguồn cấp', '220V'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'FM5-1100HF-260A - Biến tần Hyosung FM5-1100HF-260A'],
+                            ['Hãng sản xuất', 'Hyosung Heavy Industries (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'FM5 Series'],
+                            ['Công suất định mức', 'Theo công suất định mức dòng FM5 Series'],
+                            ['Điện áp nguồn cấp', 'Theo thông số tiêu chuẩn của mã thiết bị'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'FM5-110HF-032A - Biến tần Hyosung FM5-110HF-032A  3 Pha 440V'],
+                            ['Hãng sản xuất', 'Hyosung Heavy Industries (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'FM5 Series'],
+                            ['Công suất định mức', 'Theo công suất định mức dòng FM5 Series'],
+                            ['Điện áp nguồn cấp', '440V'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'FM5-110LF-064A - Biến tần Hyosung FM5-110LF-064A 11kW 3 Pha 220V'],
+                            ['Hãng sản xuất', 'Hyosung Heavy Industries (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'FM5 Series'],
+                            ['Công suất định mức', '11kW'],
+                            ['Điện áp nguồn cấp', '220V'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'FM5-1320HF-296A - Biến tần Hyosung FM5-1320HF-296A'],
+                            ['Hãng sản xuất', 'Hyosung Heavy Industries (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'FM5 Series'],
+                            ['Công suất định mức', 'Theo công suất định mức dòng FM5 Series'],
+                            ['Điện áp nguồn cấp', 'Theo thông số tiêu chuẩn của mã thiết bị'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'FM5-150HF-038A - Biến tần Hyosung FM5-150HF-038A  3 Pha 440V'],
+                            ['Hãng sản xuất', 'Hyosung Heavy Industries (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'FM5 Series'],
+                            ['Công suất định mức', 'Theo công suất định mức dòng FM5 Series'],
+                            ['Điện áp nguồn cấp', '440V'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'FM5-150LF-076A - Biến tần Hyosung FM5-150LF-076A 15kW 3 Pha 220V'],
+                            ['Hãng sản xuất', 'Hyosung Heavy Industries (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'FM5 Series'],
+                            ['Công suất định mức', '15kW'],
+                            ['Điện áp nguồn cấp', '220V'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'FM5-1600HF-325A - Biến tần Hyosung FM5-1600HF-325A'],
+                            ['Hãng sản xuất', 'Hyosung Heavy Industries (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'FM5 Series'],
+                            ['Công suất định mức', 'Theo công suất định mức dòng FM5 Series'],
+                            ['Điện áp nguồn cấp', 'Theo thông số tiêu chuẩn của mã thiết bị'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'FM5-185HF-045A - Biến tần Hyosung FM5-185HF-045A  3 Pha 440V'],
+                            ['Hãng sản xuất', 'Hyosung Heavy Industries (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'FM5 Series'],
+                            ['Công suất định mức', 'Theo công suất định mức dòng FM5 Series'],
+                            ['Điện áp nguồn cấp', '440V'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'FM5-185LF-090A - Biến tần Hyosung FM5-185LF-090A 18.5kW 3 Pha 220V'],
+                            ['Hãng sản xuất', 'Hyosung Heavy Industries (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'FM5 Series'],
+                            ['Công suất định mức', '18.5kW'],
+                            ['Điện áp nguồn cấp', '220V'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'FM5-220HF-058A - Biến tần Hyosung FM5-220HF-058A  3 Pha 440V'],
+                            ['Hãng sản xuất', 'Hyosung Heavy Industries (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'FM5 Series'],
+                            ['Công suất định mức', 'Theo công suất định mức dòng FM5 Series'],
+                            ['Điện áp nguồn cấp', '440V'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'FM5-220LF-114A - Biến tần Hyosung FM5-220LF-114A 22kW 3 Pha 220V'],
+                            ['Hãng sản xuất', 'Hyosung Heavy Industries (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'FM5 Series'],
+                            ['Công suất định mức', '22kW'],
+                            ['Điện áp nguồn cấp', '220V'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'FM5-300HF-075A - Biến tần Hyosung FM5-300HF-075A  3 Pha 440V'],
+                            ['Hãng sản xuất', 'Hyosung Heavy Industries (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'FM5 Series'],
+                            ['Công suất định mức', 'Theo công suất định mức dòng FM5 Series'],
+                            ['Điện áp nguồn cấp', '440V'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'FM5-300LF-140A - Biến tần Hyosung FM5-300LF-140A 30kW 3 Pha 220V'],
+                            ['Hãng sản xuất', 'Hyosung Heavy Industries (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'FM5 Series'],
+                            ['Công suất định mức', '30kW'],
+                            ['Điện áp nguồn cấp', '220V'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'FM5-370HF-090A - Biến tần Hyosung FM5-370HF-090A  3 Pha 440V'],
+                            ['Hãng sản xuất', 'Hyosung Heavy Industries (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'FM5 Series'],
+                            ['Công suất định mức', 'Theo công suất định mức dòng FM5 Series'],
+                            ['Điện áp nguồn cấp', '440V'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'FM5-370LF-170A - Biến tần Hyosung FM5-370LF-170A 37kW 3 Pha 220V'],
+                            ['Hãng sản xuất', 'Hyosung Heavy Industries (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'FM5 Series'],
+                            ['Công suất định mức', '37kW'],
+                            ['Điện áp nguồn cấp', '220V'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'FM5-450HF-110A - Biến tần Hyosung FM5-450HF-110A'],
+                            ['Hãng sản xuất', 'Hyosung Heavy Industries (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'FM5 Series'],
+                            ['Công suất định mức', 'Theo công suất định mức dòng FM5 Series'],
+                            ['Điện áp nguồn cấp', 'Theo thông số tiêu chuẩn của mã thiết bị'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'FM5-450LF-205A - Biến tần Hyosung FM5-450LF-205A 45kW 3 Pha 220V'],
+                            ['Hãng sản xuất', 'Hyosung Heavy Industries (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'FM5 Series'],
+                            ['Công suất định mức', '45kW'],
+                            ['Điện áp nguồn cấp', '220V'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'FM5-550HF-149A - Biến tần Hyosung FM5-550HF-149A'],
+                            ['Hãng sản xuất', 'Hyosung Heavy Industries (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'FM5 Series'],
+                            ['Công suất định mức', 'Theo công suất định mức dòng FM5 Series'],
+                            ['Điện áp nguồn cấp', 'Theo thông số tiêu chuẩn của mã thiết bị'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'FM5-550LF-261A - Biến tần Hyosung FM5-550LF-261A 55kW 3 Pha 220V'],
+                            ['Hãng sản xuất', 'Hyosung Heavy Industries (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'FM5 Series'],
+                            ['Công suất định mức', '55kW'],
+                            ['Điện áp nguồn cấp', '220V'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'FM5-750HF-176A - Biến tần Hyosung FM5-750HF-176A'],
+                            ['Hãng sản xuất', 'Hyosung Heavy Industries (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'FM5 Series'],
+                            ['Công suất định mức', 'Theo công suất định mức dòng FM5 Series'],
+                            ['Điện áp nguồn cấp', 'Theo thông số tiêu chuẩn của mã thiết bị'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'FM5-750LF-310A - Inverter Hyosung FM5-750LF-310A 75kW 3 Pha 220V'],
+                            ['Hãng sản xuất', 'Hyosung Heavy Industries (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'FM5 Series'],
+                            ['Công suất định mức', '75kW'],
+                            ['Điện áp nguồn cấp', '220V'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'FM5-900HF-217A - Biến tần Hyosung FM5-900HF-217A'],
+                            ['Hãng sản xuất', 'Hyosung Heavy Industries (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'FM5 Series'],
+                            ['Công suất định mức', 'Theo công suất định mức dòng FM5 Series'],
+                            ['Điện áp nguồn cấp', 'Theo thông số tiêu chuẩn của mã thiết bị'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ]
+                    ]
+                },
+                // --- BienTan - Vicruns - VD60 Series ---
+                'BIENTAN_VICRUNS_VD60 Series': {
+                    images: [
+                        'Picture/BienTan/Vicruns/VD60 Series/VD60-4T-110G-132P.jpg',
+                        'Picture/BienTan/Vicruns/VD60 Series/VD60-4T-11GB-15PB.jpg',
+                        'Picture/BienTan/Vicruns/VD60 Series/VD60-4T-132G-160P.jpg',
+                        'Picture/BienTan/Vicruns/VD60 Series/VD60-4T-15GB-18.5PB.jpg',
+                        'Picture/BienTan/Vicruns/VD60 Series/VD60-4T-160G-185P.jpg',
+                        'Picture/BienTan/Vicruns/VD60 Series/VD60-4T-18.5GB-22PB.jpg',
+                        'Picture/BienTan/Vicruns/VD60 Series/VD60-4T-185G-200P.jpg',
+                        'Picture/BienTan/Vicruns/VD60 Series/VD60-4T-2.2GB-3.7PB.jpg',
+                        'Picture/BienTan/Vicruns/VD60 Series/VD60-4T-200G-220P.jpg',
+                        'Picture/BienTan/Vicruns/VD60 Series/VD60-4T-220G-250P.jpg',
+                        'Picture/BienTan/Vicruns/VD60 Series/VD60-4T-22GB-30PB.jpg',
+                        'Picture/BienTan/Vicruns/VD60 Series/VD60-4T-250G-280P.jpg',
+                        'Picture/BienTan/Vicruns/VD60 Series/VD60-4T-280G-315P.jpg',
+                        'Picture/BienTan/Vicruns/VD60 Series/VD60-4T-3.7GB-5.5PB.jpg',
+                        'Picture/BienTan/Vicruns/VD60 Series/VD60-4T-30G-37P.jpg',
+                        'Picture/BienTan/Vicruns/VD60 Series/VD60-4T-315G-355P.jpg',
+                        'Picture/BienTan/Vicruns/VD60 Series/VD60-4T-355G-400P.jpg',
+                        'Picture/BienTan/Vicruns/VD60 Series/VD60-4T-37G-45P.jpg',
+                        'Picture/BienTan/Vicruns/VD60 Series/VD60-4T-400G-450P.jpg',
+                        'Picture/BienTan/Vicruns/VD60 Series/VD60-4T-45G-55P.jpg',
+                        'Picture/BienTan/Vicruns/VD60 Series/VD60-4T-5.5GB-7.5PB.jpg',
+                        'Picture/BienTan/Vicruns/VD60 Series/VD60-4T-55G-75P.jpg',
+                        'Picture/BienTan/Vicruns/VD60 Series/VD60-4T-7.5GB-11PB.jpg',
+                        'Picture/BienTan/Vicruns/VD60 Series/VD60-4T-75G-90P.jpg',
+                        'Picture/BienTan/Vicruns/VD60 Series/VD60-4T-90G-110P.jpg'
+                    ],
+                    specs: [
+                        [
+                            ['Mã sản phẩm', 'VD60-4T-110G-132P - Biến tần 3 Pha 380V Vicruns - VD60-4T-110G/132P'],
+                            ['Hãng sản xuất', 'Vicruns Technology (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'VD60 Series'],
+                            ['Công suất định mức', 'Theo công suất định mức dòng VD60 Series'],
+                            ['Điện áp nguồn cấp', '380V'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'VD60-4T-11GB-15PB - Biến tần 3 Pha 380V Vicruns - VD60-4T-11GB/15PB'],
+                            ['Hãng sản xuất', 'Vicruns Technology (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'VD60 Series'],
+                            ['Công suất định mức', 'Theo công suất định mức dòng VD60 Series'],
+                            ['Điện áp nguồn cấp', '380V'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'VD60-4T-132G-160P - Biến tần 3 Pha 380V Vicruns - VD60-4T-132G/160P'],
+                            ['Hãng sản xuất', 'Vicruns Technology (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'VD60 Series'],
+                            ['Công suất định mức', 'Theo công suất định mức dòng VD60 Series'],
+                            ['Điện áp nguồn cấp', '380V'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'VD60-4T-15GB-18.5PB - Biến tần 3 Pha 380V Vicruns - VD60-4T-15GB/18.5PB'],
+                            ['Hãng sản xuất', 'Vicruns Technology (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'VD60 Series'],
+                            ['Công suất định mức', 'Theo công suất định mức dòng VD60 Series'],
+                            ['Điện áp nguồn cấp', '380V'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'VD60-4T-160G-185P - Biến tần 3 Pha 380V Vicruns - VD60-4T-160G/185P'],
+                            ['Hãng sản xuất', 'Vicruns Technology (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'VD60 Series'],
+                            ['Công suất định mức', 'Theo công suất định mức dòng VD60 Series'],
+                            ['Điện áp nguồn cấp', '380V'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'VD60-4T-18.5GB-22PB - Biến tần 3 Pha 380V Vicruns - VD60-4T-18.5GB/22PB'],
+                            ['Hãng sản xuất', 'Vicruns Technology (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'VD60 Series'],
+                            ['Công suất định mức', 'Theo công suất định mức dòng VD60 Series'],
+                            ['Điện áp nguồn cấp', '380V'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'VD60-4T-185G-200P - Biến tần 3 Pha 380V Vicruns - VD60-4T-185G/200P'],
+                            ['Hãng sản xuất', 'Vicruns Technology (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'VD60 Series'],
+                            ['Công suất định mức', 'Theo công suất định mức dòng VD60 Series'],
+                            ['Điện áp nguồn cấp', '380V'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'VD60-4T-2.2GB-3.7PB - Biến tần 3 Pha 380V Vicruns - VD60-4T-2.2GB/3.7PB'],
+                            ['Hãng sản xuất', 'Vicruns Technology (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'VD60 Series'],
+                            ['Công suất định mức', 'Theo công suất định mức dòng VD60 Series'],
+                            ['Điện áp nguồn cấp', '380V'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'VD60-4T-200G-220P - Biến tần 3 Pha 380V Vicruns - VD60-4T-200G/220P'],
+                            ['Hãng sản xuất', 'Vicruns Technology (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'VD60 Series'],
+                            ['Công suất định mức', 'Theo công suất định mức dòng VD60 Series'],
+                            ['Điện áp nguồn cấp', '380V'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'VD60-4T-220G-250P - Biến tần 3 Pha 380V Vicruns - VD60-4T-220G/250P'],
+                            ['Hãng sản xuất', 'Vicruns Technology (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'VD60 Series'],
+                            ['Công suất định mức', 'Theo công suất định mức dòng VD60 Series'],
+                            ['Điện áp nguồn cấp', '380V'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'VD60-4T-22GB-30PB - Biến tần 3 Pha 380V Vicruns - VD60-4T-22GB/30PB'],
+                            ['Hãng sản xuất', 'Vicruns Technology (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'VD60 Series'],
+                            ['Công suất định mức', 'Theo công suất định mức dòng VD60 Series'],
+                            ['Điện áp nguồn cấp', '380V'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'VD60-4T-250G-280P - Biến tần 3 Pha 380V Vicruns - VD60-4T-250G/280P'],
+                            ['Hãng sản xuất', 'Vicruns Technology (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'VD60 Series'],
+                            ['Công suất định mức', 'Theo công suất định mức dòng VD60 Series'],
+                            ['Điện áp nguồn cấp', '380V'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'VD60-4T-280G-315P - Biến tần 3 Pha 380V Vicruns - VD60-4T-280G/315P'],
+                            ['Hãng sản xuất', 'Vicruns Technology (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'VD60 Series'],
+                            ['Công suất định mức', 'Theo công suất định mức dòng VD60 Series'],
+                            ['Điện áp nguồn cấp', '380V'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'VD60-4T-3.7GB-5.5PB - Biến tần 3 Pha 380V Vicruns - VD60-4T-3.7GB/5.5PB'],
+                            ['Hãng sản xuất', 'Vicruns Technology (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'VD60 Series'],
+                            ['Công suất định mức', 'Theo công suất định mức dòng VD60 Series'],
+                            ['Điện áp nguồn cấp', '380V'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'VD60-4T-30G-37P - Biến tần 3 Pha 380V Vicruns - VD60-4T-30G/37P'],
+                            ['Hãng sản xuất', 'Vicruns Technology (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'VD60 Series'],
+                            ['Công suất định mức', 'Theo công suất định mức dòng VD60 Series'],
+                            ['Điện áp nguồn cấp', '380V'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'VD60-4T-315G-355P - Biến tần 3 Pha 380V Vicruns - VD60-4T-315G/355P'],
+                            ['Hãng sản xuất', 'Vicruns Technology (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'VD60 Series'],
+                            ['Công suất định mức', 'Theo công suất định mức dòng VD60 Series'],
+                            ['Điện áp nguồn cấp', '380V'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'VD60-4T-355G-400P - Biến tần 3 Pha 380V Vicruns - VD60-4T-355G/400P'],
+                            ['Hãng sản xuất', 'Vicruns Technology (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'VD60 Series'],
+                            ['Công suất định mức', 'Theo công suất định mức dòng VD60 Series'],
+                            ['Điện áp nguồn cấp', '380V'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'VD60-4T-37G-45P - Biến tần 3 Pha 380V Vicruns - VD60-4T-37G/45P'],
+                            ['Hãng sản xuất', 'Vicruns Technology (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'VD60 Series'],
+                            ['Công suất định mức', 'Theo công suất định mức dòng VD60 Series'],
+                            ['Điện áp nguồn cấp', '380V'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'VD60-4T-400G-450P - Biến tần 3 Pha 380V Vicruns - VD60-4T-400G/450P'],
+                            ['Hãng sản xuất', 'Vicruns Technology (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'VD60 Series'],
+                            ['Công suất định mức', 'Theo công suất định mức dòng VD60 Series'],
+                            ['Điện áp nguồn cấp', '380V'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'VD60-4T-45G-55P - Biến tần 3 Pha 380V Vicruns - VD60-4T-45G/55P'],
+                            ['Hãng sản xuất', 'Vicruns Technology (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'VD60 Series'],
+                            ['Công suất định mức', 'Theo công suất định mức dòng VD60 Series'],
+                            ['Điện áp nguồn cấp', '380V'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'VD60-4T-5.5GB-7.5PB - Biến tần 3 Pha 380V Vicruns - VD60-4T-5.5GB/7.5PB'],
+                            ['Hãng sản xuất', 'Vicruns Technology (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'VD60 Series'],
+                            ['Công suất định mức', 'Theo công suất định mức dòng VD60 Series'],
+                            ['Điện áp nguồn cấp', '380V'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'VD60-4T-55G-75P - Biến tần 3 Pha 380V Vicruns - VD60-4T-55G/75P'],
+                            ['Hãng sản xuất', 'Vicruns Technology (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'VD60 Series'],
+                            ['Công suất định mức', 'Theo công suất định mức dòng VD60 Series'],
+                            ['Điện áp nguồn cấp', '380V'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'VD60-4T-7.5GB-11PB - Biến tần 3 Pha 380V Vicruns - VD60-4T-7.5GB/11PB'],
+                            ['Hãng sản xuất', 'Vicruns Technology (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'VD60 Series'],
+                            ['Công suất định mức', 'Theo công suất định mức dòng VD60 Series'],
+                            ['Điện áp nguồn cấp', '380V'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'VD60-4T-75G-90P - Biến tần 3 Pha 380V Vicruns - VD60-4T-75G/90P'],
+                            ['Hãng sản xuất', 'Vicruns Technology (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'VD60 Series'],
+                            ['Công suất định mức', 'Theo công suất định mức dòng VD60 Series'],
+                            ['Điện áp nguồn cấp', '380V'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'VD60-4T-90G-110P - Biến tần 3 Pha 380V Vicruns - VD60-4T-90G/110P'],
+                            ['Hãng sản xuất', 'Vicruns Technology (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'VD60 Series'],
+                            ['Công suất định mức', 'Theo công suất định mức dòng VD60 Series'],
+                            ['Điện áp nguồn cấp', '380V'],
+                            ['Chế độ điều khiển', 'V/F & Vector vòng hở, tích hợp PID, truyền thông RS-485 Modbus RTU'],
+                            ['Ứng dụng tiêu biểu', 'Điều khiển tốc độ động cơ bơm, quạt, băng tải, máy nén khí, cầu trục']
+                        ]
+                    ]
+                },
+                // --- CongTac - Autonics - Ø16 ---
+                'CONGTAC_AUTONICS_Ø16': {
+                    images: [
+                        'Picture/CongTac/Autonics/Ø16/S16SR-L1G2C5.jpg',
+                        'Picture/CongTac/Autonics/Ø16/S16SR-L1W2C5.jpg',
+                        'Picture/CongTac/Autonics/Ø16/S16SR-L3R2C5.jpg',
+                        'Picture/CongTac/Autonics/Ø16/S16SR-L4W2C12.jpg',
+                        'Picture/CongTac/Autonics/Ø16/S16SR-S3RC.jpg',
+                        'Picture/CongTac/Autonics/Ø16/S16SRS-L1BC12.jpg',
+                        'Picture/CongTac/Autonics/Ø16/S16SRS-L1WC5.jpg',
+                        'Picture/CongTac/Autonics/Ø16/S16SRS-L3R2C12.jpg',
+                        'Picture/CongTac/Autonics/Ø16/S16SRS-L3Y2C12.jpg',
+                        'Picture/CongTac/Autonics/Ø16/S16SRS-L4B2C24.jpg',
+                        'Picture/CongTac/Autonics/Ø16/S16SRS-L5B2C12.jpg',
+                        'Picture/CongTac/Autonics/Ø16/S16SRS-L6B2C5.jpg',
+                        'Picture/CongTac/Autonics/Ø16/S16SRS-L6Y2C12.jpg',
+                        'Picture/CongTac/Autonics/Ø16/S16SRS-S1W.jpg',
+                        'Picture/CongTac/Autonics/Ø16/S16SRS-S1YC.jpg',
+                        'Picture/CongTac/Autonics/Ø16/S16SRS-S2W.jpg',
+                        'Picture/CongTac/Autonics/Ø16/S16SRS-S2Y.jpg',
+                        'Picture/CongTac/Autonics/Ø16/S16SRS-S3R2C.jpg',
+                        'Picture/CongTac/Autonics/Ø16/S16SRT-L2BC12.jpg',
+                        'Picture/CongTac/Autonics/Ø16/S16SRT-L2Y2C24.jpg',
+                        'Picture/CongTac/Autonics/Ø16/S16SRT-L3RC12.jpg',
+                        'Picture/CongTac/Autonics/Ø16/S16SRT-L4W2C5.jpg',
+                        'Picture/CongTac/Autonics/Ø16/S16SRT-L5W2C12.jpg',
+                        'Picture/CongTac/Autonics/Ø16/S16SRT-L5W2C24.jpg',
+                        'Picture/CongTac/Autonics/Ø16/S16SRT-L6B2C24.jpg'
+                    ],
+                    specs: [
+                        [
+                            ['Mã sản phẩm', 'S16SR-L1G2C5 - Công tắc xoay Autonics S16SR-L1G2C5 Ø16 có lỗ lắp đặt'],
+                            ['Hãng sản xuất', 'Autonics (Hàn Quốc)'],
+                            ['Đường kính lắp đặt', 'Ø16'],
+                            ['Chủng loại thiết bị', 'Công tắc xoay chuyển mạch mặt tủ (Selector Switch)'],
+                            ['Đặc tính kỹ thuật', 'Chuyển đổi chế độ hoạt động 2 vị trí / 3 vị trí (tự giữ hoặc tự trả) linh hoạt'],
+                            ['Cấp bảo vệ & Tiêu chuẩn', 'IP65 mặt trước | Tiêu chuẩn IEC/EN 60947-5-1']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'S16SR-L1W2C5 - Công tắc xoay Autonics S16SR-L1W2C5 Ø16 có lỗ lắp đặt'],
+                            ['Hãng sản xuất', 'Autonics (Hàn Quốc)'],
+                            ['Đường kính lắp đặt', 'Ø16'],
+                            ['Chủng loại thiết bị', 'Công tắc xoay chuyển mạch mặt tủ (Selector Switch)'],
+                            ['Đặc tính kỹ thuật', 'Chuyển đổi chế độ hoạt động 2 vị trí / 3 vị trí (tự giữ hoặc tự trả) linh hoạt'],
+                            ['Cấp bảo vệ & Tiêu chuẩn', 'IP65 mặt trước | Tiêu chuẩn IEC/EN 60947-5-1']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'S16SR-L3R2C5 - Công tắc xoay Autonics S16SR-L3R2C5 Ø16 có lỗ lắp đặt'],
+                            ['Hãng sản xuất', 'Autonics (Hàn Quốc)'],
+                            ['Đường kính lắp đặt', 'Ø16'],
+                            ['Chủng loại thiết bị', 'Công tắc xoay chuyển mạch mặt tủ (Selector Switch)'],
+                            ['Đặc tính kỹ thuật', 'Chuyển đổi chế độ hoạt động 2 vị trí / 3 vị trí (tự giữ hoặc tự trả) linh hoạt'],
+                            ['Cấp bảo vệ & Tiêu chuẩn', 'IP65 mặt trước | Tiêu chuẩn IEC/EN 60947-5-1']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'S16SR-L4W2C12 - Công tắc xoay Autonics S16SR-L4W2C12 Ø16 có lỗ lắp đặt'],
+                            ['Hãng sản xuất', 'Autonics (Hàn Quốc)'],
+                            ['Đường kính lắp đặt', 'Ø16'],
+                            ['Chủng loại thiết bị', 'Công tắc xoay chuyển mạch mặt tủ (Selector Switch)'],
+                            ['Đặc tính kỹ thuật', 'Chuyển đổi chế độ hoạt động 2 vị trí / 3 vị trí (tự giữ hoặc tự trả) linh hoạt'],
+                            ['Cấp bảo vệ & Tiêu chuẩn', 'IP65 mặt trước | Tiêu chuẩn IEC/EN 60947-5-1']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'S16SR-S3RC - Công tắc xoay Autonics S16SR-S3RC Ø16 có lỗ lắp đặt'],
+                            ['Hãng sản xuất', 'Autonics (Hàn Quốc)'],
+                            ['Đường kính lắp đặt', 'Ø16'],
+                            ['Chủng loại thiết bị', 'Công tắc xoay chuyển mạch mặt tủ (Selector Switch)'],
+                            ['Đặc tính kỹ thuật', 'Chuyển đổi chế độ hoạt động 2 vị trí / 3 vị trí (tự giữ hoặc tự trả) linh hoạt'],
+                            ['Cấp bảo vệ & Tiêu chuẩn', 'IP65 mặt trước | Tiêu chuẩn IEC/EN 60947-5-1']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'S16SRS-L1BC12 - Công tắc xoay Autonics S16SRS-L1BC12 Ø16 có lỗ lắp đặt'],
+                            ['Hãng sản xuất', 'Autonics (Hàn Quốc)'],
+                            ['Đường kính lắp đặt', 'Ø16'],
+                            ['Chủng loại thiết bị', 'Công tắc xoay chuyển mạch mặt tủ (Selector Switch)'],
+                            ['Đặc tính kỹ thuật', 'Chuyển đổi chế độ hoạt động 2 vị trí / 3 vị trí (tự giữ hoặc tự trả) linh hoạt'],
+                            ['Cấp bảo vệ & Tiêu chuẩn', 'IP65 mặt trước | Tiêu chuẩn IEC/EN 60947-5-1']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'S16SRS-L1WC5 - Công tắc xoay Autonics S16SRS-L1WC5 Ø16 có lỗ lắp đặt'],
+                            ['Hãng sản xuất', 'Autonics (Hàn Quốc)'],
+                            ['Đường kính lắp đặt', 'Ø16'],
+                            ['Chủng loại thiết bị', 'Công tắc xoay chuyển mạch mặt tủ (Selector Switch)'],
+                            ['Đặc tính kỹ thuật', 'Chuyển đổi chế độ hoạt động 2 vị trí / 3 vị trí (tự giữ hoặc tự trả) linh hoạt'],
+                            ['Cấp bảo vệ & Tiêu chuẩn', 'IP65 mặt trước | Tiêu chuẩn IEC/EN 60947-5-1']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'S16SRS-L3R2C12 - Công tắc xoay Autonics S16SRS-L3R2C12 Ø16 có lỗ lắp đặt'],
+                            ['Hãng sản xuất', 'Autonics (Hàn Quốc)'],
+                            ['Đường kính lắp đặt', 'Ø16'],
+                            ['Chủng loại thiết bị', 'Công tắc xoay chuyển mạch mặt tủ (Selector Switch)'],
+                            ['Đặc tính kỹ thuật', 'Chuyển đổi chế độ hoạt động 2 vị trí / 3 vị trí (tự giữ hoặc tự trả) linh hoạt'],
+                            ['Cấp bảo vệ & Tiêu chuẩn', 'IP65 mặt trước | Tiêu chuẩn IEC/EN 60947-5-1']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'S16SRS-L3Y2C12 - Công tắc xoay Autonics S16SRS-L3Y2C12 Ø16 có lỗ lắp đặt'],
+                            ['Hãng sản xuất', 'Autonics (Hàn Quốc)'],
+                            ['Đường kính lắp đặt', 'Ø16'],
+                            ['Chủng loại thiết bị', 'Công tắc xoay chuyển mạch mặt tủ (Selector Switch)'],
+                            ['Đặc tính kỹ thuật', 'Chuyển đổi chế độ hoạt động 2 vị trí / 3 vị trí (tự giữ hoặc tự trả) linh hoạt'],
+                            ['Cấp bảo vệ & Tiêu chuẩn', 'IP65 mặt trước | Tiêu chuẩn IEC/EN 60947-5-1']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'S16SRS-L4B2C24 - Công tắc xoay Autonics S16SRS-L4B2C24 Ø16 có lỗ lắp đặt'],
+                            ['Hãng sản xuất', 'Autonics (Hàn Quốc)'],
+                            ['Đường kính lắp đặt', 'Ø16'],
+                            ['Chủng loại thiết bị', 'Công tắc xoay chuyển mạch mặt tủ (Selector Switch)'],
+                            ['Đặc tính kỹ thuật', 'Chuyển đổi chế độ hoạt động 2 vị trí / 3 vị trí (tự giữ hoặc tự trả) linh hoạt'],
+                            ['Cấp bảo vệ & Tiêu chuẩn', 'IP65 mặt trước | Tiêu chuẩn IEC/EN 60947-5-1']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'S16SRS-L5B2C12 - Công tắc xoay Autonics S16SRS-L5B2C12 Ø16 có lỗ lắp đặt'],
+                            ['Hãng sản xuất', 'Autonics (Hàn Quốc)'],
+                            ['Đường kính lắp đặt', 'Ø16'],
+                            ['Chủng loại thiết bị', 'Công tắc xoay chuyển mạch mặt tủ (Selector Switch)'],
+                            ['Đặc tính kỹ thuật', 'Chuyển đổi chế độ hoạt động 2 vị trí / 3 vị trí (tự giữ hoặc tự trả) linh hoạt'],
+                            ['Cấp bảo vệ & Tiêu chuẩn', 'IP65 mặt trước | Tiêu chuẩn IEC/EN 60947-5-1']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'S16SRS-L6B2C5 - Công tắc xoay Autonics S16SRS-L6B2C5 Ø16 có lỗ lắp đặt'],
+                            ['Hãng sản xuất', 'Autonics (Hàn Quốc)'],
+                            ['Đường kính lắp đặt', 'Ø16'],
+                            ['Chủng loại thiết bị', 'Công tắc xoay chuyển mạch mặt tủ (Selector Switch)'],
+                            ['Đặc tính kỹ thuật', 'Chuyển đổi chế độ hoạt động 2 vị trí / 3 vị trí (tự giữ hoặc tự trả) linh hoạt'],
+                            ['Cấp bảo vệ & Tiêu chuẩn', 'IP65 mặt trước | Tiêu chuẩn IEC/EN 60947-5-1']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'S16SRS-L6Y2C12 - Công tắc xoay Autonics S16SRS-L6Y2C12 Ø16 có lỗ lắp đặt'],
+                            ['Hãng sản xuất', 'Autonics (Hàn Quốc)'],
+                            ['Đường kính lắp đặt', 'Ø16'],
+                            ['Chủng loại thiết bị', 'Công tắc xoay chuyển mạch mặt tủ (Selector Switch)'],
+                            ['Đặc tính kỹ thuật', 'Chuyển đổi chế độ hoạt động 2 vị trí / 3 vị trí (tự giữ hoặc tự trả) linh hoạt'],
+                            ['Cấp bảo vệ & Tiêu chuẩn', 'IP65 mặt trước | Tiêu chuẩn IEC/EN 60947-5-1']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'S16SRS-S1W - Công tắc xoay Autonics S16SRS-S1W Ø16 có lỗ lắp đặt'],
+                            ['Hãng sản xuất', 'Autonics (Hàn Quốc)'],
+                            ['Đường kính lắp đặt', 'Ø16'],
+                            ['Chủng loại thiết bị', 'Công tắc xoay chuyển mạch mặt tủ (Selector Switch)'],
+                            ['Đặc tính kỹ thuật', 'Chuyển đổi chế độ hoạt động 2 vị trí / 3 vị trí (tự giữ hoặc tự trả) linh hoạt'],
+                            ['Cấp bảo vệ & Tiêu chuẩn', 'IP65 mặt trước | Tiêu chuẩn IEC/EN 60947-5-1']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'S16SRS-S1YC - Công tắc xoay Autonics S16SRS-S1YC Ø16 có lỗ lắp đặt'],
+                            ['Hãng sản xuất', 'Autonics (Hàn Quốc)'],
+                            ['Đường kính lắp đặt', 'Ø16'],
+                            ['Chủng loại thiết bị', 'Công tắc xoay chuyển mạch mặt tủ (Selector Switch)'],
+                            ['Đặc tính kỹ thuật', 'Chuyển đổi chế độ hoạt động 2 vị trí / 3 vị trí (tự giữ hoặc tự trả) linh hoạt'],
+                            ['Cấp bảo vệ & Tiêu chuẩn', 'IP65 mặt trước | Tiêu chuẩn IEC/EN 60947-5-1']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'S16SRS-S2W - Công tắc xoay Autonics S16SRS-S2W Ø16 có lỗ lắp đặt'],
+                            ['Hãng sản xuất', 'Autonics (Hàn Quốc)'],
+                            ['Đường kính lắp đặt', 'Ø16'],
+                            ['Chủng loại thiết bị', 'Công tắc xoay chuyển mạch mặt tủ (Selector Switch)'],
+                            ['Đặc tính kỹ thuật', 'Chuyển đổi chế độ hoạt động 2 vị trí / 3 vị trí (tự giữ hoặc tự trả) linh hoạt'],
+                            ['Cấp bảo vệ & Tiêu chuẩn', 'IP65 mặt trước | Tiêu chuẩn IEC/EN 60947-5-1']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'S16SRS-S2Y - Công tắc xoay Autonics S16SRS-S2Y Ø16 có lỗ lắp đặt'],
+                            ['Hãng sản xuất', 'Autonics (Hàn Quốc)'],
+                            ['Đường kính lắp đặt', 'Ø16'],
+                            ['Chủng loại thiết bị', 'Công tắc xoay chuyển mạch mặt tủ (Selector Switch)'],
+                            ['Đặc tính kỹ thuật', 'Chuyển đổi chế độ hoạt động 2 vị trí / 3 vị trí (tự giữ hoặc tự trả) linh hoạt'],
+                            ['Cấp bảo vệ & Tiêu chuẩn', 'IP65 mặt trước | Tiêu chuẩn IEC/EN 60947-5-1']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'S16SRS-S3R2C - Công tắc xoay Autonics S16SRS-S3R2C Ø16 có lỗ lắp đặt'],
+                            ['Hãng sản xuất', 'Autonics (Hàn Quốc)'],
+                            ['Đường kính lắp đặt', 'Ø16'],
+                            ['Chủng loại thiết bị', 'Công tắc xoay chuyển mạch mặt tủ (Selector Switch)'],
+                            ['Đặc tính kỹ thuật', 'Chuyển đổi chế độ hoạt động 2 vị trí / 3 vị trí (tự giữ hoặc tự trả) linh hoạt'],
+                            ['Cấp bảo vệ & Tiêu chuẩn', 'IP65 mặt trước | Tiêu chuẩn IEC/EN 60947-5-1']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'S16SRT-L2BC12 - Công tắc xoay Autonics S16SRT-L2BC12 Ø16 có lỗ lắp đặt'],
+                            ['Hãng sản xuất', 'Autonics (Hàn Quốc)'],
+                            ['Đường kính lắp đặt', 'Ø16'],
+                            ['Chủng loại thiết bị', 'Công tắc xoay chuyển mạch mặt tủ (Selector Switch)'],
+                            ['Đặc tính kỹ thuật', 'Chuyển đổi chế độ hoạt động 2 vị trí / 3 vị trí (tự giữ hoặc tự trả) linh hoạt'],
+                            ['Cấp bảo vệ & Tiêu chuẩn', 'IP65 mặt trước | Tiêu chuẩn IEC/EN 60947-5-1']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'S16SRT-L2Y2C24 - Công tắc xoay Autonics S16SRT-L2Y2C24 Ø16 có lỗ lắp đặt'],
+                            ['Hãng sản xuất', 'Autonics (Hàn Quốc)'],
+                            ['Đường kính lắp đặt', 'Ø16'],
+                            ['Chủng loại thiết bị', 'Công tắc xoay chuyển mạch mặt tủ (Selector Switch)'],
+                            ['Đặc tính kỹ thuật', 'Chuyển đổi chế độ hoạt động 2 vị trí / 3 vị trí (tự giữ hoặc tự trả) linh hoạt'],
+                            ['Cấp bảo vệ & Tiêu chuẩn', 'IP65 mặt trước | Tiêu chuẩn IEC/EN 60947-5-1']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'S16SRT-L3RC12 - Công tắc xoay Autonics S16SRT-L3RC12 Ø16 có lỗ lắp đặt'],
+                            ['Hãng sản xuất', 'Autonics (Hàn Quốc)'],
+                            ['Đường kính lắp đặt', 'Ø16'],
+                            ['Chủng loại thiết bị', 'Công tắc xoay chuyển mạch mặt tủ (Selector Switch)'],
+                            ['Đặc tính kỹ thuật', 'Chuyển đổi chế độ hoạt động 2 vị trí / 3 vị trí (tự giữ hoặc tự trả) linh hoạt'],
+                            ['Cấp bảo vệ & Tiêu chuẩn', 'IP65 mặt trước | Tiêu chuẩn IEC/EN 60947-5-1']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'S16SRT-L4W2C5 - Công tắc xoay Autonics S16SRT-L4W2C5 Ø16 có lỗ lắp đặt'],
+                            ['Hãng sản xuất', 'Autonics (Hàn Quốc)'],
+                            ['Đường kính lắp đặt', 'Ø16'],
+                            ['Chủng loại thiết bị', 'Công tắc xoay chuyển mạch mặt tủ (Selector Switch)'],
+                            ['Đặc tính kỹ thuật', 'Chuyển đổi chế độ hoạt động 2 vị trí / 3 vị trí (tự giữ hoặc tự trả) linh hoạt'],
+                            ['Cấp bảo vệ & Tiêu chuẩn', 'IP65 mặt trước | Tiêu chuẩn IEC/EN 60947-5-1']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'S16SRT-L5W2C12 - Công tắc xoay Autonics S16SRT-L5W2C12 Ø16 có lỗ lắp đặt'],
+                            ['Hãng sản xuất', 'Autonics (Hàn Quốc)'],
+                            ['Đường kính lắp đặt', 'Ø16'],
+                            ['Chủng loại thiết bị', 'Công tắc xoay chuyển mạch mặt tủ (Selector Switch)'],
+                            ['Đặc tính kỹ thuật', 'Chuyển đổi chế độ hoạt động 2 vị trí / 3 vị trí (tự giữ hoặc tự trả) linh hoạt'],
+                            ['Cấp bảo vệ & Tiêu chuẩn', 'IP65 mặt trước | Tiêu chuẩn IEC/EN 60947-5-1']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'S16SRT-L5W2C24 - Công tắc xoay Autonics S16SRT-L5W2C24 Ø16 có lỗ lắp đặt'],
+                            ['Hãng sản xuất', 'Autonics (Hàn Quốc)'],
+                            ['Đường kính lắp đặt', 'Ø16'],
+                            ['Chủng loại thiết bị', 'Công tắc xoay chuyển mạch mặt tủ (Selector Switch)'],
+                            ['Đặc tính kỹ thuật', 'Chuyển đổi chế độ hoạt động 2 vị trí / 3 vị trí (tự giữ hoặc tự trả) linh hoạt'],
+                            ['Cấp bảo vệ & Tiêu chuẩn', 'IP65 mặt trước | Tiêu chuẩn IEC/EN 60947-5-1']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'S16SRT-L6B2C24 - Công tắc xoay Autonics S16SRT-L6B2C24 Ø16 có lỗ lắp đặt'],
+                            ['Hãng sản xuất', 'Autonics (Hàn Quốc)'],
+                            ['Đường kính lắp đặt', 'Ø16'],
+                            ['Chủng loại thiết bị', 'Công tắc xoay chuyển mạch mặt tủ (Selector Switch)'],
+                            ['Đặc tính kỹ thuật', 'Chuyển đổi chế độ hoạt động 2 vị trí / 3 vị trí (tự giữ hoặc tự trả) linh hoạt'],
+                            ['Cấp bảo vệ & Tiêu chuẩn', 'IP65 mặt trước | Tiêu chuẩn IEC/EN 60947-5-1']
+                        ]
+                    ]
+                },
+                // --- CongTac - CHINT - Ø22 ---
+                'CONGTAC_CHINT_Ø22': {
+                    images: [
+                        'Picture/CongTac/CHINT/Ø22/NP2-BD2.jpg',
+                        'Picture/CongTac/CHINT/Ø22/NP2-BD21.jpg',
+                        'Picture/CongTac/CHINT/Ø22/NP2-BD22.jpg',
+                        'Picture/CongTac/CHINT/Ø22/NP2-BD23.jpg',
+                        'Picture/CongTac/CHINT/Ø22/NP2-BD24.jpg',
+                        'Picture/CongTac/CHINT/Ø22/NP2-BG55.jpg',
+                        'Picture/CongTac/CHINT/Ø22/NP2-BJ21.jpg',
+                        'Picture/CongTac/CHINT/Ø22/NP2-BJ22.jpg',
+                        'Picture/CongTac/CHINT/Ø22/NP2-BJ23.jpg',
+                        'Picture/CongTac/CHINT/Ø22/NP2-BJ24.jpg',
+                        'Picture/CongTac/CHINT/Ø22/NP2-BJ25.jpg',
+                        'Picture/CongTac/CHINT/Ø22/NP2-BJ31.jpg',
+                        'Picture/CongTac/CHINT/Ø22/NP2-BJ32.jpg',
+                        'Picture/CongTac/CHINT/Ø22/NP2-BJ33.jpg',
+                        'Picture/CongTac/CHINT/Ø22/NP2-BJ34.jpg',
+                        'Picture/CongTac/CHINT/Ø22/NP2-BJ35.jpg',
+                        'Picture/CongTac/CHINT/Ø22/NP2-BJ41.jpg',
+                        'Picture/CongTac/CHINT/Ø22/NP2-BJ42.jpg',
+                        'Picture/CongTac/CHINT/Ø22/NP2-BJ43.jpg',
+                        'Picture/CongTac/CHINT/Ø22/NP2-BJ44.jpg',
+                        'Picture/CongTac/CHINT/Ø22/NP2-BJ45.jpg',
+                        'Picture/CongTac/CHINT/Ø22/NP2-BJ51.jpg',
+                        'Picture/CongTac/CHINT/Ø22/NP2-BJ53.jpg',
+                        'Picture/CongTac/CHINT/Ø22/NP2-BJ54.jpg',
+                        'Picture/CongTac/CHINT/Ø22/NP2-BJ55.jpg'
+                    ],
+                    specs: [
+                        [
+                            ['Mã sản phẩm', 'NP2-BD2 - Công tắc xoay CHINT NP2-BD2 2 vị trí tự giữ'],
+                            ['Hãng sản xuất', 'CHINT Electric (Trung Quốc)'],
+                            ['Đường kính lắp đặt', 'Ø22'],
+                            ['Chủng loại thiết bị', 'Công tắc xoay chuyển mạch mặt tủ (Selector Switch)'],
+                            ['Đặc tính kỹ thuật', 'Chuyển đổi chế độ hoạt động 2 vị trí / 3 vị trí (tự giữ hoặc tự trả) linh hoạt'],
+                            ['Cấp bảo vệ & Tiêu chuẩn', 'IP65 mặt trước | Tiêu chuẩn IEC/EN 60947-5-1']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'NP2-BD21 - Công tắc xoay CHINT NP2-BD21 2 vị trí tự giữ'],
+                            ['Hãng sản xuất', 'CHINT Electric (Trung Quốc)'],
+                            ['Đường kính lắp đặt', 'Ø22'],
+                            ['Chủng loại thiết bị', 'Công tắc xoay chuyển mạch mặt tủ (Selector Switch)'],
+                            ['Đặc tính kỹ thuật', 'Chuyển đổi chế độ hoạt động 2 vị trí / 3 vị trí (tự giữ hoặc tự trả) linh hoạt'],
+                            ['Cấp bảo vệ & Tiêu chuẩn', 'IP65 mặt trước | Tiêu chuẩn IEC/EN 60947-5-1']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'NP2-BD22 - Công tắc xoay CHINT NP2-BD22 2 vị trí tự giữ'],
+                            ['Hãng sản xuất', 'CHINT Electric (Trung Quốc)'],
+                            ['Đường kính lắp đặt', 'Ø22'],
+                            ['Chủng loại thiết bị', 'Công tắc xoay chuyển mạch mặt tủ (Selector Switch)'],
+                            ['Đặc tính kỹ thuật', 'Chuyển đổi chế độ hoạt động 2 vị trí / 3 vị trí (tự giữ hoặc tự trả) linh hoạt'],
+                            ['Cấp bảo vệ & Tiêu chuẩn', 'IP65 mặt trước | Tiêu chuẩn IEC/EN 60947-5-1']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'NP2-BD23 - Công tắc xoay CHINT NP2-BD23 2 vị trí tự giữ'],
+                            ['Hãng sản xuất', 'CHINT Electric (Trung Quốc)'],
+                            ['Đường kính lắp đặt', 'Ø22'],
+                            ['Chủng loại thiết bị', 'Công tắc xoay chuyển mạch mặt tủ (Selector Switch)'],
+                            ['Đặc tính kỹ thuật', 'Chuyển đổi chế độ hoạt động 2 vị trí / 3 vị trí (tự giữ hoặc tự trả) linh hoạt'],
+                            ['Cấp bảo vệ & Tiêu chuẩn', 'IP65 mặt trước | Tiêu chuẩn IEC/EN 60947-5-1']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'NP2-BD24 - Công tắc xoay CHINT NP2-BD24 2 vị trí tự giữ'],
+                            ['Hãng sản xuất', 'CHINT Electric (Trung Quốc)'],
+                            ['Đường kính lắp đặt', 'Ø22'],
+                            ['Chủng loại thiết bị', 'Công tắc xoay chuyển mạch mặt tủ (Selector Switch)'],
+                            ['Đặc tính kỹ thuật', 'Chuyển đổi chế độ hoạt động 2 vị trí / 3 vị trí (tự giữ hoặc tự trả) linh hoạt'],
+                            ['Cấp bảo vệ & Tiêu chuẩn', 'IP65 mặt trước | Tiêu chuẩn IEC/EN 60947-5-1']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'NP2-BG55 - Công tắc xoay CHINT NP2-BG55 có chìa khóa'],
+                            ['Hãng sản xuất', 'CHINT Electric (Trung Quốc)'],
+                            ['Đường kính lắp đặt', 'Ø22'],
+                            ['Chủng loại thiết bị', 'Công tắc xoay chuyển mạch mặt tủ (Selector Switch)'],
+                            ['Đặc tính kỹ thuật', 'Chuyển đổi chế độ hoạt động 2 vị trí / 3 vị trí (tự giữ hoặc tự trả) linh hoạt'],
+                            ['Cấp bảo vệ & Tiêu chuẩn', 'IP65 mặt trước | Tiêu chuẩn IEC/EN 60947-5-1']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'NP2-BJ21 - Công tắc xoay CHINT NP2-BJ21 2 vị trí cần dài'],
+                            ['Hãng sản xuất', 'CHINT Electric (Trung Quốc)'],
+                            ['Đường kính lắp đặt', 'Ø22'],
+                            ['Chủng loại thiết bị', 'Công tắc xoay chuyển mạch mặt tủ (Selector Switch)'],
+                            ['Đặc tính kỹ thuật', 'Chuyển đổi chế độ hoạt động 2 vị trí / 3 vị trí (tự giữ hoặc tự trả) linh hoạt'],
+                            ['Cấp bảo vệ & Tiêu chuẩn', 'IP65 mặt trước | Tiêu chuẩn IEC/EN 60947-5-1']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'NP2-BJ22 - Công tắc xoay CHINT NP2-BJ22 2 vị trí cần dài'],
+                            ['Hãng sản xuất', 'CHINT Electric (Trung Quốc)'],
+                            ['Đường kính lắp đặt', 'Ø22'],
+                            ['Chủng loại thiết bị', 'Công tắc xoay chuyển mạch mặt tủ (Selector Switch)'],
+                            ['Đặc tính kỹ thuật', 'Chuyển đổi chế độ hoạt động 2 vị trí / 3 vị trí (tự giữ hoặc tự trả) linh hoạt'],
+                            ['Cấp bảo vệ & Tiêu chuẩn', 'IP65 mặt trước | Tiêu chuẩn IEC/EN 60947-5-1']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'NP2-BJ23 - Công tắc xoay CHINT NP2-BJ23 2 vị trí cần dài'],
+                            ['Hãng sản xuất', 'CHINT Electric (Trung Quốc)'],
+                            ['Đường kính lắp đặt', 'Ø22'],
+                            ['Chủng loại thiết bị', 'Công tắc xoay chuyển mạch mặt tủ (Selector Switch)'],
+                            ['Đặc tính kỹ thuật', 'Chuyển đổi chế độ hoạt động 2 vị trí / 3 vị trí (tự giữ hoặc tự trả) linh hoạt'],
+                            ['Cấp bảo vệ & Tiêu chuẩn', 'IP65 mặt trước | Tiêu chuẩn IEC/EN 60947-5-1']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'NP2-BJ24 - Công tắc xoay CHINT NP2-BJ24 2 vị trí cần dài'],
+                            ['Hãng sản xuất', 'CHINT Electric (Trung Quốc)'],
+                            ['Đường kính lắp đặt', 'Ø22'],
+                            ['Chủng loại thiết bị', 'Công tắc xoay chuyển mạch mặt tủ (Selector Switch)'],
+                            ['Đặc tính kỹ thuật', 'Chuyển đổi chế độ hoạt động 2 vị trí / 3 vị trí (tự giữ hoặc tự trả) linh hoạt'],
+                            ['Cấp bảo vệ & Tiêu chuẩn', 'IP65 mặt trước | Tiêu chuẩn IEC/EN 60947-5-1']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'NP2-BJ25 - Công tắc xoay CHINT NP2-BJ25 2 vị trí cần dài'],
+                            ['Hãng sản xuất', 'CHINT Electric (Trung Quốc)'],
+                            ['Đường kính lắp đặt', 'Ø22'],
+                            ['Chủng loại thiết bị', 'Công tắc xoay chuyển mạch mặt tủ (Selector Switch)'],
+                            ['Đặc tính kỹ thuật', 'Chuyển đổi chế độ hoạt động 2 vị trí / 3 vị trí (tự giữ hoặc tự trả) linh hoạt'],
+                            ['Cấp bảo vệ & Tiêu chuẩn', 'IP65 mặt trước | Tiêu chuẩn IEC/EN 60947-5-1']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'NP2-BJ31 - Công tắc xoay CHINT NP2-BJ31 3 vị trí cần dài'],
+                            ['Hãng sản xuất', 'CHINT Electric (Trung Quốc)'],
+                            ['Đường kính lắp đặt', 'Ø22'],
+                            ['Chủng loại thiết bị', 'Công tắc xoay chuyển mạch mặt tủ (Selector Switch)'],
+                            ['Đặc tính kỹ thuật', 'Chuyển đổi chế độ hoạt động 2 vị trí / 3 vị trí (tự giữ hoặc tự trả) linh hoạt'],
+                            ['Cấp bảo vệ & Tiêu chuẩn', 'IP65 mặt trước | Tiêu chuẩn IEC/EN 60947-5-1']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'NP2-BJ32 - Công tắc xoay CHINT NP2-BJ32 3 vị trí cần dài'],
+                            ['Hãng sản xuất', 'CHINT Electric (Trung Quốc)'],
+                            ['Đường kính lắp đặt', 'Ø22'],
+                            ['Chủng loại thiết bị', 'Công tắc xoay chuyển mạch mặt tủ (Selector Switch)'],
+                            ['Đặc tính kỹ thuật', 'Chuyển đổi chế độ hoạt động 2 vị trí / 3 vị trí (tự giữ hoặc tự trả) linh hoạt'],
+                            ['Cấp bảo vệ & Tiêu chuẩn', 'IP65 mặt trước | Tiêu chuẩn IEC/EN 60947-5-1']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'NP2-BJ33 - Công tắc xoay CHINT NP2-BJ33 3 vị trí cần dài'],
+                            ['Hãng sản xuất', 'CHINT Electric (Trung Quốc)'],
+                            ['Đường kính lắp đặt', 'Ø22'],
+                            ['Chủng loại thiết bị', 'Công tắc xoay chuyển mạch mặt tủ (Selector Switch)'],
+                            ['Đặc tính kỹ thuật', 'Chuyển đổi chế độ hoạt động 2 vị trí / 3 vị trí (tự giữ hoặc tự trả) linh hoạt'],
+                            ['Cấp bảo vệ & Tiêu chuẩn', 'IP65 mặt trước | Tiêu chuẩn IEC/EN 60947-5-1']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'NP2-BJ34 - Công tắc xoay CHINT NP2-BJ34 3 vị trí cần dài'],
+                            ['Hãng sản xuất', 'CHINT Electric (Trung Quốc)'],
+                            ['Đường kính lắp đặt', 'Ø22'],
+                            ['Chủng loại thiết bị', 'Công tắc xoay chuyển mạch mặt tủ (Selector Switch)'],
+                            ['Đặc tính kỹ thuật', 'Chuyển đổi chế độ hoạt động 2 vị trí / 3 vị trí (tự giữ hoặc tự trả) linh hoạt'],
+                            ['Cấp bảo vệ & Tiêu chuẩn', 'IP65 mặt trước | Tiêu chuẩn IEC/EN 60947-5-1']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'NP2-BJ35 - Công tắc xoay CHINT NP2-BJ35 3 vị trí cần dài'],
+                            ['Hãng sản xuất', 'CHINT Electric (Trung Quốc)'],
+                            ['Đường kính lắp đặt', 'Ø22'],
+                            ['Chủng loại thiết bị', 'Công tắc xoay chuyển mạch mặt tủ (Selector Switch)'],
+                            ['Đặc tính kỹ thuật', 'Chuyển đổi chế độ hoạt động 2 vị trí / 3 vị trí (tự giữ hoặc tự trả) linh hoạt'],
+                            ['Cấp bảo vệ & Tiêu chuẩn', 'IP65 mặt trước | Tiêu chuẩn IEC/EN 60947-5-1']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'NP2-BJ41 - Công tắc xoay CHINT NP2-BJ41 2 vị trí cần dài'],
+                            ['Hãng sản xuất', 'CHINT Electric (Trung Quốc)'],
+                            ['Đường kính lắp đặt', 'Ø22'],
+                            ['Chủng loại thiết bị', 'Công tắc xoay chuyển mạch mặt tủ (Selector Switch)'],
+                            ['Đặc tính kỹ thuật', 'Chuyển đổi chế độ hoạt động 2 vị trí / 3 vị trí (tự giữ hoặc tự trả) linh hoạt'],
+                            ['Cấp bảo vệ & Tiêu chuẩn', 'IP65 mặt trước | Tiêu chuẩn IEC/EN 60947-5-1']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'NP2-BJ42 - Công tắc xoay CHINT NP2-BJ42 2 vị trí cần dài'],
+                            ['Hãng sản xuất', 'CHINT Electric (Trung Quốc)'],
+                            ['Đường kính lắp đặt', 'Ø22'],
+                            ['Chủng loại thiết bị', 'Công tắc xoay chuyển mạch mặt tủ (Selector Switch)'],
+                            ['Đặc tính kỹ thuật', 'Chuyển đổi chế độ hoạt động 2 vị trí / 3 vị trí (tự giữ hoặc tự trả) linh hoạt'],
+                            ['Cấp bảo vệ & Tiêu chuẩn', 'IP65 mặt trước | Tiêu chuẩn IEC/EN 60947-5-1']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'NP2-BJ43 - Công tắc xoay CHINT NP2-BJ43 2 vị trí cần dài'],
+                            ['Hãng sản xuất', 'CHINT Electric (Trung Quốc)'],
+                            ['Đường kính lắp đặt', 'Ø22'],
+                            ['Chủng loại thiết bị', 'Công tắc xoay chuyển mạch mặt tủ (Selector Switch)'],
+                            ['Đặc tính kỹ thuật', 'Chuyển đổi chế độ hoạt động 2 vị trí / 3 vị trí (tự giữ hoặc tự trả) linh hoạt'],
+                            ['Cấp bảo vệ & Tiêu chuẩn', 'IP65 mặt trước | Tiêu chuẩn IEC/EN 60947-5-1']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'NP2-BJ44 - Công tắc xoay CHINT NP2-BJ44 2 vị trí cần dài'],
+                            ['Hãng sản xuất', 'CHINT Electric (Trung Quốc)'],
+                            ['Đường kính lắp đặt', 'Ø22'],
+                            ['Chủng loại thiết bị', 'Công tắc xoay chuyển mạch mặt tủ (Selector Switch)'],
+                            ['Đặc tính kỹ thuật', 'Chuyển đổi chế độ hoạt động 2 vị trí / 3 vị trí (tự giữ hoặc tự trả) linh hoạt'],
+                            ['Cấp bảo vệ & Tiêu chuẩn', 'IP65 mặt trước | Tiêu chuẩn IEC/EN 60947-5-1']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'NP2-BJ45 - Công tắc xoay CHINT NP2-BJ45 2 vị trí cần dài'],
+                            ['Hãng sản xuất', 'CHINT Electric (Trung Quốc)'],
+                            ['Đường kính lắp đặt', 'Ø22'],
+                            ['Chủng loại thiết bị', 'Công tắc xoay chuyển mạch mặt tủ (Selector Switch)'],
+                            ['Đặc tính kỹ thuật', 'Chuyển đổi chế độ hoạt động 2 vị trí / 3 vị trí (tự giữ hoặc tự trả) linh hoạt'],
+                            ['Cấp bảo vệ & Tiêu chuẩn', 'IP65 mặt trước | Tiêu chuẩn IEC/EN 60947-5-1']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'NP2-BJ51 - Công tắc xoay CHINT NP2-BJ51 3 vị trí cần dài'],
+                            ['Hãng sản xuất', 'CHINT Electric (Trung Quốc)'],
+                            ['Đường kính lắp đặt', 'Ø22'],
+                            ['Chủng loại thiết bị', 'Công tắc xoay chuyển mạch mặt tủ (Selector Switch)'],
+                            ['Đặc tính kỹ thuật', 'Chuyển đổi chế độ hoạt động 2 vị trí / 3 vị trí (tự giữ hoặc tự trả) linh hoạt'],
+                            ['Cấp bảo vệ & Tiêu chuẩn', 'IP65 mặt trước | Tiêu chuẩn IEC/EN 60947-5-1']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'NP2-BJ53 - Công tắc xoay CHINT NP2-BJ53 3 vị trí cần dài'],
+                            ['Hãng sản xuất', 'CHINT Electric (Trung Quốc)'],
+                            ['Đường kính lắp đặt', 'Ø22'],
+                            ['Chủng loại thiết bị', 'Công tắc xoay chuyển mạch mặt tủ (Selector Switch)'],
+                            ['Đặc tính kỹ thuật', 'Chuyển đổi chế độ hoạt động 2 vị trí / 3 vị trí (tự giữ hoặc tự trả) linh hoạt'],
+                            ['Cấp bảo vệ & Tiêu chuẩn', 'IP65 mặt trước | Tiêu chuẩn IEC/EN 60947-5-1']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'NP2-BJ54 - Công tắc xoay CHINT NP2-BJ54 3 vị trí cần dài'],
+                            ['Hãng sản xuất', 'CHINT Electric (Trung Quốc)'],
+                            ['Đường kính lắp đặt', 'Ø22'],
+                            ['Chủng loại thiết bị', 'Công tắc xoay chuyển mạch mặt tủ (Selector Switch)'],
+                            ['Đặc tính kỹ thuật', 'Chuyển đổi chế độ hoạt động 2 vị trí / 3 vị trí (tự giữ hoặc tự trả) linh hoạt'],
+                            ['Cấp bảo vệ & Tiêu chuẩn', 'IP65 mặt trước | Tiêu chuẩn IEC/EN 60947-5-1']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'NP2-BJ55 - Công tắc xoay CHINT NP2-BJ55 3 vị trí cần dài'],
+                            ['Hãng sản xuất', 'CHINT Electric (Trung Quốc)'],
+                            ['Đường kính lắp đặt', 'Ø22'],
+                            ['Chủng loại thiết bị', 'Công tắc xoay chuyển mạch mặt tủ (Selector Switch)'],
+                            ['Đặc tính kỹ thuật', 'Chuyển đổi chế độ hoạt động 2 vị trí / 3 vị trí (tự giữ hoặc tự trả) linh hoạt'],
+                            ['Cấp bảo vệ & Tiêu chuẩn', 'IP65 mặt trước | Tiêu chuẩn IEC/EN 60947-5-1']
+                        ]
+                    ]
+                },
+                // --- CongTac - KOINO - Ø22 ---
+                'CONGTAC_KOINO_Ø22': {
+                    images: [
+                        'Picture/CongTac/KOINO/Ø22/NF22-S2-1.jpg',
+                        'Picture/CongTac/KOINO/Ø22/NF22-S2-2.jpg',
+                        'Picture/CongTac/KOINO/Ø22/NF22-S3.jpg',
+                        'Picture/CongTac/KOINO/Ø22/NF22-S31CB2.jpg',
+                        'Picture/CongTac/KOINO/Ø22/NF22-S31CG2.jpg',
+                        'Picture/CongTac/KOINO/Ø22/NF22-S31CO2.jpg',
+                        'Picture/CongTac/KOINO/Ø22/NF22-S31CR2.jpg',
+                        'Picture/CongTac/KOINO/Ø22/NF22-S31CW2.jpg',
+                        'Picture/CongTac/KOINO/Ø22/NF22-S31CY2.jpg',
+                        'Picture/CongTac/KOINO/Ø22/NF22-S32CB2.jpg',
+                        'Picture/CongTac/KOINO/Ø22/NF22-S32CG2.jpg',
+                        'Picture/CongTac/KOINO/Ø22/NF22-S32CO2.jpg',
+                        'Picture/CongTac/KOINO/Ø22/NF22-S32CR2.jpg',
+                        'Picture/CongTac/KOINO/Ø22/NF22-S32CW2.jpg',
+                        'Picture/CongTac/KOINO/Ø22/NF22-S32CY2.jpg',
+                        'Picture/CongTac/KOINO/Ø22/NF22-S33CB2.jpg',
+                        'Picture/CongTac/KOINO/Ø22/NF22-SA21CB2.jpg',
+                        'Picture/CongTac/KOINO/Ø22/NF22-SA21CG1.jpg',
+                        'Picture/CongTac/KOINO/Ø22/NF22-SA21CG2.jpg',
+                        'Picture/CongTac/KOINO/Ø22/NF22-SA21CO1.jpg',
+                        'Picture/CongTac/KOINO/Ø22/NF22-SA21CO2.jpg',
+                        'Picture/CongTac/KOINO/Ø22/NF22-SA21CR1.jpg',
+                        'Picture/CongTac/KOINO/Ø22/NF22-SA21CR2.jpg',
+                        'Picture/CongTac/KOINO/Ø22/NF22-SA21CW1.jpg',
+                        'Picture/CongTac/KOINO/Ø22/NF22-SA21CW2.jpg'
+                    ],
+                    specs: [
+                        [
+                            ['Mã sản phẩm', 'NF22-S2-1 - Công tắc xoay 2 vị trí KOINO NF22-S2-1 Tự giữ'],
+                            ['Hãng sản xuất', 'KOINO / Kun Hung Electric (Hàn Quốc)'],
+                            ['Đường kính lắp đặt', 'Ø22'],
+                            ['Chủng loại thiết bị', 'Công tắc xoay chuyển mạch mặt tủ (Selector Switch)'],
+                            ['Đặc tính kỹ thuật', 'Chuyển đổi chế độ hoạt động 2 vị trí / 3 vị trí (tự giữ hoặc tự trả) linh hoạt'],
+                            ['Cấp bảo vệ & Tiêu chuẩn', 'IP65 mặt trước | Tiêu chuẩn IEC/EN 60947-5-1']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'NF22-S2-2 - Công tắc xoay 2 vị trí KOINO NF22-S2-2 Tự giữ'],
+                            ['Hãng sản xuất', 'KOINO / Kun Hung Electric (Hàn Quốc)'],
+                            ['Đường kính lắp đặt', 'Ø22'],
+                            ['Chủng loại thiết bị', 'Công tắc xoay chuyển mạch mặt tủ (Selector Switch)'],
+                            ['Đặc tính kỹ thuật', 'Chuyển đổi chế độ hoạt động 2 vị trí / 3 vị trí (tự giữ hoặc tự trả) linh hoạt'],
+                            ['Cấp bảo vệ & Tiêu chuẩn', 'IP65 mặt trước | Tiêu chuẩn IEC/EN 60947-5-1']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'NF22-S3 - Công tắc xoay 3 vị trí KOINO NF22-S3 Tự giữ'],
+                            ['Hãng sản xuất', 'KOINO / Kun Hung Electric (Hàn Quốc)'],
+                            ['Đường kính lắp đặt', 'Ø22'],
+                            ['Chủng loại thiết bị', 'Công tắc xoay chuyển mạch mặt tủ (Selector Switch)'],
+                            ['Đặc tính kỹ thuật', 'Chuyển đổi chế độ hoạt động 2 vị trí / 3 vị trí (tự giữ hoặc tự trả) linh hoạt'],
+                            ['Cấp bảo vệ & Tiêu chuẩn', 'IP65 mặt trước | Tiêu chuẩn IEC/EN 60947-5-1']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'NF22-S31CB2 - Công tắc xoay 3 vị trí KOINO NF22-S31CB2 có đèn LED màu xanh dương'],
+                            ['Hãng sản xuất', 'KOINO / Kun Hung Electric (Hàn Quốc)'],
+                            ['Đường kính lắp đặt', 'Ø22'],
+                            ['Chủng loại thiết bị', 'Công tắc xoay chuyển mạch mặt tủ (Selector Switch)'],
+                            ['Đặc tính kỹ thuật', 'Chuyển đổi chế độ hoạt động 2 vị trí / 3 vị trí (tự giữ hoặc tự trả) linh hoạt'],
+                            ['Cấp bảo vệ & Tiêu chuẩn', 'IP65 mặt trước | Tiêu chuẩn IEC/EN 60947-5-1']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'NF22-S31CG2 - Công tắc xoay 3 vị trí KOINO NF22-S31CG2 có đèn LED màu xanh lá'],
+                            ['Hãng sản xuất', 'KOINO / Kun Hung Electric (Hàn Quốc)'],
+                            ['Đường kính lắp đặt', 'Ø22'],
+                            ['Chủng loại thiết bị', 'Công tắc xoay chuyển mạch mặt tủ (Selector Switch)'],
+                            ['Đặc tính kỹ thuật', 'Chuyển đổi chế độ hoạt động 2 vị trí / 3 vị trí (tự giữ hoặc tự trả) linh hoạt'],
+                            ['Cấp bảo vệ & Tiêu chuẩn', 'IP65 mặt trước | Tiêu chuẩn IEC/EN 60947-5-1']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'NF22-S31CO2 - Công tắc xoay 3 vị trí KOINO NF22-S31CO2 có đèn LED màu cam'],
+                            ['Hãng sản xuất', 'KOINO / Kun Hung Electric (Hàn Quốc)'],
+                            ['Đường kính lắp đặt', 'Ø22'],
+                            ['Chủng loại thiết bị', 'Công tắc xoay chuyển mạch mặt tủ (Selector Switch)'],
+                            ['Đặc tính kỹ thuật', 'Chuyển đổi chế độ hoạt động 2 vị trí / 3 vị trí (tự giữ hoặc tự trả) linh hoạt'],
+                            ['Cấp bảo vệ & Tiêu chuẩn', 'IP65 mặt trước | Tiêu chuẩn IEC/EN 60947-5-1']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'NF22-S31CR2 - Công tắc xoay 3 vị trí KOINO NF22-S31CR2 có đèn LED màu đỏ'],
+                            ['Hãng sản xuất', 'KOINO / Kun Hung Electric (Hàn Quốc)'],
+                            ['Đường kính lắp đặt', 'Ø22'],
+                            ['Chủng loại thiết bị', 'Công tắc xoay chuyển mạch mặt tủ (Selector Switch)'],
+                            ['Đặc tính kỹ thuật', 'Chuyển đổi chế độ hoạt động 2 vị trí / 3 vị trí (tự giữ hoặc tự trả) linh hoạt'],
+                            ['Cấp bảo vệ & Tiêu chuẩn', 'IP65 mặt trước | Tiêu chuẩn IEC/EN 60947-5-1']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'NF22-S31CW2 - Công tắc xoay 3 vị trí KOINO NF22-S31CW2 có đèn LED màu trắng'],
+                            ['Hãng sản xuất', 'KOINO / Kun Hung Electric (Hàn Quốc)'],
+                            ['Đường kính lắp đặt', 'Ø22'],
+                            ['Chủng loại thiết bị', 'Công tắc xoay chuyển mạch mặt tủ (Selector Switch)'],
+                            ['Đặc tính kỹ thuật', 'Chuyển đổi chế độ hoạt động 2 vị trí / 3 vị trí (tự giữ hoặc tự trả) linh hoạt'],
+                            ['Cấp bảo vệ & Tiêu chuẩn', 'IP65 mặt trước | Tiêu chuẩn IEC/EN 60947-5-1']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'NF22-S31CY2 - Công tắc xoay 3 vị trí KOINO NF22-S31CY2 có đèn LED màu vàng'],
+                            ['Hãng sản xuất', 'KOINO / Kun Hung Electric (Hàn Quốc)'],
+                            ['Đường kính lắp đặt', 'Ø22'],
+                            ['Chủng loại thiết bị', 'Công tắc xoay chuyển mạch mặt tủ (Selector Switch)'],
+                            ['Đặc tính kỹ thuật', 'Chuyển đổi chế độ hoạt động 2 vị trí / 3 vị trí (tự giữ hoặc tự trả) linh hoạt'],
+                            ['Cấp bảo vệ & Tiêu chuẩn', 'IP65 mặt trước | Tiêu chuẩn IEC/EN 60947-5-1']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'NF22-S32CB2 - Công tắc xoay 3 vị trí KOINO NF22-S32CB2 có đèn LED màu xanh dương'],
+                            ['Hãng sản xuất', 'KOINO / Kun Hung Electric (Hàn Quốc)'],
+                            ['Đường kính lắp đặt', 'Ø22'],
+                            ['Chủng loại thiết bị', 'Công tắc xoay chuyển mạch mặt tủ (Selector Switch)'],
+                            ['Đặc tính kỹ thuật', 'Chuyển đổi chế độ hoạt động 2 vị trí / 3 vị trí (tự giữ hoặc tự trả) linh hoạt'],
+                            ['Cấp bảo vệ & Tiêu chuẩn', 'IP65 mặt trước | Tiêu chuẩn IEC/EN 60947-5-1']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'NF22-S32CG2 - Công tắc xoay 3 vị trí KOINO NF22-S32CG2 có đèn LED màu xanh lá'],
+                            ['Hãng sản xuất', 'KOINO / Kun Hung Electric (Hàn Quốc)'],
+                            ['Đường kính lắp đặt', 'Ø22'],
+                            ['Chủng loại thiết bị', 'Công tắc xoay chuyển mạch mặt tủ (Selector Switch)'],
+                            ['Đặc tính kỹ thuật', 'Chuyển đổi chế độ hoạt động 2 vị trí / 3 vị trí (tự giữ hoặc tự trả) linh hoạt'],
+                            ['Cấp bảo vệ & Tiêu chuẩn', 'IP65 mặt trước | Tiêu chuẩn IEC/EN 60947-5-1']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'NF22-S32CO2 - Công tắc xoay 3 vị trí KOINO NF22-S32CO2 có đèn LED màu cam'],
+                            ['Hãng sản xuất', 'KOINO / Kun Hung Electric (Hàn Quốc)'],
+                            ['Đường kính lắp đặt', 'Ø22'],
+                            ['Chủng loại thiết bị', 'Công tắc xoay chuyển mạch mặt tủ (Selector Switch)'],
+                            ['Đặc tính kỹ thuật', 'Chuyển đổi chế độ hoạt động 2 vị trí / 3 vị trí (tự giữ hoặc tự trả) linh hoạt'],
+                            ['Cấp bảo vệ & Tiêu chuẩn', 'IP65 mặt trước | Tiêu chuẩn IEC/EN 60947-5-1']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'NF22-S32CR2 - Công tắc xoay 3 vị trí KOINO NF22-S32CR2 có đèn LED màu đỏ'],
+                            ['Hãng sản xuất', 'KOINO / Kun Hung Electric (Hàn Quốc)'],
+                            ['Đường kính lắp đặt', 'Ø22'],
+                            ['Chủng loại thiết bị', 'Công tắc xoay chuyển mạch mặt tủ (Selector Switch)'],
+                            ['Đặc tính kỹ thuật', 'Chuyển đổi chế độ hoạt động 2 vị trí / 3 vị trí (tự giữ hoặc tự trả) linh hoạt'],
+                            ['Cấp bảo vệ & Tiêu chuẩn', 'IP65 mặt trước | Tiêu chuẩn IEC/EN 60947-5-1']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'NF22-S32CW2 - Công tắc xoay 3 vị trí KOINO NF22-S32CW2 có đèn LED màu trắng'],
+                            ['Hãng sản xuất', 'KOINO / Kun Hung Electric (Hàn Quốc)'],
+                            ['Đường kính lắp đặt', 'Ø22'],
+                            ['Chủng loại thiết bị', 'Công tắc xoay chuyển mạch mặt tủ (Selector Switch)'],
+                            ['Đặc tính kỹ thuật', 'Chuyển đổi chế độ hoạt động 2 vị trí / 3 vị trí (tự giữ hoặc tự trả) linh hoạt'],
+                            ['Cấp bảo vệ & Tiêu chuẩn', 'IP65 mặt trước | Tiêu chuẩn IEC/EN 60947-5-1']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'NF22-S32CY2 - Công tắc xoay 3 vị trí KOINO NF22-S32CY2 có đèn LED màu vàng'],
+                            ['Hãng sản xuất', 'KOINO / Kun Hung Electric (Hàn Quốc)'],
+                            ['Đường kính lắp đặt', 'Ø22'],
+                            ['Chủng loại thiết bị', 'Công tắc xoay chuyển mạch mặt tủ (Selector Switch)'],
+                            ['Đặc tính kỹ thuật', 'Chuyển đổi chế độ hoạt động 2 vị trí / 3 vị trí (tự giữ hoặc tự trả) linh hoạt'],
+                            ['Cấp bảo vệ & Tiêu chuẩn', 'IP65 mặt trước | Tiêu chuẩn IEC/EN 60947-5-1']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'NF22-S33CB2 - Công tắc xoay 3 vị trí KOINO NF22-S33CB2 có đèn LED màu xanh dương'],
+                            ['Hãng sản xuất', 'KOINO / Kun Hung Electric (Hàn Quốc)'],
+                            ['Đường kính lắp đặt', 'Ø22'],
+                            ['Chủng loại thiết bị', 'Công tắc xoay chuyển mạch mặt tủ (Selector Switch)'],
+                            ['Đặc tính kỹ thuật', 'Chuyển đổi chế độ hoạt động 2 vị trí / 3 vị trí (tự giữ hoặc tự trả) linh hoạt'],
+                            ['Cấp bảo vệ & Tiêu chuẩn', 'IP65 mặt trước | Tiêu chuẩn IEC/EN 60947-5-1']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'NF22-SA21CB2 - Công tắc xoay 2 vị trí KOINO NF22-SA21CB2 có đèn LED màu xanh dương'],
+                            ['Hãng sản xuất', 'KOINO / Kun Hung Electric (Hàn Quốc)'],
+                            ['Đường kính lắp đặt', 'Ø22'],
+                            ['Chủng loại thiết bị', 'Công tắc xoay chuyển mạch mặt tủ (Selector Switch)'],
+                            ['Đặc tính kỹ thuật', 'Chuyển đổi chế độ hoạt động 2 vị trí / 3 vị trí (tự giữ hoặc tự trả) linh hoạt'],
+                            ['Cấp bảo vệ & Tiêu chuẩn', 'IP65 mặt trước | Tiêu chuẩn IEC/EN 60947-5-1']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'NF22-SA21CG1 - Công tắc xoay 2 vị trí KOINO NF22-SA21CG1 có đèn LED màu xanh lá'],
+                            ['Hãng sản xuất', 'KOINO / Kun Hung Electric (Hàn Quốc)'],
+                            ['Đường kính lắp đặt', 'Ø22'],
+                            ['Chủng loại thiết bị', 'Công tắc xoay chuyển mạch mặt tủ (Selector Switch)'],
+                            ['Đặc tính kỹ thuật', 'Chuyển đổi chế độ hoạt động 2 vị trí / 3 vị trí (tự giữ hoặc tự trả) linh hoạt'],
+                            ['Cấp bảo vệ & Tiêu chuẩn', 'IP65 mặt trước | Tiêu chuẩn IEC/EN 60947-5-1']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'NF22-SA21CG2 - Công tắc xoay 2 vị trí KOINO NF22-SA21CG2 có đèn LED màu xanh lá'],
+                            ['Hãng sản xuất', 'KOINO / Kun Hung Electric (Hàn Quốc)'],
+                            ['Đường kính lắp đặt', 'Ø22'],
+                            ['Chủng loại thiết bị', 'Công tắc xoay chuyển mạch mặt tủ (Selector Switch)'],
+                            ['Đặc tính kỹ thuật', 'Chuyển đổi chế độ hoạt động 2 vị trí / 3 vị trí (tự giữ hoặc tự trả) linh hoạt'],
+                            ['Cấp bảo vệ & Tiêu chuẩn', 'IP65 mặt trước | Tiêu chuẩn IEC/EN 60947-5-1']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'NF22-SA21CO1 - Công tắc xoay 2 vị trí KOINO NF22-SA21CO1 có đèn LED màu cam'],
+                            ['Hãng sản xuất', 'KOINO / Kun Hung Electric (Hàn Quốc)'],
+                            ['Đường kính lắp đặt', 'Ø22'],
+                            ['Chủng loại thiết bị', 'Công tắc xoay chuyển mạch mặt tủ (Selector Switch)'],
+                            ['Đặc tính kỹ thuật', 'Chuyển đổi chế độ hoạt động 2 vị trí / 3 vị trí (tự giữ hoặc tự trả) linh hoạt'],
+                            ['Cấp bảo vệ & Tiêu chuẩn', 'IP65 mặt trước | Tiêu chuẩn IEC/EN 60947-5-1']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'NF22-SA21CO2 - Công tắc xoay 2 vị trí KOINO NF22-SA21CO2 có đèn LED màu cam'],
+                            ['Hãng sản xuất', 'KOINO / Kun Hung Electric (Hàn Quốc)'],
+                            ['Đường kính lắp đặt', 'Ø22'],
+                            ['Chủng loại thiết bị', 'Công tắc xoay chuyển mạch mặt tủ (Selector Switch)'],
+                            ['Đặc tính kỹ thuật', 'Chuyển đổi chế độ hoạt động 2 vị trí / 3 vị trí (tự giữ hoặc tự trả) linh hoạt'],
+                            ['Cấp bảo vệ & Tiêu chuẩn', 'IP65 mặt trước | Tiêu chuẩn IEC/EN 60947-5-1']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'NF22-SA21CR1 - Công tắc xoay 2 vị trí KOINO NF22-SA21CR1 có đèn LED màu đỏ'],
+                            ['Hãng sản xuất', 'KOINO / Kun Hung Electric (Hàn Quốc)'],
+                            ['Đường kính lắp đặt', 'Ø22'],
+                            ['Chủng loại thiết bị', 'Công tắc xoay chuyển mạch mặt tủ (Selector Switch)'],
+                            ['Đặc tính kỹ thuật', 'Chuyển đổi chế độ hoạt động 2 vị trí / 3 vị trí (tự giữ hoặc tự trả) linh hoạt'],
+                            ['Cấp bảo vệ & Tiêu chuẩn', 'IP65 mặt trước | Tiêu chuẩn IEC/EN 60947-5-1']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'NF22-SA21CR2 - Công tắc xoay 2 vị trí KOINO NF22-SA21CR2 có đèn LED màu đỏ'],
+                            ['Hãng sản xuất', 'KOINO / Kun Hung Electric (Hàn Quốc)'],
+                            ['Đường kính lắp đặt', 'Ø22'],
+                            ['Chủng loại thiết bị', 'Công tắc xoay chuyển mạch mặt tủ (Selector Switch)'],
+                            ['Đặc tính kỹ thuật', 'Chuyển đổi chế độ hoạt động 2 vị trí / 3 vị trí (tự giữ hoặc tự trả) linh hoạt'],
+                            ['Cấp bảo vệ & Tiêu chuẩn', 'IP65 mặt trước | Tiêu chuẩn IEC/EN 60947-5-1']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'NF22-SA21CW1 - Công tắc xoay 2 vị trí KOINO NF22-SA21CW1 có đèn LED màu trắng'],
+                            ['Hãng sản xuất', 'KOINO / Kun Hung Electric (Hàn Quốc)'],
+                            ['Đường kính lắp đặt', 'Ø22'],
+                            ['Chủng loại thiết bị', 'Công tắc xoay chuyển mạch mặt tủ (Selector Switch)'],
+                            ['Đặc tính kỹ thuật', 'Chuyển đổi chế độ hoạt động 2 vị trí / 3 vị trí (tự giữ hoặc tự trả) linh hoạt'],
+                            ['Cấp bảo vệ & Tiêu chuẩn', 'IP65 mặt trước | Tiêu chuẩn IEC/EN 60947-5-1']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'NF22-SA21CW2 - Công tắc xoay 2 vị trí KOINO NF22-SA21CW2 có đèn LED màu trắng'],
+                            ['Hãng sản xuất', 'KOINO / Kun Hung Electric (Hàn Quốc)'],
+                            ['Đường kính lắp đặt', 'Ø22'],
+                            ['Chủng loại thiết bị', 'Công tắc xoay chuyển mạch mặt tủ (Selector Switch)'],
+                            ['Đặc tính kỹ thuật', 'Chuyển đổi chế độ hoạt động 2 vị trí / 3 vị trí (tự giữ hoặc tự trả) linh hoạt'],
+                            ['Cấp bảo vệ & Tiêu chuẩn', 'IP65 mặt trước | Tiêu chuẩn IEC/EN 60947-5-1']
+                        ]
+                    ]
+                },
+                // --- Contactor - Fuji - SC Series (Standard) ---
+                'CONTACTOR_FUJI_SC Series (Standard)': {
+                    images: [
+                        'Picture/Contactor/Fuji/SC Series (Standard)/SC-4-0.jpg',
+                        'Picture/Contactor/Fuji/SC Series (Standard)/SC-4-1.jpg',
+                        'Picture/Contactor/Fuji/SC Series (Standard)/SC-5-1.jpg'
+                    ],
+                    specs: [
+                        [
+                            ['Mã sản phẩm', 'SC-4-0 - Khởi động từ 7,5kW Fuji Electric SC-4-0 AC220V 1A| Contactor 1 NO'],
+                            ['Hãng sản xuất', 'Fuji Electric (Nhật Bản)'],
+                            ['Dòng sản phẩm (Series)', 'SC Series (Standard)'],
+                            ['Công suất / Dòng định mức', '7,5kW | 1A'],
+                            ['Điện áp cuộn hút (Coil)', '220V'],
+                            ['Chức năng chính', 'Đóng cắt từ xa mạch động lực 3 pha cho động cơ, bơm, quạt và tải công nghiệp'],
+                            ['Tiêu chuẩn kỹ thuật', 'IEC 60947-4-1 | Tuổi thọ đóng cắt cao, dễ kết hợp Rơ-le nhiệt']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'SC-4-1 - Khởi động từ 11kW Fuji Electric SC-4-1 AC220V 1A| Contactor 1 NO'],
+                            ['Hãng sản xuất', 'Fuji Electric (Nhật Bản)'],
+                            ['Dòng sản phẩm (Series)', 'SC Series (Standard)'],
+                            ['Công suất / Dòng định mức', '11kW | 1A'],
+                            ['Điện áp cuộn hút (Coil)', '220V'],
+                            ['Chức năng chính', 'Đóng cắt từ xa mạch động lực 3 pha cho động cơ, bơm, quạt và tải công nghiệp'],
+                            ['Tiêu chuẩn kỹ thuật', 'IEC 60947-4-1 | Tuổi thọ đóng cắt cao, dễ kết hợp Rơ-le nhiệt']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'SC-5-1 - Khởi động từ 11kW Fuji Electric SC-5-1 AC220V 1A1B| Contactor 1 NO, 1 NC'],
+                            ['Hãng sản xuất', 'Fuji Electric (Nhật Bản)'],
+                            ['Dòng sản phẩm (Series)', 'SC Series (Standard)'],
+                            ['Công suất / Dòng định mức', '11kW | Theo dòng định mức mã SC-5-1'],
+                            ['Điện áp cuộn hút (Coil)', '220V'],
+                            ['Chức năng chính', 'Đóng cắt từ xa mạch động lực 3 pha cho động cơ, bơm, quạt và tải công nghiệp'],
+                            ['Tiêu chuẩn kỹ thuật', 'IEC 60947-4-1 | Tuổi thọ đóng cắt cao, dễ kết hợp Rơ-le nhiệt']
+                        ]
+                    ]
+                },
+                // --- Contactor - Fuji - SC-N Series (High Power) ---
+                'CONTACTOR_FUJI_SC-N Series (High Power)': {
+                    images: [
+                        'Picture/Contactor/Fuji/SC-N Series (High Power)/AC220V.jpg',
+                        'Picture/Contactor/Fuji/SC-N Series (High Power)/SC-N10.jpg',
+                        'Picture/Contactor/Fuji/SC-N Series (High Power)/SC-N11.jpg',
+                        'Picture/Contactor/Fuji/SC-N Series (High Power)/SC-N12.jpg',
+                        'Picture/Contactor/Fuji/SC-N Series (High Power)/SC-N14.jpg',
+                        'Picture/Contactor/Fuji/SC-N Series (High Power)/SC-N16.jpg',
+                        'Picture/Contactor/Fuji/SC-N Series (High Power)/SC-N6.jpg',
+                        'Picture/Contactor/Fuji/SC-N Series (High Power)/SC-N7.jpg',
+                        'Picture/Contactor/Fuji/SC-N Series (High Power)/SC-N8.jpg'
+                    ],
+                    specs: [
+                        [
+                            ['Mã sản phẩm', 'AC220V - Khởi động từ 40kW Fuji Electric SC-N4 AC220V| Contactor 2 NO, 2 NC'],
+                            ['Hãng sản xuất', 'Fuji Electric (Nhật Bản)'],
+                            ['Dòng sản phẩm (Series)', 'SC-N Series (High Power)'],
+                            ['Công suất / Dòng định mức', '40kW | Theo dòng định mức mã AC220V'],
+                            ['Điện áp cuộn hút (Coil)', '220V'],
+                            ['Chức năng chính', 'Đóng cắt từ xa mạch động lực 3 pha cho động cơ, bơm, quạt và tải công nghiệp'],
+                            ['Tiêu chuẩn kỹ thuật', 'IEC 60947-4-1 | Tuổi thọ đóng cắt cao, dễ kết hợp Rơ-le nhiệt']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'SC-N10 - Khởi động từ 110kW Fuji Electric SC-N10| Contactor 2 NO, 2 NC'],
+                            ['Hãng sản xuất', 'Fuji Electric (Nhật Bản)'],
+                            ['Dòng sản phẩm (Series)', 'SC-N Series (High Power)'],
+                            ['Công suất / Dòng định mức', '110kW | Theo dòng định mức mã SC-N10'],
+                            ['Điện áp cuộn hút (Coil)', 'Theo thông số tiêu chuẩn của mã thiết bị'],
+                            ['Chức năng chính', 'Đóng cắt từ xa mạch động lực 3 pha cho động cơ, bơm, quạt và tải công nghiệp'],
+                            ['Tiêu chuẩn kỹ thuật', 'IEC 60947-4-1 | Tuổi thọ đóng cắt cao, dễ kết hợp Rơ-le nhiệt']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'SC-N11 - Khởi động từ 160kW Fuji Electric SC-N11| Contactor 2 NO, 2 NC'],
+                            ['Hãng sản xuất', 'Fuji Electric (Nhật Bản)'],
+                            ['Dòng sản phẩm (Series)', 'SC-N Series (High Power)'],
+                            ['Công suất / Dòng định mức', '160kW | Theo dòng định mức mã SC-N11'],
+                            ['Điện áp cuộn hút (Coil)', 'Theo thông số tiêu chuẩn của mã thiết bị'],
+                            ['Chức năng chính', 'Đóng cắt từ xa mạch động lực 3 pha cho động cơ, bơm, quạt và tải công nghiệp'],
+                            ['Tiêu chuẩn kỹ thuật', 'IEC 60947-4-1 | Tuổi thọ đóng cắt cao, dễ kết hợp Rơ-le nhiệt']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'SC-N12 - Khởi động từ 220kW Fuji Electric SC-N12| Contactor 2 NO, 2 NC'],
+                            ['Hãng sản xuất', 'Fuji Electric (Nhật Bản)'],
+                            ['Dòng sản phẩm (Series)', 'SC-N Series (High Power)'],
+                            ['Công suất / Dòng định mức', '220kW | Theo dòng định mức mã SC-N12'],
+                            ['Điện áp cuộn hút (Coil)', 'Theo thông số tiêu chuẩn của mã thiết bị'],
+                            ['Chức năng chính', 'Đóng cắt từ xa mạch động lực 3 pha cho động cơ, bơm, quạt và tải công nghiệp'],
+                            ['Tiêu chuẩn kỹ thuật', 'IEC 60947-4-1 | Tuổi thọ đóng cắt cao, dễ kết hợp Rơ-le nhiệt']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'SC-N14 - Khởi động từ 315kW Fuji Electric SC-N14| Contactor 2 NO, 2 NC'],
+                            ['Hãng sản xuất', 'Fuji Electric (Nhật Bản)'],
+                            ['Dòng sản phẩm (Series)', 'SC-N Series (High Power)'],
+                            ['Công suất / Dòng định mức', '315kW | Theo dòng định mức mã SC-N14'],
+                            ['Điện áp cuộn hút (Coil)', 'Theo thông số tiêu chuẩn của mã thiết bị'],
+                            ['Chức năng chính', 'Đóng cắt từ xa mạch động lực 3 pha cho động cơ, bơm, quạt và tải công nghiệp'],
+                            ['Tiêu chuẩn kỹ thuật', 'IEC 60947-4-1 | Tuổi thọ đóng cắt cao, dễ kết hợp Rơ-le nhiệt']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'SC-N16 - Khởi động từ 440kW Fuji Electric SC-N16| Contactor 2 NO, 2 NC'],
+                            ['Hãng sản xuất', 'Fuji Electric (Nhật Bản)'],
+                            ['Dòng sản phẩm (Series)', 'SC-N Series (High Power)'],
+                            ['Công suất / Dòng định mức', '440kW | Theo dòng định mức mã SC-N16'],
+                            ['Điện áp cuộn hút (Coil)', 'Theo thông số tiêu chuẩn của mã thiết bị'],
+                            ['Chức năng chính', 'Đóng cắt từ xa mạch động lực 3 pha cho động cơ, bơm, quạt và tải công nghiệp'],
+                            ['Tiêu chuẩn kỹ thuật', 'IEC 60947-4-1 | Tuổi thọ đóng cắt cao, dễ kết hợp Rơ-le nhiệt']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'SC-N6 - Khởi động từ 60kW Fuji Electric SC-N6| Contactor 2 NO, 2 NC'],
+                            ['Hãng sản xuất', 'Fuji Electric (Nhật Bản)'],
+                            ['Dòng sản phẩm (Series)', 'SC-N Series (High Power)'],
+                            ['Công suất / Dòng định mức', '60kW | Theo dòng định mức mã SC-N6'],
+                            ['Điện áp cuộn hút (Coil)', 'Theo thông số tiêu chuẩn của mã thiết bị'],
+                            ['Chức năng chính', 'Đóng cắt từ xa mạch động lực 3 pha cho động cơ, bơm, quạt và tải công nghiệp'],
+                            ['Tiêu chuẩn kỹ thuật', 'IEC 60947-4-1 | Tuổi thọ đóng cắt cao, dễ kết hợp Rơ-le nhiệt']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'SC-N7 - Khởi động từ 75kW Fuji Electric SC-N7| Contactor 2 NO, 2 NC'],
+                            ['Hãng sản xuất', 'Fuji Electric (Nhật Bản)'],
+                            ['Dòng sản phẩm (Series)', 'SC-N Series (High Power)'],
+                            ['Công suất / Dòng định mức', '75kW | Theo dòng định mức mã SC-N7'],
+                            ['Điện áp cuộn hút (Coil)', 'Theo thông số tiêu chuẩn của mã thiết bị'],
+                            ['Chức năng chính', 'Đóng cắt từ xa mạch động lực 3 pha cho động cơ, bơm, quạt và tải công nghiệp'],
+                            ['Tiêu chuẩn kỹ thuật', 'IEC 60947-4-1 | Tuổi thọ đóng cắt cao, dễ kết hợp Rơ-le nhiệt']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'SC-N8 - Khởi động từ 90kW Fuji Electric SC-N8| Contactor 2 NO, 2 NC'],
+                            ['Hãng sản xuất', 'Fuji Electric (Nhật Bản)'],
+                            ['Dòng sản phẩm (Series)', 'SC-N Series (High Power)'],
+                            ['Công suất / Dòng định mức', '90kW | Theo dòng định mức mã SC-N8'],
+                            ['Điện áp cuộn hút (Coil)', 'Theo thông số tiêu chuẩn của mã thiết bị'],
+                            ['Chức năng chính', 'Đóng cắt từ xa mạch động lực 3 pha cho động cơ, bơm, quạt và tải công nghiệp'],
+                            ['Tiêu chuẩn kỹ thuật', 'IEC 60947-4-1 | Tuổi thọ đóng cắt cao, dễ kết hợp Rơ-le nhiệt']
+                        ]
+                    ]
+                },
+                // --- DenBao - Autonics - L3R Series (Ø30) ---
+                'DENBAO_AUTONICS_L3R Series (Ø30)': {
+                    images: [
+                        'Picture/DenBao/Autonics/L3R Series (Ø30)/L3RF-L3G.jpg',
+                        'Picture/DenBao/Autonics/L3R Series (Ø30)/L3RF-L3GD.jpg',
+                        'Picture/DenBao/Autonics/L3R Series (Ø30)/L3RF-L3GDM.jpg',
+                        'Picture/DenBao/Autonics/L3R Series (Ø30)/L3RF-L3GL.jpg',
+                        'Picture/DenBao/Autonics/L3R Series (Ø30)/L3RF-L3GLM.jpg',
+                        'Picture/DenBao/Autonics/L3R Series (Ø30)/L3RF-L3R.jpg',
+                        'Picture/DenBao/Autonics/L3R Series (Ø30)/L3RF-L3RD.jpg',
+                        'Picture/DenBao/Autonics/L3R Series (Ø30)/L3RF-L3RDM.jpg',
+                        'Picture/DenBao/Autonics/L3R Series (Ø30)/L3RF-L3RL.jpg',
+                        'Picture/DenBao/Autonics/L3R Series (Ø30)/L3RF-L3RLM.jpg',
+                        'Picture/DenBao/Autonics/L3R Series (Ø30)/L3RF-L3W.jpg',
+                        'Picture/DenBao/Autonics/L3R Series (Ø30)/L3RF-L3WD.jpg',
+                        'Picture/DenBao/Autonics/L3R Series (Ø30)/L3RF-L3WDM.jpg',
+                        'Picture/DenBao/Autonics/L3R Series (Ø30)/L3RF-L3WL.jpg',
+                        'Picture/DenBao/Autonics/L3R Series (Ø30)/L3RF-L3WLM.jpg',
+                        'Picture/DenBao/Autonics/L3R Series (Ø30)/L3RF-L3Y.jpg',
+                        'Picture/DenBao/Autonics/L3R Series (Ø30)/L3RF-L3YD.jpg',
+                        'Picture/DenBao/Autonics/L3R Series (Ø30)/L3RF-L3YDM.jpg',
+                        'Picture/DenBao/Autonics/L3R Series (Ø30)/L3RF-L3YL.jpg',
+                        'Picture/DenBao/Autonics/L3R Series (Ø30)/L3RF-L3YLM.jpg',
+                        'Picture/DenBao/Autonics/L3R Series (Ø30)/L3RFU-L3B.jpg',
+                        'Picture/DenBao/Autonics/L3R Series (Ø30)/L3RFU-L3G.jpg',
+                        'Picture/DenBao/Autonics/L3R Series (Ø30)/L3RFU-L3R.jpg',
+                        'Picture/DenBao/Autonics/L3R Series (Ø30)/L3RFU-L3W.jpg',
+                        'Picture/DenBao/Autonics/L3R Series (Ø30)/L3RFU-L3Y.jpg'
+                    ],
+                    specs: [
+                        [
+                            ['Mã sản phẩm', 'L3RF-L3G - Đèn báo phi 30 có lỗ lắp đặt Autonics L3RF-L3G'],
+                            ['Hãng sản xuất', 'Autonics (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'L3R Series (Ø30)'],
+                            ['Điện áp định mức', 'Theo thông số tiêu chuẩn của mã thiết bị'],
+                            ['Chủng loại thiết bị', 'Đèn báo trạng thái tủ điện công nghiệp (Pilot Lamp)'],
+                            ['Công nghệ & Bảo vệ', 'Đèn LED độ sáng cao, tiết kiệm điện, tuổi thọ > 30.000 giờ | IP65']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'L3RF-L3GD - Đèn báo phi 30 có lỗ lắp đặt Autonics L3RF-L3GD'],
+                            ['Hãng sản xuất', 'Autonics (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'L3R Series (Ø30)'],
+                            ['Điện áp định mức', 'Theo thông số tiêu chuẩn của mã thiết bị'],
+                            ['Chủng loại thiết bị', 'Đèn báo trạng thái tủ điện công nghiệp (Pilot Lamp)'],
+                            ['Công nghệ & Bảo vệ', 'Đèn LED độ sáng cao, tiết kiệm điện, tuổi thọ > 30.000 giờ | IP65']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'L3RF-L3GDM - Đèn báo phi 30 có lỗ lắp đặt Autonics L3RF-L3GDM'],
+                            ['Hãng sản xuất', 'Autonics (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'L3R Series (Ø30)'],
+                            ['Điện áp định mức', 'Theo thông số tiêu chuẩn của mã thiết bị'],
+                            ['Chủng loại thiết bị', 'Đèn báo trạng thái tủ điện công nghiệp (Pilot Lamp)'],
+                            ['Công nghệ & Bảo vệ', 'Đèn LED độ sáng cao, tiết kiệm điện, tuổi thọ > 30.000 giờ | IP65']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'L3RF-L3GL - Đèn báo phi 30 có lỗ lắp đặt Autonics L3RF-L3GL'],
+                            ['Hãng sản xuất', 'Autonics (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'L3R Series (Ø30)'],
+                            ['Điện áp định mức', 'Theo thông số tiêu chuẩn của mã thiết bị'],
+                            ['Chủng loại thiết bị', 'Đèn báo trạng thái tủ điện công nghiệp (Pilot Lamp)'],
+                            ['Công nghệ & Bảo vệ', 'Đèn LED độ sáng cao, tiết kiệm điện, tuổi thọ > 30.000 giờ | IP65']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'L3RF-L3GLM - Đèn báo phi 30 có lỗ lắp đặt Autonics L3RF-L3GLM'],
+                            ['Hãng sản xuất', 'Autonics (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'L3R Series (Ø30)'],
+                            ['Điện áp định mức', 'Theo thông số tiêu chuẩn của mã thiết bị'],
+                            ['Chủng loại thiết bị', 'Đèn báo trạng thái tủ điện công nghiệp (Pilot Lamp)'],
+                            ['Công nghệ & Bảo vệ', 'Đèn LED độ sáng cao, tiết kiệm điện, tuổi thọ > 30.000 giờ | IP65']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'L3RF-L3R - Đèn báo phi 30 có lỗ lắp đặt Autonics L3RF-L3R'],
+                            ['Hãng sản xuất', 'Autonics (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'L3R Series (Ø30)'],
+                            ['Điện áp định mức', 'Theo thông số tiêu chuẩn của mã thiết bị'],
+                            ['Chủng loại thiết bị', 'Đèn báo trạng thái tủ điện công nghiệp (Pilot Lamp)'],
+                            ['Công nghệ & Bảo vệ', 'Đèn LED độ sáng cao, tiết kiệm điện, tuổi thọ > 30.000 giờ | IP65']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'L3RF-L3RD - Đèn báo phi 30 có lỗ lắp đặt Autonics L3RF-L3RD'],
+                            ['Hãng sản xuất', 'Autonics (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'L3R Series (Ø30)'],
+                            ['Điện áp định mức', 'Theo thông số tiêu chuẩn của mã thiết bị'],
+                            ['Chủng loại thiết bị', 'Đèn báo trạng thái tủ điện công nghiệp (Pilot Lamp)'],
+                            ['Công nghệ & Bảo vệ', 'Đèn LED độ sáng cao, tiết kiệm điện, tuổi thọ > 30.000 giờ | IP65']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'L3RF-L3RDM - Đèn báo phi 30 có lỗ lắp đặt Autonics L3RF-L3RDM'],
+                            ['Hãng sản xuất', 'Autonics (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'L3R Series (Ø30)'],
+                            ['Điện áp định mức', 'Theo thông số tiêu chuẩn của mã thiết bị'],
+                            ['Chủng loại thiết bị', 'Đèn báo trạng thái tủ điện công nghiệp (Pilot Lamp)'],
+                            ['Công nghệ & Bảo vệ', 'Đèn LED độ sáng cao, tiết kiệm điện, tuổi thọ > 30.000 giờ | IP65']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'L3RF-L3RL - Đèn báo phi 30 có lỗ lắp đặt Autonics L3RF-L3RL'],
+                            ['Hãng sản xuất', 'Autonics (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'L3R Series (Ø30)'],
+                            ['Điện áp định mức', 'Theo thông số tiêu chuẩn của mã thiết bị'],
+                            ['Chủng loại thiết bị', 'Đèn báo trạng thái tủ điện công nghiệp (Pilot Lamp)'],
+                            ['Công nghệ & Bảo vệ', 'Đèn LED độ sáng cao, tiết kiệm điện, tuổi thọ > 30.000 giờ | IP65']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'L3RF-L3RLM - Đèn báo phi 30 có lỗ lắp đặt Autonics L3RF-L3RLM'],
+                            ['Hãng sản xuất', 'Autonics (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'L3R Series (Ø30)'],
+                            ['Điện áp định mức', 'Theo thông số tiêu chuẩn của mã thiết bị'],
+                            ['Chủng loại thiết bị', 'Đèn báo trạng thái tủ điện công nghiệp (Pilot Lamp)'],
+                            ['Công nghệ & Bảo vệ', 'Đèn LED độ sáng cao, tiết kiệm điện, tuổi thọ > 30.000 giờ | IP65']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'L3RF-L3W - Đèn báo phi 30 có lỗ lắp đặt Autonics L3RF-L3W'],
+                            ['Hãng sản xuất', 'Autonics (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'L3R Series (Ø30)'],
+                            ['Điện áp định mức', 'Theo thông số tiêu chuẩn của mã thiết bị'],
+                            ['Chủng loại thiết bị', 'Đèn báo trạng thái tủ điện công nghiệp (Pilot Lamp)'],
+                            ['Công nghệ & Bảo vệ', 'Đèn LED độ sáng cao, tiết kiệm điện, tuổi thọ > 30.000 giờ | IP65']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'L3RF-L3WD - Đèn báo phi 30 có lỗ lắp đặt Autonics L3RF-L3WD'],
+                            ['Hãng sản xuất', 'Autonics (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'L3R Series (Ø30)'],
+                            ['Điện áp định mức', 'Theo thông số tiêu chuẩn của mã thiết bị'],
+                            ['Chủng loại thiết bị', 'Đèn báo trạng thái tủ điện công nghiệp (Pilot Lamp)'],
+                            ['Công nghệ & Bảo vệ', 'Đèn LED độ sáng cao, tiết kiệm điện, tuổi thọ > 30.000 giờ | IP65']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'L3RF-L3WDM - Đèn báo phi 30 có lỗ lắp đặt Autonics L3RF-L3WDM'],
+                            ['Hãng sản xuất', 'Autonics (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'L3R Series (Ø30)'],
+                            ['Điện áp định mức', 'Theo thông số tiêu chuẩn của mã thiết bị'],
+                            ['Chủng loại thiết bị', 'Đèn báo trạng thái tủ điện công nghiệp (Pilot Lamp)'],
+                            ['Công nghệ & Bảo vệ', 'Đèn LED độ sáng cao, tiết kiệm điện, tuổi thọ > 30.000 giờ | IP65']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'L3RF-L3WL - Đèn báo phi 30 có lỗ lắp đặt Autonics L3RF-L3WL'],
+                            ['Hãng sản xuất', 'Autonics (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'L3R Series (Ø30)'],
+                            ['Điện áp định mức', 'Theo thông số tiêu chuẩn của mã thiết bị'],
+                            ['Chủng loại thiết bị', 'Đèn báo trạng thái tủ điện công nghiệp (Pilot Lamp)'],
+                            ['Công nghệ & Bảo vệ', 'Đèn LED độ sáng cao, tiết kiệm điện, tuổi thọ > 30.000 giờ | IP65']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'L3RF-L3WLM - Đèn báo phi 30 có lỗ lắp đặt Autonics L3RF-L3WLM'],
+                            ['Hãng sản xuất', 'Autonics (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'L3R Series (Ø30)'],
+                            ['Điện áp định mức', 'Theo thông số tiêu chuẩn của mã thiết bị'],
+                            ['Chủng loại thiết bị', 'Đèn báo trạng thái tủ điện công nghiệp (Pilot Lamp)'],
+                            ['Công nghệ & Bảo vệ', 'Đèn LED độ sáng cao, tiết kiệm điện, tuổi thọ > 30.000 giờ | IP65']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'L3RF-L3Y - Đèn báo phi 30 có lỗ lắp đặt Autonics L3RF-L3Y'],
+                            ['Hãng sản xuất', 'Autonics (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'L3R Series (Ø30)'],
+                            ['Điện áp định mức', 'Theo thông số tiêu chuẩn của mã thiết bị'],
+                            ['Chủng loại thiết bị', 'Đèn báo trạng thái tủ điện công nghiệp (Pilot Lamp)'],
+                            ['Công nghệ & Bảo vệ', 'Đèn LED độ sáng cao, tiết kiệm điện, tuổi thọ > 30.000 giờ | IP65']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'L3RF-L3YD - Đèn báo phi 30 có lỗ lắp đặt Autonics L3RF-L3YD'],
+                            ['Hãng sản xuất', 'Autonics (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'L3R Series (Ø30)'],
+                            ['Điện áp định mức', 'Theo thông số tiêu chuẩn của mã thiết bị'],
+                            ['Chủng loại thiết bị', 'Đèn báo trạng thái tủ điện công nghiệp (Pilot Lamp)'],
+                            ['Công nghệ & Bảo vệ', 'Đèn LED độ sáng cao, tiết kiệm điện, tuổi thọ > 30.000 giờ | IP65']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'L3RF-L3YDM - Đèn báo phi 30 có lỗ lắp đặt Autonics L3RF-L3YDM'],
+                            ['Hãng sản xuất', 'Autonics (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'L3R Series (Ø30)'],
+                            ['Điện áp định mức', 'Theo thông số tiêu chuẩn của mã thiết bị'],
+                            ['Chủng loại thiết bị', 'Đèn báo trạng thái tủ điện công nghiệp (Pilot Lamp)'],
+                            ['Công nghệ & Bảo vệ', 'Đèn LED độ sáng cao, tiết kiệm điện, tuổi thọ > 30.000 giờ | IP65']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'L3RF-L3YL - Đèn báo phi 30 có lỗ lắp đặt Autonics L3RF-L3YL'],
+                            ['Hãng sản xuất', 'Autonics (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'L3R Series (Ø30)'],
+                            ['Điện áp định mức', 'Theo thông số tiêu chuẩn của mã thiết bị'],
+                            ['Chủng loại thiết bị', 'Đèn báo trạng thái tủ điện công nghiệp (Pilot Lamp)'],
+                            ['Công nghệ & Bảo vệ', 'Đèn LED độ sáng cao, tiết kiệm điện, tuổi thọ > 30.000 giờ | IP65']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'L3RF-L3YLM - Đèn báo phi 30 có lỗ lắp đặt Autonics L3RF-L3YLM'],
+                            ['Hãng sản xuất', 'Autonics (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'L3R Series (Ø30)'],
+                            ['Điện áp định mức', 'Theo thông số tiêu chuẩn của mã thiết bị'],
+                            ['Chủng loại thiết bị', 'Đèn báo trạng thái tủ điện công nghiệp (Pilot Lamp)'],
+                            ['Công nghệ & Bảo vệ', 'Đèn LED độ sáng cao, tiết kiệm điện, tuổi thọ > 30.000 giờ | IP65']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'L3RFU-L3B - Đèn báo phi 30 có lỗ lắp đặt Autonics L3RFU-L3B'],
+                            ['Hãng sản xuất', 'Autonics (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'L3R Series (Ø30)'],
+                            ['Điện áp định mức', 'Theo thông số tiêu chuẩn của mã thiết bị'],
+                            ['Chủng loại thiết bị', 'Đèn báo trạng thái tủ điện công nghiệp (Pilot Lamp)'],
+                            ['Công nghệ & Bảo vệ', 'Đèn LED độ sáng cao, tiết kiệm điện, tuổi thọ > 30.000 giờ | IP65']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'L3RFU-L3G - Đèn báo phi 30 có lỗ lắp đặt Autonics L3RFU-L3G'],
+                            ['Hãng sản xuất', 'Autonics (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'L3R Series (Ø30)'],
+                            ['Điện áp định mức', 'Theo thông số tiêu chuẩn của mã thiết bị'],
+                            ['Chủng loại thiết bị', 'Đèn báo trạng thái tủ điện công nghiệp (Pilot Lamp)'],
+                            ['Công nghệ & Bảo vệ', 'Đèn LED độ sáng cao, tiết kiệm điện, tuổi thọ > 30.000 giờ | IP65']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'L3RFU-L3R - Đèn báo phi 30 có lỗ lắp đặt Autonics L3RFU-L3R'],
+                            ['Hãng sản xuất', 'Autonics (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'L3R Series (Ø30)'],
+                            ['Điện áp định mức', 'Theo thông số tiêu chuẩn của mã thiết bị'],
+                            ['Chủng loại thiết bị', 'Đèn báo trạng thái tủ điện công nghiệp (Pilot Lamp)'],
+                            ['Công nghệ & Bảo vệ', 'Đèn LED độ sáng cao, tiết kiệm điện, tuổi thọ > 30.000 giờ | IP65']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'L3RFU-L3W - Đèn báo phi 30 có lỗ lắp đặt Autonics L3RFU-L3W'],
+                            ['Hãng sản xuất', 'Autonics (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'L3R Series (Ø30)'],
+                            ['Điện áp định mức', 'Theo thông số tiêu chuẩn của mã thiết bị'],
+                            ['Chủng loại thiết bị', 'Đèn báo trạng thái tủ điện công nghiệp (Pilot Lamp)'],
+                            ['Công nghệ & Bảo vệ', 'Đèn LED độ sáng cao, tiết kiệm điện, tuổi thọ > 30.000 giờ | IP65']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'L3RFU-L3Y - Đèn báo phi 30 có lỗ lắp đặt Autonics L3RFU-L3Y'],
+                            ['Hãng sản xuất', 'Autonics (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'L3R Series (Ø30)'],
+                            ['Điện áp định mức', 'Theo thông số tiêu chuẩn của mã thiết bị'],
+                            ['Chủng loại thiết bị', 'Đèn báo trạng thái tủ điện công nghiệp (Pilot Lamp)'],
+                            ['Công nghệ & Bảo vệ', 'Đèn LED độ sáng cao, tiết kiệm điện, tuổi thọ > 30.000 giờ | IP65']
+                        ]
+                    ]
+                },
+                // --- DenBao - CHINT - ND16 Series (Ø22) ---
+                'DENBAO_CHINT_ND16 Series (Ø22)': {
+                    images: [
+                        'Picture/DenBao/CHINT/ND16 Series (Ø22)/ND16-22BS-2.jpg',
+                        'Picture/DenBao/CHINT/ND16 Series (Ø22)/ND16-22BS-4.jpg',
+                        'Picture/DenBao/CHINT/ND16 Series (Ø22)/ND16-22C-2.jpg',
+                        'Picture/DenBao/CHINT/ND16 Series (Ø22)/ND16-22C-4.jpg',
+                        'Picture/DenBao/CHINT/ND16 Series (Ø22)/ND16-22CS-2.jpg',
+                        'Picture/DenBao/CHINT/ND16 Series (Ø22)/ND16-22CS-4.jpg',
+                        'Picture/DenBao/CHINT/ND16 Series (Ø22)/ND16-22D-2.jpg',
+                        'Picture/DenBao/CHINT/ND16 Series (Ø22)/ND16-22D-4.jpg',
+                        'Picture/DenBao/CHINT/ND16 Series (Ø22)/ND16-22DS-2.jpg',
+                        'Picture/DenBao/CHINT/ND16 Series (Ø22)/ND16-22DS-4.jpg',
+                        'Picture/DenBao/CHINT/ND16 Series (Ø22)/ND16-22FS.jpg',
+                        'Picture/DenBao/CHINT/ND16 Series (Ø22)/ND9-1-G.jpg',
+                        'Picture/DenBao/CHINT/ND16 Series (Ø22)/ND9-1-R.jpg',
+                        'Picture/DenBao/CHINT/ND16 Series (Ø22)/ND9-1-Y.jpg',
+                        'Picture/DenBao/CHINT/ND16 Series (Ø22)/ND9-2-G.jpg',
+                        'Picture/DenBao/CHINT/ND16 Series (Ø22)/ND9-2-R.jpg',
+                        'Picture/DenBao/CHINT/ND16 Series (Ø22)/ND9-2-Y.jpg'
+                    ],
+                    specs: [
+                        [
+                            ['Mã sản phẩm', 'ND16-22BS-2 - Đèn báo CHINT ND16-22BS/2 24V YEL màu vàng'],
+                            ['Hãng sản xuất', 'CHINT Electric (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'ND16 Series (Ø22)'],
+                            ['Điện áp định mức', '24V'],
+                            ['Chủng loại thiết bị', 'Đèn báo trạng thái tủ điện công nghiệp (Pilot Lamp)'],
+                            ['Công nghệ & Bảo vệ', 'Đèn LED độ sáng cao, tiết kiệm điện, tuổi thọ > 30.000 giờ | IP65']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'ND16-22BS-4 - Đèn báo CHINT ND16-22BS/4 110V YEL màu vàng'],
+                            ['Hãng sản xuất', 'CHINT Electric (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'ND16 Series (Ø22)'],
+                            ['Điện áp định mức', '110V'],
+                            ['Chủng loại thiết bị', 'Đèn báo trạng thái tủ điện công nghiệp (Pilot Lamp)'],
+                            ['Công nghệ & Bảo vệ', 'Đèn LED độ sáng cao, tiết kiệm điện, tuổi thọ > 30.000 giờ | IP65']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'ND16-22C-2 - Đèn báo CHINT ND16-22C/2 24V yellow màu vàng'],
+                            ['Hãng sản xuất', 'CHINT Electric (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'ND16 Series (Ø22)'],
+                            ['Điện áp định mức', '24V'],
+                            ['Chủng loại thiết bị', 'Đèn báo trạng thái tủ điện công nghiệp (Pilot Lamp)'],
+                            ['Công nghệ & Bảo vệ', 'Đèn LED độ sáng cao, tiết kiệm điện, tuổi thọ > 30.000 giờ | IP65']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'ND16-22C-4 - Đèn báo CHINT ND16-22C/4 110V YEL màu vàng'],
+                            ['Hãng sản xuất', 'CHINT Electric (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'ND16 Series (Ø22)'],
+                            ['Điện áp định mức', '110V'],
+                            ['Chủng loại thiết bị', 'Đèn báo trạng thái tủ điện công nghiệp (Pilot Lamp)'],
+                            ['Công nghệ & Bảo vệ', 'Đèn LED độ sáng cao, tiết kiệm điện, tuổi thọ > 30.000 giờ | IP65']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'ND16-22CS-2 - Đèn báo CHINT ND16-22CS/2 24V WHT màu trắng'],
+                            ['Hãng sản xuất', 'CHINT Electric (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'ND16 Series (Ø22)'],
+                            ['Điện áp định mức', '24V'],
+                            ['Chủng loại thiết bị', 'Đèn báo trạng thái tủ điện công nghiệp (Pilot Lamp)'],
+                            ['Công nghệ & Bảo vệ', 'Đèn LED độ sáng cao, tiết kiệm điện, tuổi thọ > 30.000 giờ | IP65']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'ND16-22CS-4 - Đèn báo CHINT ND16-22CS/4 110V YEL màu vàng'],
+                            ['Hãng sản xuất', 'CHINT Electric (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'ND16 Series (Ø22)'],
+                            ['Điện áp định mức', '110V'],
+                            ['Chủng loại thiết bị', 'Đèn báo trạng thái tủ điện công nghiệp (Pilot Lamp)'],
+                            ['Công nghệ & Bảo vệ', 'Đèn LED độ sáng cao, tiết kiệm điện, tuổi thọ > 30.000 giờ | IP65']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'ND16-22D-2 - Đèn báo CHINT ND16-22D/2 24V YEL màu vàng'],
+                            ['Hãng sản xuất', 'CHINT Electric (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'ND16 Series (Ø22)'],
+                            ['Điện áp định mức', '24V'],
+                            ['Chủng loại thiết bị', 'Đèn báo trạng thái tủ điện công nghiệp (Pilot Lamp)'],
+                            ['Công nghệ & Bảo vệ', 'Đèn LED độ sáng cao, tiết kiệm điện, tuổi thọ > 30.000 giờ | IP65']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'ND16-22D-4 - Đèn báo CHINT ND16-22D/4 110V YEL màu vàng'],
+                            ['Hãng sản xuất', 'CHINT Electric (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'ND16 Series (Ø22)'],
+                            ['Điện áp định mức', '110V'],
+                            ['Chủng loại thiết bị', 'Đèn báo trạng thái tủ điện công nghiệp (Pilot Lamp)'],
+                            ['Công nghệ & Bảo vệ', 'Đèn LED độ sáng cao, tiết kiệm điện, tuổi thọ > 30.000 giờ | IP65']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'ND16-22DS-2 - Đèn báo CHINT ND16-22DS/2 24V YEL màu vàng'],
+                            ['Hãng sản xuất', 'CHINT Electric (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'ND16 Series (Ø22)'],
+                            ['Điện áp định mức', '24V'],
+                            ['Chủng loại thiết bị', 'Đèn báo trạng thái tủ điện công nghiệp (Pilot Lamp)'],
+                            ['Công nghệ & Bảo vệ', 'Đèn LED độ sáng cao, tiết kiệm điện, tuổi thọ > 30.000 giờ | IP65']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'ND16-22DS-4 - Đèn báo CHINT ND16-22DS/4 220V YEL màu vàng'],
+                            ['Hãng sản xuất', 'CHINT Electric (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'ND16 Series (Ø22)'],
+                            ['Điện áp định mức', '220V'],
+                            ['Chủng loại thiết bị', 'Đèn báo trạng thái tủ điện công nghiệp (Pilot Lamp)'],
+                            ['Công nghệ & Bảo vệ', 'Đèn LED độ sáng cao, tiết kiệm điện, tuổi thọ > 30.000 giờ | IP65']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'ND16-22FS - Đèn báo có còi CHINT ND16-22FS AC/DC 24V RED màu đỏ'],
+                            ['Hãng sản xuất', 'CHINT Electric (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'ND16 Series (Ø22)'],
+                            ['Điện áp định mức', '24V'],
+                            ['Chủng loại thiết bị', 'Đèn báo trạng thái tủ điện công nghiệp (Pilot Lamp)'],
+                            ['Công nghệ & Bảo vệ', 'Đèn LED độ sáng cao, tiết kiệm điện, tuổi thọ > 30.000 giờ | IP65']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'ND9-1-G - Đèn báo 1 pha CHINT ND9-1/G 230V gắn thanh ray'],
+                            ['Hãng sản xuất', 'CHINT Electric (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'ND16 Series (Ø22)'],
+                            ['Điện áp định mức', '230V'],
+                            ['Chủng loại thiết bị', 'Đèn báo trạng thái tủ điện công nghiệp (Pilot Lamp)'],
+                            ['Công nghệ & Bảo vệ', 'Đèn LED độ sáng cao, tiết kiệm điện, tuổi thọ > 30.000 giờ | IP65']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'ND9-1-R - Đèn báo 1 pha CHINT ND9-1/R 230V gắn thanh ray'],
+                            ['Hãng sản xuất', 'CHINT Electric (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'ND16 Series (Ø22)'],
+                            ['Điện áp định mức', '230V'],
+                            ['Chủng loại thiết bị', 'Đèn báo trạng thái tủ điện công nghiệp (Pilot Lamp)'],
+                            ['Công nghệ & Bảo vệ', 'Đèn LED độ sáng cao, tiết kiệm điện, tuổi thọ > 30.000 giờ | IP65']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'ND9-1-Y - Đèn báo 1 pha CHINT ND9-1/Y 230V gắn thanh ray'],
+                            ['Hãng sản xuất', 'CHINT Electric (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'ND16 Series (Ø22)'],
+                            ['Điện áp định mức', '230V'],
+                            ['Chủng loại thiết bị', 'Đèn báo trạng thái tủ điện công nghiệp (Pilot Lamp)'],
+                            ['Công nghệ & Bảo vệ', 'Đèn LED độ sáng cao, tiết kiệm điện, tuổi thọ > 30.000 giờ | IP65']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'ND9-2-G - Đèn báo 2 pha CHINT ND9-2/G 230V gắn thanh ray'],
+                            ['Hãng sản xuất', 'CHINT Electric (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'ND16 Series (Ø22)'],
+                            ['Điện áp định mức', '230V'],
+                            ['Chủng loại thiết bị', 'Đèn báo trạng thái tủ điện công nghiệp (Pilot Lamp)'],
+                            ['Công nghệ & Bảo vệ', 'Đèn LED độ sáng cao, tiết kiệm điện, tuổi thọ > 30.000 giờ | IP65']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'ND9-2-R - Đèn báo 2 pha CHINT ND9-2/R 230V gắn thanh ray'],
+                            ['Hãng sản xuất', 'CHINT Electric (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'ND16 Series (Ø22)'],
+                            ['Điện áp định mức', '230V'],
+                            ['Chủng loại thiết bị', 'Đèn báo trạng thái tủ điện công nghiệp (Pilot Lamp)'],
+                            ['Công nghệ & Bảo vệ', 'Đèn LED độ sáng cao, tiết kiệm điện, tuổi thọ > 30.000 giờ | IP65']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'ND9-2-Y - Đèn báo 2 pha CHINT ND9-2/Y 230V gắn thanh ray'],
+                            ['Hãng sản xuất', 'CHINT Electric (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'ND16 Series (Ø22)'],
+                            ['Điện áp định mức', '230V'],
+                            ['Chủng loại thiết bị', 'Đèn báo trạng thái tủ điện công nghiệp (Pilot Lamp)'],
+                            ['Công nghệ & Bảo vệ', 'Đèn LED độ sáng cao, tiết kiệm điện, tuổi thọ > 30.000 giờ | IP65']
+                        ]
+                    ]
+                },
+                // --- DenBao - KOINO - KPL16 Series (Ø16) ---
+                'DENBAO_KOINO_KPL16 Series (Ø16)': {
+                    images: [
+                        'Picture/DenBao/KOINO/KPL16 Series (Ø16)/KPL16R-1CB.jpg',
+                        'Picture/DenBao/KOINO/KPL16 Series (Ø16)/KPL16R-1CG.jpg',
+                        'Picture/DenBao/KOINO/KPL16 Series (Ø16)/KPL16R-1CR.jpg',
+                        'Picture/DenBao/KOINO/KPL16 Series (Ø16)/KPL16R-1CW.jpg',
+                        'Picture/DenBao/KOINO/KPL16 Series (Ø16)/KPL16R-1CY.jpg',
+                        'Picture/DenBao/KOINO/KPL16 Series (Ø16)/KPL16R-2CB.jpg',
+                        'Picture/DenBao/KOINO/KPL16 Series (Ø16)/KPL16R-2CG.jpg',
+                        'Picture/DenBao/KOINO/KPL16 Series (Ø16)/KPL16R-2CR.jpg',
+                        'Picture/DenBao/KOINO/KPL16 Series (Ø16)/KPL16R-2CW.jpg',
+                        'Picture/DenBao/KOINO/KPL16 Series (Ø16)/KPL16R-2CY.jpg',
+                        'Picture/DenBao/KOINO/KPL16 Series (Ø16)/KPL16R-3CB.jpg',
+                        'Picture/DenBao/KOINO/KPL16 Series (Ø16)/KPL16R-3CG.jpg',
+                        'Picture/DenBao/KOINO/KPL16 Series (Ø16)/KPL16R-3CR.jpg',
+                        'Picture/DenBao/KOINO/KPL16 Series (Ø16)/KPL16R-3CW.jpg',
+                        'Picture/DenBao/KOINO/KPL16 Series (Ø16)/KPL16R-3CY.jpg',
+                        'Picture/DenBao/KOINO/KPL16 Series (Ø16)/KPL16S-L2CB.jpg',
+                        'Picture/DenBao/KOINO/KPL16 Series (Ø16)/KPL16S-L2CG.jpg',
+                        'Picture/DenBao/KOINO/KPL16 Series (Ø16)/KPL16S-L2CR.jpg',
+                        'Picture/DenBao/KOINO/KPL16 Series (Ø16)/KPL16S-L2CW.jpg',
+                        'Picture/DenBao/KOINO/KPL16 Series (Ø16)/KPL16S-L2CY.jpg',
+                        'Picture/DenBao/KOINO/KPL16 Series (Ø16)/KPL16S-L3CB.jpg',
+                        'Picture/DenBao/KOINO/KPL16 Series (Ø16)/KPL16S-L3CG.jpg',
+                        'Picture/DenBao/KOINO/KPL16 Series (Ø16)/KPL16S-L3CR.jpg',
+                        'Picture/DenBao/KOINO/KPL16 Series (Ø16)/KPL16S-L3CW.jpg',
+                        'Picture/DenBao/KOINO/KPL16 Series (Ø16)/KPL16S-L3CY.jpg'
+                    ],
+                    specs: [
+                        [
+                            ['Mã sản phẩm', 'KPL16R-1CB - Đèn báo hình chữ nhật KOINO KPL16R-1CB 6VDC màu xanh dương bóng LED'],
+                            ['Hãng sản xuất', 'KOINO / Kun Hung Electric (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'KPL16 Series (Ø16)'],
+                            ['Điện áp định mức', '6VDC'],
+                            ['Chủng loại thiết bị', 'Đèn báo trạng thái tủ điện công nghiệp (Pilot Lamp)'],
+                            ['Công nghệ & Bảo vệ', 'Đèn LED độ sáng cao, tiết kiệm điện, tuổi thọ > 30.000 giờ | IP65']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'KPL16R-1CG - Đèn báo hình chữ nhật KOINO KPL16R-1CG 6VDC màu xanh lá bóng LED'],
+                            ['Hãng sản xuất', 'KOINO / Kun Hung Electric (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'KPL16 Series (Ø16)'],
+                            ['Điện áp định mức', '6VDC'],
+                            ['Chủng loại thiết bị', 'Đèn báo trạng thái tủ điện công nghiệp (Pilot Lamp)'],
+                            ['Công nghệ & Bảo vệ', 'Đèn LED độ sáng cao, tiết kiệm điện, tuổi thọ > 30.000 giờ | IP65']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'KPL16R-1CR - Đèn báo hình chữ nhật KOINO KPL16R-1CR 6VDC màu đỏ bóng LED'],
+                            ['Hãng sản xuất', 'KOINO / Kun Hung Electric (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'KPL16 Series (Ø16)'],
+                            ['Điện áp định mức', '6VDC'],
+                            ['Chủng loại thiết bị', 'Đèn báo trạng thái tủ điện công nghiệp (Pilot Lamp)'],
+                            ['Công nghệ & Bảo vệ', 'Đèn LED độ sáng cao, tiết kiệm điện, tuổi thọ > 30.000 giờ | IP65']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'KPL16R-1CW - Đèn báo hình chữ nhật KOINO KPL16R-1CW 6VDC màu trắng bóng LED'],
+                            ['Hãng sản xuất', 'KOINO / Kun Hung Electric (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'KPL16 Series (Ø16)'],
+                            ['Điện áp định mức', '6VDC'],
+                            ['Chủng loại thiết bị', 'Đèn báo trạng thái tủ điện công nghiệp (Pilot Lamp)'],
+                            ['Công nghệ & Bảo vệ', 'Đèn LED độ sáng cao, tiết kiệm điện, tuổi thọ > 30.000 giờ | IP65']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'KPL16R-1CY - Đèn báo hình chữ nhật KOINO KPL16R-1CY 6VDC màu vàng bóng LED'],
+                            ['Hãng sản xuất', 'KOINO / Kun Hung Electric (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'KPL16 Series (Ø16)'],
+                            ['Điện áp định mức', '6VDC'],
+                            ['Chủng loại thiết bị', 'Đèn báo trạng thái tủ điện công nghiệp (Pilot Lamp)'],
+                            ['Công nghệ & Bảo vệ', 'Đèn LED độ sáng cao, tiết kiệm điện, tuổi thọ > 30.000 giờ | IP65']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'KPL16R-2CB - Đèn báo hình chữ nhật KOINO KPL16R-2CB 12VDC màu xanh dương bóng LED'],
+                            ['Hãng sản xuất', 'KOINO / Kun Hung Electric (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'KPL16 Series (Ø16)'],
+                            ['Điện áp định mức', '12VDC'],
+                            ['Chủng loại thiết bị', 'Đèn báo trạng thái tủ điện công nghiệp (Pilot Lamp)'],
+                            ['Công nghệ & Bảo vệ', 'Đèn LED độ sáng cao, tiết kiệm điện, tuổi thọ > 30.000 giờ | IP65']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'KPL16R-2CG - Đèn báo hình chữ nhật KOINO KPL16R-2CG 12VDC màu xanh lá bóng LED'],
+                            ['Hãng sản xuất', 'KOINO / Kun Hung Electric (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'KPL16 Series (Ø16)'],
+                            ['Điện áp định mức', '12VDC'],
+                            ['Chủng loại thiết bị', 'Đèn báo trạng thái tủ điện công nghiệp (Pilot Lamp)'],
+                            ['Công nghệ & Bảo vệ', 'Đèn LED độ sáng cao, tiết kiệm điện, tuổi thọ > 30.000 giờ | IP65']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'KPL16R-2CR - Đèn báo hình chữ nhật KOINO KPL16R-2CR 12VDC màu đỏ bóng LED'],
+                            ['Hãng sản xuất', 'KOINO / Kun Hung Electric (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'KPL16 Series (Ø16)'],
+                            ['Điện áp định mức', '12VDC'],
+                            ['Chủng loại thiết bị', 'Đèn báo trạng thái tủ điện công nghiệp (Pilot Lamp)'],
+                            ['Công nghệ & Bảo vệ', 'Đèn LED độ sáng cao, tiết kiệm điện, tuổi thọ > 30.000 giờ | IP65']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'KPL16R-2CW - Đèn báo hình chữ nhật KOINO KPL16R-2CW 12VDC màu trắng bóng LED'],
+                            ['Hãng sản xuất', 'KOINO / Kun Hung Electric (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'KPL16 Series (Ø16)'],
+                            ['Điện áp định mức', '12VDC'],
+                            ['Chủng loại thiết bị', 'Đèn báo trạng thái tủ điện công nghiệp (Pilot Lamp)'],
+                            ['Công nghệ & Bảo vệ', 'Đèn LED độ sáng cao, tiết kiệm điện, tuổi thọ > 30.000 giờ | IP65']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'KPL16R-2CY - Đèn báo hình chữ nhật KOINO KPL16R-2CY 12VDC màu vàng bóng LED'],
+                            ['Hãng sản xuất', 'KOINO / Kun Hung Electric (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'KPL16 Series (Ø16)'],
+                            ['Điện áp định mức', '12VDC'],
+                            ['Chủng loại thiết bị', 'Đèn báo trạng thái tủ điện công nghiệp (Pilot Lamp)'],
+                            ['Công nghệ & Bảo vệ', 'Đèn LED độ sáng cao, tiết kiệm điện, tuổi thọ > 30.000 giờ | IP65']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'KPL16R-3CB - Đèn báo hình chữ nhật KOINO KPL16R-3CB 24VDC màu xanh dương bóng LED'],
+                            ['Hãng sản xuất', 'KOINO / Kun Hung Electric (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'KPL16 Series (Ø16)'],
+                            ['Điện áp định mức', '24VDC'],
+                            ['Chủng loại thiết bị', 'Đèn báo trạng thái tủ điện công nghiệp (Pilot Lamp)'],
+                            ['Công nghệ & Bảo vệ', 'Đèn LED độ sáng cao, tiết kiệm điện, tuổi thọ > 30.000 giờ | IP65']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'KPL16R-3CG - Đèn báo hình chữ nhật KOINO KPL16R-3CG 24VDC màu xanh lá bóng LED'],
+                            ['Hãng sản xuất', 'KOINO / Kun Hung Electric (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'KPL16 Series (Ø16)'],
+                            ['Điện áp định mức', '24VDC'],
+                            ['Chủng loại thiết bị', 'Đèn báo trạng thái tủ điện công nghiệp (Pilot Lamp)'],
+                            ['Công nghệ & Bảo vệ', 'Đèn LED độ sáng cao, tiết kiệm điện, tuổi thọ > 30.000 giờ | IP65']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'KPL16R-3CR - Đèn báo hình chữ nhật KOINO KPL16R-3CR 24VDC màu đỏ bóng LED'],
+                            ['Hãng sản xuất', 'KOINO / Kun Hung Electric (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'KPL16 Series (Ø16)'],
+                            ['Điện áp định mức', '24VDC'],
+                            ['Chủng loại thiết bị', 'Đèn báo trạng thái tủ điện công nghiệp (Pilot Lamp)'],
+                            ['Công nghệ & Bảo vệ', 'Đèn LED độ sáng cao, tiết kiệm điện, tuổi thọ > 30.000 giờ | IP65']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'KPL16R-3CW - Đèn báo hình chữ nhật KOINO KPL16R-3CW 24VDC màu trắng bóng LED'],
+                            ['Hãng sản xuất', 'KOINO / Kun Hung Electric (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'KPL16 Series (Ø16)'],
+                            ['Điện áp định mức', '24VDC'],
+                            ['Chủng loại thiết bị', 'Đèn báo trạng thái tủ điện công nghiệp (Pilot Lamp)'],
+                            ['Công nghệ & Bảo vệ', 'Đèn LED độ sáng cao, tiết kiệm điện, tuổi thọ > 30.000 giờ | IP65']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'KPL16R-3CY - Đèn báo hình chữ nhật KOINO KPL16R-3CY 24VDC màu vàng bóng LED'],
+                            ['Hãng sản xuất', 'KOINO / Kun Hung Electric (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'KPL16 Series (Ø16)'],
+                            ['Điện áp định mức', '24VDC'],
+                            ['Chủng loại thiết bị', 'Đèn báo trạng thái tủ điện công nghiệp (Pilot Lamp)'],
+                            ['Công nghệ & Bảo vệ', 'Đèn LED độ sáng cao, tiết kiệm điện, tuổi thọ > 30.000 giờ | IP65']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'KPL16S-L2CB - Đèn báo hình vuông KOINO KPL16S-L2CB 12VDC màu xanh dương bóng LED'],
+                            ['Hãng sản xuất', 'KOINO / Kun Hung Electric (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'KPL16 Series (Ø16)'],
+                            ['Điện áp định mức', '12VDC'],
+                            ['Chủng loại thiết bị', 'Đèn báo trạng thái tủ điện công nghiệp (Pilot Lamp)'],
+                            ['Công nghệ & Bảo vệ', 'Đèn LED độ sáng cao, tiết kiệm điện, tuổi thọ > 30.000 giờ | IP65']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'KPL16S-L2CG - Đèn báo hình vuông KOINO KPL16S-L2CG 12VDC màu xanh lá bóng LED'],
+                            ['Hãng sản xuất', 'KOINO / Kun Hung Electric (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'KPL16 Series (Ø16)'],
+                            ['Điện áp định mức', '12VDC'],
+                            ['Chủng loại thiết bị', 'Đèn báo trạng thái tủ điện công nghiệp (Pilot Lamp)'],
+                            ['Công nghệ & Bảo vệ', 'Đèn LED độ sáng cao, tiết kiệm điện, tuổi thọ > 30.000 giờ | IP65']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'KPL16S-L2CR - Đèn báo hình vuông KOINO KPL16S-L2CR 12VDC màu đỏ bóng LED'],
+                            ['Hãng sản xuất', 'KOINO / Kun Hung Electric (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'KPL16 Series (Ø16)'],
+                            ['Điện áp định mức', '12VDC'],
+                            ['Chủng loại thiết bị', 'Đèn báo trạng thái tủ điện công nghiệp (Pilot Lamp)'],
+                            ['Công nghệ & Bảo vệ', 'Đèn LED độ sáng cao, tiết kiệm điện, tuổi thọ > 30.000 giờ | IP65']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'KPL16S-L2CW - Đèn báo hình vuông KOINO KPL16S-L2CW 12VDC màu trắng bóng LED'],
+                            ['Hãng sản xuất', 'KOINO / Kun Hung Electric (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'KPL16 Series (Ø16)'],
+                            ['Điện áp định mức', '12VDC'],
+                            ['Chủng loại thiết bị', 'Đèn báo trạng thái tủ điện công nghiệp (Pilot Lamp)'],
+                            ['Công nghệ & Bảo vệ', 'Đèn LED độ sáng cao, tiết kiệm điện, tuổi thọ > 30.000 giờ | IP65']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'KPL16S-L2CY - Đèn báo hình vuông KOINO KPL16S-L2CY 12VDC màu vàng bóng LED'],
+                            ['Hãng sản xuất', 'KOINO / Kun Hung Electric (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'KPL16 Series (Ø16)'],
+                            ['Điện áp định mức', '12VDC'],
+                            ['Chủng loại thiết bị', 'Đèn báo trạng thái tủ điện công nghiệp (Pilot Lamp)'],
+                            ['Công nghệ & Bảo vệ', 'Đèn LED độ sáng cao, tiết kiệm điện, tuổi thọ > 30.000 giờ | IP65']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'KPL16S-L3CB - Đèn báo hình vuông KOINO KPL16S-L3CB 24VDC màu xanh dương bóng LED'],
+                            ['Hãng sản xuất', 'KOINO / Kun Hung Electric (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'KPL16 Series (Ø16)'],
+                            ['Điện áp định mức', '24VDC'],
+                            ['Chủng loại thiết bị', 'Đèn báo trạng thái tủ điện công nghiệp (Pilot Lamp)'],
+                            ['Công nghệ & Bảo vệ', 'Đèn LED độ sáng cao, tiết kiệm điện, tuổi thọ > 30.000 giờ | IP65']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'KPL16S-L3CG - Đèn báo hình vuông KOINO KPL16S-L3CG 24VDC màu xanh lá bóng LED'],
+                            ['Hãng sản xuất', 'KOINO / Kun Hung Electric (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'KPL16 Series (Ø16)'],
+                            ['Điện áp định mức', '24VDC'],
+                            ['Chủng loại thiết bị', 'Đèn báo trạng thái tủ điện công nghiệp (Pilot Lamp)'],
+                            ['Công nghệ & Bảo vệ', 'Đèn LED độ sáng cao, tiết kiệm điện, tuổi thọ > 30.000 giờ | IP65']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'KPL16S-L3CR - Đèn báo hình vuông KOINO KPL16S-L3CR 24VDC màu đỏ bóng LED'],
+                            ['Hãng sản xuất', 'KOINO / Kun Hung Electric (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'KPL16 Series (Ø16)'],
+                            ['Điện áp định mức', '24VDC'],
+                            ['Chủng loại thiết bị', 'Đèn báo trạng thái tủ điện công nghiệp (Pilot Lamp)'],
+                            ['Công nghệ & Bảo vệ', 'Đèn LED độ sáng cao, tiết kiệm điện, tuổi thọ > 30.000 giờ | IP65']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'KPL16S-L3CW - Đèn báo hình vuông KOINO KPL16S-L3CW 24VDC màu trắng bóng LED'],
+                            ['Hãng sản xuất', 'KOINO / Kun Hung Electric (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'KPL16 Series (Ø16)'],
+                            ['Điện áp định mức', '24VDC'],
+                            ['Chủng loại thiết bị', 'Đèn báo trạng thái tủ điện công nghiệp (Pilot Lamp)'],
+                            ['Công nghệ & Bảo vệ', 'Đèn LED độ sáng cao, tiết kiệm điện, tuổi thọ > 30.000 giờ | IP65']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'KPL16S-L3CY - Đèn báo hình vuông KOINO KPL16S-L3CY 24VDC màu vàng bóng LED'],
+                            ['Hãng sản xuất', 'KOINO / Kun Hung Electric (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'KPL16 Series (Ø16)'],
+                            ['Điện áp định mức', '24VDC'],
+                            ['Chủng loại thiết bị', 'Đèn báo trạng thái tủ điện công nghiệp (Pilot Lamp)'],
+                            ['Công nghệ & Bảo vệ', 'Đèn LED độ sáng cao, tiết kiệm điện, tuổi thọ > 30.000 giờ | IP65']
+                        ]
+                    ]
+                },
+                // --- HMI - Autonics - Autonics HMI Series ---
+                'HMI_AUTONICS_Autonics HMI Series': {
+                    images: [
+                        'Picture/HMI/Autonics/Autonics HMI Series/APC-10011-EN.jpg',
+                        'Picture/HMI/Autonics/Autonics HMI Series/APC-10011-KR.jpg',
+                        'Picture/HMI/Autonics/Autonics HMI Series/APC-1011-EN.jpg',
+                        'Picture/HMI/Autonics/Autonics HMI Series/APC-1011-KR.jpg'
+                    ],
+                    specs: [
+                        [
+                            ['Mã sản phẩm', 'APC-10011-EN - Máy tính bảng loại màn hình 10,1 inch Autonics APC-10011-EN'],
+                            ['Hãng sản xuất', 'Autonics (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'Autonics HMI Series'],
+                            ['Kích thước hiển thị', '10,1 inch'],
+                            ['Chủng loại thiết bị', 'Màn hình giao diện người - máy công nghiệp (HMI)'],
+                            ['Cổng kết nối & Truyền thông', 'Hỗ trợ RS232 / RS485 / USB / Ethernet kết nối đa dạng PLC công nghiệp'],
+                            ['Cấp bảo vệ mặt trước', 'Chuẩn IP65 chống bụi và tia nước lắp mặt cánh tủ điện']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'APC-10011-KR - Máy tính bảng loại màn hình 10,1 inch Autonics APC-10011-KR'],
+                            ['Hãng sản xuất', 'Autonics (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'Autonics HMI Series'],
+                            ['Kích thước hiển thị', '10,1 inch'],
+                            ['Chủng loại thiết bị', 'Màn hình giao diện người - máy công nghiệp (HMI)'],
+                            ['Cổng kết nối & Truyền thông', 'Hỗ trợ RS232 / RS485 / USB / Ethernet kết nối đa dạng PLC công nghiệp'],
+                            ['Cấp bảo vệ mặt trước', 'Chuẩn IP65 chống bụi và tia nước lắp mặt cánh tủ điện']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'APC-1011-EN - Máy tính bảng loại màn hình 10,1 inch Autonics APC-1011-EN'],
+                            ['Hãng sản xuất', 'Autonics (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'Autonics HMI Series'],
+                            ['Kích thước hiển thị', '10,1 inch'],
+                            ['Chủng loại thiết bị', 'Màn hình giao diện người - máy công nghiệp (HMI)'],
+                            ['Cổng kết nối & Truyền thông', 'Hỗ trợ RS232 / RS485 / USB / Ethernet kết nối đa dạng PLC công nghiệp'],
+                            ['Cấp bảo vệ mặt trước', 'Chuẩn IP65 chống bụi và tia nước lắp mặt cánh tủ điện']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'APC-1011-KR - Máy tính bảng loại màn hình 10,1 inch Autonics APC-1011-KR'],
+                            ['Hãng sản xuất', 'Autonics (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'Autonics HMI Series'],
+                            ['Kích thước hiển thị', '10,1 inch'],
+                            ['Chủng loại thiết bị', 'Màn hình giao diện người - máy công nghiệp (HMI)'],
+                            ['Cổng kết nối & Truyền thông', 'Hỗ trợ RS232 / RS485 / USB / Ethernet kết nối đa dạng PLC công nghiệp'],
+                            ['Cấp bảo vệ mặt trước', 'Chuẩn IP65 chống bụi và tia nước lắp mặt cánh tủ điện']
+                        ]
+                    ]
+                },
+                // --- HMI - Autonics - GP Series ---
+                'HMI_AUTONICS_GP Series': {
+                    images: [
+                        'Picture/HMI/Autonics/GP Series/GP-A046-T9D6.jpg',
+                        'Picture/HMI/Autonics/GP Series/GP-A046-T9D7.jpg',
+                        'Picture/HMI/Autonics/GP Series/GP-A057-T8D6.jpg',
+                        'Picture/HMI/Autonics/GP Series/GP-A057-T8D7.jpg',
+                        'Picture/HMI/Autonics/GP Series/GP-A070-T9D6.jpg',
+                        'Picture/HMI/Autonics/GP Series/GP-A070-T9D7.jpg',
+                        'Picture/HMI/Autonics/GP Series/GP-A104-T9D8.jpg',
+                        'Picture/HMI/Autonics/GP Series/GP-A104-T9D9.jpg',
+                        'Picture/HMI/Autonics/GP Series/GP-S044-S1D1.jpg'
+                    ],
+                    specs: [
+                        [
+                            ['Mã sản phẩm', 'GP-A046-T9D6 - Màn hình đồ họa LCD màu 4,6 inch Autonics GP-A046-T9D6'],
+                            ['Hãng sản xuất', 'Autonics (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'GP Series'],
+                            ['Kích thước hiển thị', '4,6 inch'],
+                            ['Chủng loại thiết bị', 'Màn hình giao diện người - máy công nghiệp (HMI)'],
+                            ['Cổng kết nối & Truyền thông', 'Hỗ trợ RS232 / RS485 / USB / Ethernet kết nối đa dạng PLC công nghiệp'],
+                            ['Cấp bảo vệ mặt trước', 'Chuẩn IP65 chống bụi và tia nước lắp mặt cánh tủ điện']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'GP-A046-T9D7 - Màn hình đồ họa LCD màu 4,6 inch Autonics GP-A046-T9D7'],
+                            ['Hãng sản xuất', 'Autonics (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'GP Series'],
+                            ['Kích thước hiển thị', '4,6 inch'],
+                            ['Chủng loại thiết bị', 'Màn hình giao diện người - máy công nghiệp (HMI)'],
+                            ['Cổng kết nối & Truyền thông', 'Hỗ trợ RS232 / RS485 / USB / Ethernet kết nối đa dạng PLC công nghiệp'],
+                            ['Cấp bảo vệ mặt trước', 'Chuẩn IP65 chống bụi và tia nước lắp mặt cánh tủ điện']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'GP-A057-T8D6 - Màn hình đồ họa LCD màu 5,7 inch Autonics GP-A057-T8D6'],
+                            ['Hãng sản xuất', 'Autonics (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'GP Series'],
+                            ['Kích thước hiển thị', '5,7 inch'],
+                            ['Chủng loại thiết bị', 'Màn hình giao diện người - máy công nghiệp (HMI)'],
+                            ['Cổng kết nối & Truyền thông', 'Hỗ trợ RS232 / RS485 / USB / Ethernet kết nối đa dạng PLC công nghiệp'],
+                            ['Cấp bảo vệ mặt trước', 'Chuẩn IP65 chống bụi và tia nước lắp mặt cánh tủ điện']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'GP-A057-T8D7 - Màn hình đồ họa LCD màu 5,7 inch Autonics GP-A057-T8D7'],
+                            ['Hãng sản xuất', 'Autonics (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'GP Series'],
+                            ['Kích thước hiển thị', '5,7 inch'],
+                            ['Chủng loại thiết bị', 'Màn hình giao diện người - máy công nghiệp (HMI)'],
+                            ['Cổng kết nối & Truyền thông', 'Hỗ trợ RS232 / RS485 / USB / Ethernet kết nối đa dạng PLC công nghiệp'],
+                            ['Cấp bảo vệ mặt trước', 'Chuẩn IP65 chống bụi và tia nước lắp mặt cánh tủ điện']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'GP-A070-T9D6 - Màn hình đồ họa Autonics GP-A070-T9D6 LCD màu 7 inch'],
+                            ['Hãng sản xuất', 'Autonics (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'GP Series'],
+                            ['Kích thước hiển thị', '7 inch'],
+                            ['Chủng loại thiết bị', 'Màn hình giao diện người - máy công nghiệp (HMI)'],
+                            ['Cổng kết nối & Truyền thông', 'Hỗ trợ RS232 / RS485 / USB / Ethernet kết nối đa dạng PLC công nghiệp'],
+                            ['Cấp bảo vệ mặt trước', 'Chuẩn IP65 chống bụi và tia nước lắp mặt cánh tủ điện']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'GP-A070-T9D7 - Màn hình đồ họa LCD màu 7 inch Autonics GP-A070-T9D7'],
+                            ['Hãng sản xuất', 'Autonics (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'GP Series'],
+                            ['Kích thước hiển thị', '7 inch'],
+                            ['Chủng loại thiết bị', 'Màn hình giao diện người - máy công nghiệp (HMI)'],
+                            ['Cổng kết nối & Truyền thông', 'Hỗ trợ RS232 / RS485 / USB / Ethernet kết nối đa dạng PLC công nghiệp'],
+                            ['Cấp bảo vệ mặt trước', 'Chuẩn IP65 chống bụi và tia nước lắp mặt cánh tủ điện']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'GP-A104-T9D8 - Màn hình logic LCD màu 10,4 inch Autonics GP-A104-T9D8'],
+                            ['Hãng sản xuất', 'Autonics (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'GP Series'],
+                            ['Kích thước hiển thị', '10,4 inch'],
+                            ['Chủng loại thiết bị', 'Màn hình giao diện người - máy công nghiệp (HMI)'],
+                            ['Cổng kết nối & Truyền thông', 'Hỗ trợ RS232 / RS485 / USB / Ethernet kết nối đa dạng PLC công nghiệp'],
+                            ['Cấp bảo vệ mặt trước', 'Chuẩn IP65 chống bụi và tia nước lắp mặt cánh tủ điện']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'GP-A104-T9D9 - Màn hình logic LCD màu 10,4 inch Autonics GP-A104-T9D9'],
+                            ['Hãng sản xuất', 'Autonics (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'GP Series'],
+                            ['Kích thước hiển thị', '10,4 inch'],
+                            ['Chủng loại thiết bị', 'Màn hình giao diện người - máy công nghiệp (HMI)'],
+                            ['Cổng kết nối & Truyền thông', 'Hỗ trợ RS232 / RS485 / USB / Ethernet kết nối đa dạng PLC công nghiệp'],
+                            ['Cấp bảo vệ mặt trước', 'Chuẩn IP65 chống bụi và tia nước lắp mặt cánh tủ điện']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'GP-S044-S1D1 - Màn hình điều khiển Autonics GP-S044-S1D1'],
+                            ['Hãng sản xuất', 'Autonics (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'GP Series'],
+                            ['Kích thước hiển thị', 'Màn hình công nghiệp tiêu chuẩn'],
+                            ['Chủng loại thiết bị', 'Màn hình giao diện người - máy công nghiệp (HMI)'],
+                            ['Cổng kết nối & Truyền thông', 'Hỗ trợ RS232 / RS485 / USB / Ethernet kết nối đa dạng PLC công nghiệp'],
+                            ['Cấp bảo vệ mặt trước', 'Chuẩn IP65 chống bụi và tia nước lắp mặt cánh tủ điện']
+                        ]
+                    ]
+                },
+                // --- HMI - Autonics - iTP Series ---
+                'HMI_AUTONICS_iTP Series': {
+                    images: [
+                        'Picture/HMI/Autonics/iTP Series/iTP-084.jpg',
+                        'Picture/HMI/Autonics/iTP Series/iTP-104.jpg',
+                        'Picture/HMI/Autonics/iTP Series/iTP-121.jpg',
+                        'Picture/HMI/Autonics/iTP Series/iTP-150.jpg'
+                    ],
+                    specs: [
+                        [
+                            ['Mã sản phẩm', 'iTP-084 - Màn hình đồ họa LCD Autonics iTP-084 8.4 inch'],
+                            ['Hãng sản xuất', 'Autonics (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'iTP Series'],
+                            ['Kích thước hiển thị', '8.4 inch'],
+                            ['Chủng loại thiết bị', 'Màn hình giao diện người - máy công nghiệp (HMI)'],
+                            ['Cổng kết nối & Truyền thông', 'Hỗ trợ RS232 / RS485 / USB / Ethernet kết nối đa dạng PLC công nghiệp'],
+                            ['Cấp bảo vệ mặt trước', 'Chuẩn IP65 chống bụi và tia nước lắp mặt cánh tủ điện']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'iTP-104 - Màn hình đồ họa LCD Autonics iTP-104 10.4 inch'],
+                            ['Hãng sản xuất', 'Autonics (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'iTP Series'],
+                            ['Kích thước hiển thị', '10.4 inch'],
+                            ['Chủng loại thiết bị', 'Màn hình giao diện người - máy công nghiệp (HMI)'],
+                            ['Cổng kết nối & Truyền thông', 'Hỗ trợ RS232 / RS485 / USB / Ethernet kết nối đa dạng PLC công nghiệp'],
+                            ['Cấp bảo vệ mặt trước', 'Chuẩn IP65 chống bụi và tia nước lắp mặt cánh tủ điện']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'iTP-121 - Màn hình đồ họa LCD Autonics iTP-121 12.1 inch'],
+                            ['Hãng sản xuất', 'Autonics (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'iTP Series'],
+                            ['Kích thước hiển thị', '12.1 inch'],
+                            ['Chủng loại thiết bị', 'Màn hình giao diện người - máy công nghiệp (HMI)'],
+                            ['Cổng kết nối & Truyền thông', 'Hỗ trợ RS232 / RS485 / USB / Ethernet kết nối đa dạng PLC công nghiệp'],
+                            ['Cấp bảo vệ mặt trước', 'Chuẩn IP65 chống bụi và tia nước lắp mặt cánh tủ điện']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'iTP-150 - Màn hình đồ họa LCD Autonics iTP-150 15.0 inch'],
+                            ['Hãng sản xuất', 'Autonics (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'iTP Series'],
+                            ['Kích thước hiển thị', '15.0 inch'],
+                            ['Chủng loại thiết bị', 'Màn hình giao diện người - máy công nghiệp (HMI)'],
+                            ['Cổng kết nối & Truyền thông', 'Hỗ trợ RS232 / RS485 / USB / Ethernet kết nối đa dạng PLC công nghiệp'],
+                            ['Cấp bảo vệ mặt trước', 'Chuẩn IP65 chống bụi và tia nước lắp mặt cánh tủ điện']
+                        ]
+                    ]
+                },
+                // --- HMI - Autonics - LP Series ---
+                'HMI_AUTONICS_LP Series': {
+                    images: [
+                        'Picture/HMI/Autonics/LP Series/LP-A070-T9D6-C5R.jpg',
+                        'Picture/HMI/Autonics/LP Series/LP-A070-T9D6-C5T.jpg',
+                        'Picture/HMI/Autonics/LP Series/LP-A070-T9D7-C5R.jpg',
+                        'Picture/HMI/Autonics/LP Series/LP-A070-T9D7-C5T.jpg',
+                        'Picture/HMI/Autonics/LP Series/LP-A104-T9D8-C6R.jpg',
+                        'Picture/HMI/Autonics/LP Series/LP-A104-T9D8-C6T.jpg',
+                        'Picture/HMI/Autonics/LP Series/LP-A104-T9D9-C6R.jpg',
+                        'Picture/HMI/Autonics/LP Series/LP-A104-T9D9-C6T.jpg'
+                    ],
+                    specs: [
+                        [
+                            ['Mã sản phẩm', 'LP-A070-T9D6-C5R - Màn hình logic LCD màu 7 inch Autonics LP-A070-T9D6-C5R'],
+                            ['Hãng sản xuất', 'Autonics (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'LP Series'],
+                            ['Kích thước hiển thị', '7 inch'],
+                            ['Chủng loại thiết bị', 'Màn hình giao diện người - máy công nghiệp (HMI)'],
+                            ['Cổng kết nối & Truyền thông', 'Hỗ trợ RS232 / RS485 / USB / Ethernet kết nối đa dạng PLC công nghiệp'],
+                            ['Cấp bảo vệ mặt trước', 'Chuẩn IP65 chống bụi và tia nước lắp mặt cánh tủ điện']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'LP-A070-T9D6-C5T - Màn hình logic LCD màu 7 inch Autonics LP-A070-T9D6-C5T'],
+                            ['Hãng sản xuất', 'Autonics (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'LP Series'],
+                            ['Kích thước hiển thị', '7 inch'],
+                            ['Chủng loại thiết bị', 'Màn hình giao diện người - máy công nghiệp (HMI)'],
+                            ['Cổng kết nối & Truyền thông', 'Hỗ trợ RS232 / RS485 / USB / Ethernet kết nối đa dạng PLC công nghiệp'],
+                            ['Cấp bảo vệ mặt trước', 'Chuẩn IP65 chống bụi và tia nước lắp mặt cánh tủ điện']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'LP-A070-T9D7-C5R - Màn hình logic LCD màu 7 inch Autonics LP-A070-T9D7-C5R'],
+                            ['Hãng sản xuất', 'Autonics (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'LP Series'],
+                            ['Kích thước hiển thị', '7 inch'],
+                            ['Chủng loại thiết bị', 'Màn hình giao diện người - máy công nghiệp (HMI)'],
+                            ['Cổng kết nối & Truyền thông', 'Hỗ trợ RS232 / RS485 / USB / Ethernet kết nối đa dạng PLC công nghiệp'],
+                            ['Cấp bảo vệ mặt trước', 'Chuẩn IP65 chống bụi và tia nước lắp mặt cánh tủ điện']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'LP-A070-T9D7-C5T - Màn hình logic LCD màu 7 inch Autonics LP-A070-T9D7-C5T'],
+                            ['Hãng sản xuất', 'Autonics (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'LP Series'],
+                            ['Kích thước hiển thị', '7 inch'],
+                            ['Chủng loại thiết bị', 'Màn hình giao diện người - máy công nghiệp (HMI)'],
+                            ['Cổng kết nối & Truyền thông', 'Hỗ trợ RS232 / RS485 / USB / Ethernet kết nối đa dạng PLC công nghiệp'],
+                            ['Cấp bảo vệ mặt trước', 'Chuẩn IP65 chống bụi và tia nước lắp mặt cánh tủ điện']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'LP-A104-T9D8-C6R - Màn hình logic LCD màu 10,4 inch Autonics LP-A104-T9D8-C6R'],
+                            ['Hãng sản xuất', 'Autonics (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'LP Series'],
+                            ['Kích thước hiển thị', '10,4 inch'],
+                            ['Chủng loại thiết bị', 'Màn hình giao diện người - máy công nghiệp (HMI)'],
+                            ['Cổng kết nối & Truyền thông', 'Hỗ trợ RS232 / RS485 / USB / Ethernet kết nối đa dạng PLC công nghiệp'],
+                            ['Cấp bảo vệ mặt trước', 'Chuẩn IP65 chống bụi và tia nước lắp mặt cánh tủ điện']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'LP-A104-T9D8-C6T - Màn hình logic LCD màu 10,4 inch Autonics LP-A104-T9D8-C6T'],
+                            ['Hãng sản xuất', 'Autonics (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'LP Series'],
+                            ['Kích thước hiển thị', '10,4 inch'],
+                            ['Chủng loại thiết bị', 'Màn hình giao diện người - máy công nghiệp (HMI)'],
+                            ['Cổng kết nối & Truyền thông', 'Hỗ trợ RS232 / RS485 / USB / Ethernet kết nối đa dạng PLC công nghiệp'],
+                            ['Cấp bảo vệ mặt trước', 'Chuẩn IP65 chống bụi và tia nước lắp mặt cánh tủ điện']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'LP-A104-T9D9-C6R - Màn hình logic LCD màu 10,4 inch Autonics LP-A104-T9D9-C6R'],
+                            ['Hãng sản xuất', 'Autonics (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'LP Series'],
+                            ['Kích thước hiển thị', '10,4 inch'],
+                            ['Chủng loại thiết bị', 'Màn hình giao diện người - máy công nghiệp (HMI)'],
+                            ['Cổng kết nối & Truyền thông', 'Hỗ trợ RS232 / RS485 / USB / Ethernet kết nối đa dạng PLC công nghiệp'],
+                            ['Cấp bảo vệ mặt trước', 'Chuẩn IP65 chống bụi và tia nước lắp mặt cánh tủ điện']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'LP-A104-T9D9-C6T - Màn hình logic LCD màu 10,4 inch Autonics LP-A104-T9D9-C6T'],
+                            ['Hãng sản xuất', 'Autonics (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'LP Series'],
+                            ['Kích thước hiển thị', '10,4 inch'],
+                            ['Chủng loại thiết bị', 'Màn hình giao diện người - máy công nghiệp (HMI)'],
+                            ['Cổng kết nối & Truyền thông', 'Hỗ trợ RS232 / RS485 / USB / Ethernet kết nối đa dạng PLC công nghiệp'],
+                            ['Cấp bảo vệ mặt trước', 'Chuẩn IP65 chống bụi và tia nước lắp mặt cánh tủ điện']
+                        ]
+                    ]
+                },
+                // --- HMI - Flexem - FE3000 Series ---
+                'HMI_FLEXEM_FE3000 Series': {
+                    images: [
+                        'Picture/HMI/Flexem/FE3000 Series/FE3043H4.3.jpg',
+                        'Picture/HMI/Flexem/FE3000 Series/FE3070V17.jpg'
+                    ],
+                    specs: [
+                        [
+                            ['Mã sản phẩm', 'FE3043H4.3 - Màn hình HMI cảm ứng Flexem FE3043H4.3 - 4.3 inch'],
+                            ['Hãng sản xuất', 'Flexem Technology (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'FE3000 Series'],
+                            ['Kích thước hiển thị', '4.3 inch'],
+                            ['Chủng loại thiết bị', 'Màn hình giao diện người - máy công nghiệp (HMI)'],
+                            ['Cổng kết nối & Truyền thông', 'Hỗ trợ RS232 / RS485 / USB / Ethernet kết nối đa dạng PLC công nghiệp'],
+                            ['Cấp bảo vệ mặt trước', 'Chuẩn IP65 chống bụi và tia nước lắp mặt cánh tủ điện']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'FE3070V17 - Màn hình HMI cảm ứng Flexem FE3070V17 - 7 inch'],
+                            ['Hãng sản xuất', 'Flexem Technology (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'FE3000 Series'],
+                            ['Kích thước hiển thị', '7 inch'],
+                            ['Chủng loại thiết bị', 'Màn hình giao diện người - máy công nghiệp (HMI)'],
+                            ['Cổng kết nối & Truyền thông', 'Hỗ trợ RS232 / RS485 / USB / Ethernet kết nối đa dạng PLC công nghiệp'],
+                            ['Cấp bảo vệ mặt trước', 'Chuẩn IP65 chống bụi và tia nước lắp mặt cánh tủ điện']
+                        ]
+                    ]
+                },
+                // --- HMI - Flexem - FE6000 Series ---
+                'HMI_FLEXEM_FE6000 Series': {
+                    images: [
+                        'Picture/HMI/Flexem/FE6000 Series/FE6070C7.jpg',
+                        'Picture/HMI/Flexem/FE6000 Series/FE6070WE7.jpg',
+                        'Picture/HMI/Flexem/FE6000 Series/FE6100W10.jpg',
+                        'Picture/HMI/Flexem/FE6000 Series/FE6100WE.jpg',
+                        'Picture/HMI/Flexem/FE6000 Series/FE6156H15.1.jpg'
+                    ],
+                    specs: [
+                        [
+                            ['Mã sản phẩm', 'FE6070C7 - Màn hình HMI cảm ứng Flexem FE6070C7 - 7 inch'],
+                            ['Hãng sản xuất', 'Flexem Technology (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'FE6000 Series'],
+                            ['Kích thước hiển thị', '7 inch'],
+                            ['Chủng loại thiết bị', 'Màn hình giao diện người - máy công nghiệp (HMI)'],
+                            ['Cổng kết nối & Truyền thông', 'Hỗ trợ RS232 / RS485 / USB / Ethernet kết nối đa dạng PLC công nghiệp'],
+                            ['Cấp bảo vệ mặt trước', 'Chuẩn IP65 chống bụi và tia nước lắp mặt cánh tủ điện']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'FE6070WE7 - Màn hình HMI cảm ứng Flexem FE6070WE7 - 7 inch'],
+                            ['Hãng sản xuất', 'Flexem Technology (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'FE6000 Series'],
+                            ['Kích thước hiển thị', '7 inch'],
+                            ['Chủng loại thiết bị', 'Màn hình giao diện người - máy công nghiệp (HMI)'],
+                            ['Cổng kết nối & Truyền thông', 'Hỗ trợ RS232 / RS485 / USB / Ethernet kết nối đa dạng PLC công nghiệp'],
+                            ['Cấp bảo vệ mặt trước', 'Chuẩn IP65 chống bụi và tia nước lắp mặt cánh tủ điện']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'FE6100W10 - Màn hình HMI cảm ứng Flexem FE6100W10 - 10.1 inch'],
+                            ['Hãng sản xuất', 'Flexem Technology (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'FE6000 Series'],
+                            ['Kích thước hiển thị', '10.1 inch'],
+                            ['Chủng loại thiết bị', 'Màn hình giao diện người - máy công nghiệp (HMI)'],
+                            ['Cổng kết nối & Truyền thông', 'Hỗ trợ RS232 / RS485 / USB / Ethernet kết nối đa dạng PLC công nghiệp'],
+                            ['Cấp bảo vệ mặt trước', 'Chuẩn IP65 chống bụi và tia nước lắp mặt cánh tủ điện']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'FE6100WE - Màn hình HMI cảm ứng Flexem FE6100WE - 10.1 inch'],
+                            ['Hãng sản xuất', 'Flexem Technology (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'FE6000 Series'],
+                            ['Kích thước hiển thị', '10.1 inch'],
+                            ['Chủng loại thiết bị', 'Màn hình giao diện người - máy công nghiệp (HMI)'],
+                            ['Cổng kết nối & Truyền thông', 'Hỗ trợ RS232 / RS485 / USB / Ethernet kết nối đa dạng PLC công nghiệp'],
+                            ['Cấp bảo vệ mặt trước', 'Chuẩn IP65 chống bụi và tia nước lắp mặt cánh tủ điện']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'FE6156H15.1 - Màn hình HMI cảm ứng Flexem FE6156H15.1 - 15.6 inch'],
+                            ['Hãng sản xuất', 'Flexem Technology (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'FE6000 Series'],
+                            ['Kích thước hiển thị', '15.6 inch'],
+                            ['Chủng loại thiết bị', 'Màn hình giao diện người - máy công nghiệp (HMI)'],
+                            ['Cổng kết nối & Truyền thông', 'Hỗ trợ RS232 / RS485 / USB / Ethernet kết nối đa dạng PLC công nghiệp'],
+                            ['Cấp bảo vệ mặt trước', 'Chuẩn IP65 chống bụi và tia nước lắp mặt cánh tủ điện']
+                        ]
+                    ]
+                },
+                // --- HMI - Wecon - PI3000 Series ---
+                'HMI_WECON_PI3000 Series': {
+                    images: [
+                        'Picture/HMI/Wecon/PI3000 Series/Pi3070ie.jpg',
+                        'Picture/HMI/Wecon/PI3000 Series/Pi3070ig.jpg',
+                        'Picture/HMI/Wecon/PI3000 Series/Pi3070ig-4g.jpg',
+                        'Picture/HMI/Wecon/PI3000 Series/Pi3070ig-c.jpg',
+                        'Picture/HMI/Wecon/PI3000 Series/Pi3070ig-O.jpg',
+                        'Picture/HMI/Wecon/PI3000 Series/Pi3070ig-wifi.jpg',
+                        'Picture/HMI/Wecon/PI3000 Series/Pi3102ig-c.jpg',
+                        'Picture/HMI/Wecon/PI3000 Series/Pi3102ig-O.jpg',
+                        'Picture/HMI/Wecon/PI3000 Series/Pi3102ig-wifi.jpg'
+                    ],
+                    specs: [
+                        [
+                            ['Mã sản phẩm', 'Pi3070ie - HMI 7inch Wecon Pi3070ie'],
+                            ['Hãng sản xuất', 'Wecon Technology (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'PI3000 Series'],
+                            ['Kích thước hiển thị', '7inch'],
+                            ['Chủng loại thiết bị', 'Màn hình giao diện người - máy công nghiệp (HMI)'],
+                            ['Cổng kết nối & Truyền thông', 'Hỗ trợ RS232 / RS485 / USB / Ethernet kết nối đa dạng PLC công nghiệp'],
+                            ['Cấp bảo vệ mặt trước', 'Chuẩn IP65 chống bụi và tia nước lắp mặt cánh tủ điện']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'Pi3070ig - IOT HMI 7inch Wecon Pi3070ig'],
+                            ['Hãng sản xuất', 'Wecon Technology (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'PI3000 Series'],
+                            ['Kích thước hiển thị', '7inch'],
+                            ['Chủng loại thiết bị', 'Màn hình giao diện người - máy công nghiệp (HMI)'],
+                            ['Cổng kết nối & Truyền thông', 'Hỗ trợ RS232 / RS485 / USB / Ethernet kết nối đa dạng PLC công nghiệp'],
+                            ['Cấp bảo vệ mặt trước', 'Chuẩn IP65 chống bụi và tia nước lắp mặt cánh tủ điện']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'Pi3070ig-4g - IOT HMI 7inch 4G Wecon Pi3070ig-4g'],
+                            ['Hãng sản xuất', 'Wecon Technology (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'PI3000 Series'],
+                            ['Kích thước hiển thị', '7inch'],
+                            ['Chủng loại thiết bị', 'Màn hình giao diện người - máy công nghiệp (HMI)'],
+                            ['Cổng kết nối & Truyền thông', 'Hỗ trợ RS232 / RS485 / USB / Ethernet kết nối đa dạng PLC công nghiệp'],
+                            ['Cấp bảo vệ mặt trước', 'Chuẩn IP65 chống bụi và tia nước lắp mặt cánh tủ điện']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'Pi3070ig-c - IOT HMI 7inch wifi Wecon Pi3070ig-c (wifi)'],
+                            ['Hãng sản xuất', 'Wecon Technology (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'PI3000 Series'],
+                            ['Kích thước hiển thị', '7inch'],
+                            ['Chủng loại thiết bị', 'Màn hình giao diện người - máy công nghiệp (HMI)'],
+                            ['Cổng kết nối & Truyền thông', 'Hỗ trợ RS232 / RS485 / USB / Ethernet kết nối đa dạng PLC công nghiệp'],
+                            ['Cấp bảo vệ mặt trước', 'Chuẩn IP65 chống bụi và tia nước lắp mặt cánh tủ điện']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'Pi3070ig-O - HMI 7inch cổng Ethernet Wecon Pi3070ig-O'],
+                            ['Hãng sản xuất', 'Wecon Technology (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'PI3000 Series'],
+                            ['Kích thước hiển thị', '7inch'],
+                            ['Chủng loại thiết bị', 'Màn hình giao diện người - máy công nghiệp (HMI)'],
+                            ['Cổng kết nối & Truyền thông', 'Hỗ trợ RS232 / RS485 / USB / Ethernet kết nối đa dạng PLC công nghiệp'],
+                            ['Cấp bảo vệ mặt trước', 'Chuẩn IP65 chống bụi và tia nước lắp mặt cánh tủ điện']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'Pi3070ig-wifi - IOT HMI 7inch wifi Wecon Pi3070ig-wifi'],
+                            ['Hãng sản xuất', 'Wecon Technology (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'PI3000 Series'],
+                            ['Kích thước hiển thị', '7inch'],
+                            ['Chủng loại thiết bị', 'Màn hình giao diện người - máy công nghiệp (HMI)'],
+                            ['Cổng kết nối & Truyền thông', 'Hỗ trợ RS232 / RS485 / USB / Ethernet kết nối đa dạng PLC công nghiệp'],
+                            ['Cấp bảo vệ mặt trước', 'Chuẩn IP65 chống bụi và tia nước lắp mặt cánh tủ điện']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'Pi3102ig-c - IOT HMI 10.2inch Wecon Pi3102ig-c'],
+                            ['Hãng sản xuất', 'Wecon Technology (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'PI3000 Series'],
+                            ['Kích thước hiển thị', '10.2inch'],
+                            ['Chủng loại thiết bị', 'Màn hình giao diện người - máy công nghiệp (HMI)'],
+                            ['Cổng kết nối & Truyền thông', 'Hỗ trợ RS232 / RS485 / USB / Ethernet kết nối đa dạng PLC công nghiệp'],
+                            ['Cấp bảo vệ mặt trước', 'Chuẩn IP65 chống bụi và tia nước lắp mặt cánh tủ điện']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'Pi3102ig-O - HMI 10.2inch cổng Ethernet Wecon Pi3102ig-O'],
+                            ['Hãng sản xuất', 'Wecon Technology (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'PI3000 Series'],
+                            ['Kích thước hiển thị', '10.2inch'],
+                            ['Chủng loại thiết bị', 'Màn hình giao diện người - máy công nghiệp (HMI)'],
+                            ['Cổng kết nối & Truyền thông', 'Hỗ trợ RS232 / RS485 / USB / Ethernet kết nối đa dạng PLC công nghiệp'],
+                            ['Cấp bảo vệ mặt trước', 'Chuẩn IP65 chống bụi và tia nước lắp mặt cánh tủ điện']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'Pi3102ig-wifi - IOT HMI 10.2inch wifi Wecon Pi3102ig-wifi'],
+                            ['Hãng sản xuất', 'Wecon Technology (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'PI3000 Series'],
+                            ['Kích thước hiển thị', '10.2inch'],
+                            ['Chủng loại thiết bị', 'Màn hình giao diện người - máy công nghiệp (HMI)'],
+                            ['Cổng kết nối & Truyền thông', 'Hỗ trợ RS232 / RS485 / USB / Ethernet kết nối đa dạng PLC công nghiệp'],
+                            ['Cấp bảo vệ mặt trước', 'Chuẩn IP65 chống bụi và tia nước lắp mặt cánh tủ điện']
+                        ]
+                    ]
+                },
+                // --- HMI - Wecon - PI8000 Series ---
+                'HMI_WECON_PI8000 Series': {
+                    images: [
+                        'Picture/HMI/Wecon/PI8000 Series/10.2inch.jpg',
+                        'Picture/HMI/Wecon/PI8000 Series/PI8150ig.jpg'
+                    ],
+                    specs: [
+                        [
+                            ['Mã sản phẩm', '10.2inch - IOT HMI 10.2inch wifi Wecon PI8150ig(WIFI)'],
+                            ['Hãng sản xuất', 'Wecon Technology (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'PI8000 Series'],
+                            ['Kích thước hiển thị', '10.2inch'],
+                            ['Chủng loại thiết bị', 'Màn hình giao diện người - máy công nghiệp (HMI)'],
+                            ['Cổng kết nối & Truyền thông', 'Hỗ trợ RS232 / RS485 / USB / Ethernet kết nối đa dạng PLC công nghiệp'],
+                            ['Cấp bảo vệ mặt trước', 'Chuẩn IP65 chống bụi và tia nước lắp mặt cánh tủ điện']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'PI8150ig - IOT HMI 15inch wifi/4G Wecon PI8150ig(WG)'],
+                            ['Hãng sản xuất', 'Wecon Technology (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'PI8000 Series'],
+                            ['Kích thước hiển thị', '15inch'],
+                            ['Chủng loại thiết bị', 'Màn hình giao diện người - máy công nghiệp (HMI)'],
+                            ['Cổng kết nối & Truyền thông', 'Hỗ trợ RS232 / RS485 / USB / Ethernet kết nối đa dạng PLC công nghiệp'],
+                            ['Cấp bảo vệ mặt trước', 'Chuẩn IP65 chống bụi và tia nước lắp mặt cánh tủ điện']
+                        ]
+                    ]
+                },
+                // --- HMI - Wecon - Wecon HMI Series ---
+                'HMI_WECON_Wecon HMI Series': {
+                    images: [
+                        'Picture/HMI/Wecon/Wecon HMI Series/PI9150.jpg'
+                    ],
+                    specs: [
+                        [
+                            ['Mã sản phẩm', 'PI9150 - HMI 15inch Wecon PI9150'],
+                            ['Hãng sản xuất', 'Wecon Technology (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'Wecon HMI Series'],
+                            ['Kích thước hiển thị', '15inch'],
+                            ['Chủng loại thiết bị', 'Màn hình giao diện người - máy công nghiệp (HMI)'],
+                            ['Cổng kết nối & Truyền thông', 'Hỗ trợ RS232 / RS485 / USB / Ethernet kết nối đa dạng PLC công nghiệp'],
+                            ['Cấp bảo vệ mặt trước', 'Chuẩn IP65 chống bụi và tia nước lắp mặt cánh tủ điện']
+                        ]
+                    ]
+                },
+                // --- MCB - Hitachi - 1P ---
+                'MCB_HITACHI_1P': {
+                    images: [
+                        'Picture/MCB/Hitachi/1P/BK-631P40A.jpg'
+                    ],
+                    specs: [
+                        [
+                            ['Mã sản phẩm', 'BK-631P40A - MCB Hitachi BK-631P40A'],
+                            ['Hãng sản xuất', 'Hitachi Industrial Equipment Systems (Nhật Bản)'],
+                            ['Số cực (Poles)', '1P'],
+                            ['Dòng điện định mức (In)', '40A'],
+                            ['Chức năng bảo vệ', 'Bảo vệ quá tải và ngắn mạch cho mạch điện dân dụng & tủ phân phối công nghiệp'],
+                            ['Kiểu lắp đặt & Tiêu chuẩn', 'Gắn thanh DIN-Rail 35mm | Tiêu chuẩn IEC/EN 60898-1']
+                        ]
+                    ]
+                },
+                // --- MCB - Hitachi - 2P ---
+                'MCB_HITACHI_2P': {
+                    images: [
+                        'Picture/MCB/Hitachi/2P/BK63.jpg',
+                        'Picture/MCB/Hitachi/2P/BK-632P63A.jpg'
+                    ],
+                    specs: [
+                        [
+                            ['Mã sản phẩm', 'BK63 - MCB Hitachi BK63 2P 25A'],
+                            ['Hãng sản xuất', 'Hitachi Industrial Equipment Systems (Nhật Bản)'],
+                            ['Số cực (Poles)', '2P'],
+                            ['Dòng điện định mức (In)', '25A'],
+                            ['Chức năng bảo vệ', 'Bảo vệ quá tải và ngắn mạch cho mạch điện dân dụng & tủ phân phối công nghiệp'],
+                            ['Kiểu lắp đặt & Tiêu chuẩn', 'Gắn thanh DIN-Rail 35mm | Tiêu chuẩn IEC/EN 60898-1']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'BK-632P63A - MCB Hitachi BK-632P63A'],
+                            ['Hãng sản xuất', 'Hitachi Industrial Equipment Systems (Nhật Bản)'],
+                            ['Số cực (Poles)', '2P'],
+                            ['Dòng điện định mức (In)', '63A'],
+                            ['Chức năng bảo vệ', 'Bảo vệ quá tải và ngắn mạch cho mạch điện dân dụng & tủ phân phối công nghiệp'],
+                            ['Kiểu lắp đặt & Tiêu chuẩn', 'Gắn thanh DIN-Rail 35mm | Tiêu chuẩn IEC/EN 60898-1']
+                        ]
+                    ]
+                },
+                // --- MCB - Hitachi - 3P ---
+                'MCB_HITACHI_3P': {
+                    images: [
+                        'Picture/MCB/Hitachi/3P/BK-633P20A.jpg',
+                        'Picture/MCB/Hitachi/3P/BK-633P63A.jpg'
+                    ],
+                    specs: [
+                        [
+                            ['Mã sản phẩm', 'BK-633P20A - MCB Hitachi BK-633P20A'],
+                            ['Hãng sản xuất', 'Hitachi Industrial Equipment Systems (Nhật Bản)'],
+                            ['Số cực (Poles)', '3P'],
+                            ['Dòng điện định mức (In)', '20A'],
+                            ['Chức năng bảo vệ', 'Bảo vệ quá tải và ngắn mạch cho mạch điện dân dụng & tủ phân phối công nghiệp'],
+                            ['Kiểu lắp đặt & Tiêu chuẩn', 'Gắn thanh DIN-Rail 35mm | Tiêu chuẩn IEC/EN 60898-1']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'BK-633P63A - MCB Hitachi BK-633P63A'],
+                            ['Hãng sản xuất', 'Hitachi Industrial Equipment Systems (Nhật Bản)'],
+                            ['Số cực (Poles)', '3P'],
+                            ['Dòng điện định mức (In)', '63A'],
+                            ['Chức năng bảo vệ', 'Bảo vệ quá tải và ngắn mạch cho mạch điện dân dụng & tủ phân phối công nghiệp'],
+                            ['Kiểu lắp đặt & Tiêu chuẩn', 'Gắn thanh DIN-Rail 35mm | Tiêu chuẩn IEC/EN 60898-1']
+                        ]
+                    ]
+                },
+                // --- MCB - Hitachi - 4P ---
+                'MCB_HITACHI_4P': {
+                    images: [
+                        'Picture/MCB/Hitachi/4P/BK-634P32A.jpg',
+                        'Picture/MCB/Hitachi/4P/BK-634P50A.jpg'
+                    ],
+                    specs: [
+                        [
+                            ['Mã sản phẩm', 'BK-634P32A - MCB Hitachi BK-634P32A'],
+                            ['Hãng sản xuất', 'Hitachi Industrial Equipment Systems (Nhật Bản)'],
+                            ['Số cực (Poles)', '4P'],
+                            ['Dòng điện định mức (In)', '32A'],
+                            ['Chức năng bảo vệ', 'Bảo vệ quá tải và ngắn mạch cho mạch điện dân dụng & tủ phân phối công nghiệp'],
+                            ['Kiểu lắp đặt & Tiêu chuẩn', 'Gắn thanh DIN-Rail 35mm | Tiêu chuẩn IEC/EN 60898-1']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'BK-634P50A - MCB Hitachi BK-634P50A'],
+                            ['Hãng sản xuất', 'Hitachi Industrial Equipment Systems (Nhật Bản)'],
+                            ['Số cực (Poles)', '4P'],
+                            ['Dòng điện định mức (In)', '50A'],
+                            ['Chức năng bảo vệ', 'Bảo vệ quá tải và ngắn mạch cho mạch điện dân dụng & tủ phân phối công nghiệp'],
+                            ['Kiểu lắp đặt & Tiêu chuẩn', 'Gắn thanh DIN-Rail 35mm | Tiêu chuẩn IEC/EN 60898-1']
+                        ]
+                    ]
+                },
+                // --- MCCB - Cheil - 3P ---
+                'MCCB_CHEIL_3P': {
+                    images: [
+                        'Picture/MCCB/Cheil/3P/CBE-102N-100A.jpg',
+                        'Picture/MCCB/Cheil/3P/CBE-102N-75A.jpg',
+                        'Picture/MCCB/Cheil/3P/CBE-103N-100A.jpg',
+                        'Picture/MCCB/Cheil/3P/CBE-103N-50A.jpg',
+                        'Picture/MCCB/Cheil/3P/CBE-103N-60A.jpg',
+                        'Picture/MCCB/Cheil/3P/CBE-103N-75A.jpg',
+                        'Picture/MCCB/Cheil/3P/CBE-104N-30A.jpg',
+                        'Picture/MCCB/Cheil/3P/CBE-104N-50A.jpg',
+                        'Picture/MCCB/Cheil/3P/CBE-202N-175A.jpg',
+                        'Picture/MCCB/Cheil/3P/CBE-202N-200A.jpg',
+                        'Picture/MCCB/Cheil/3P/CBE-202N-225A.jpg',
+                        'Picture/MCCB/Cheil/3P/CBE-203N-150A.jpg',
+                        'Picture/MCCB/Cheil/3P/CBE-203N-225A.jpg',
+                        'Picture/MCCB/Cheil/3P/CBE-403N-300A.jpg',
+                        'Picture/MCCB/Cheil/3P/CBE-52N-15A.jpg',
+                        'Picture/MCCB/Cheil/3P/CBE-52N-50A.jpg',
+                        'Picture/MCCB/Cheil/3P/CBE-53N-15A.jpg',
+                        'Picture/MCCB/Cheil/3P/CBE-53N-20A.jpg',
+                        'Picture/MCCB/Cheil/3P/CBE-53N-30A.jpg',
+                        'Picture/MCCB/Cheil/3P/CBE-53N-50A.jpg',
+                        'Picture/MCCB/Cheil/3P/CBE-54N-30A.jpg',
+                        'Picture/MCCB/Cheil/3P/CBE-54N-40A.jpg',
+                        'Picture/MCCB/Cheil/3P/CBE-54NC-30A.jpg'
+                    ],
+                    specs: [
+                        [
+                            ['Mã sản phẩm', 'CBE-102N-100A - MCCB Cheil CBE-102N-100A'],
+                            ['Hãng sản xuất', 'Cheil Electric (Hàn Quốc)'],
+                            ['Số cực (Poles)', '3P'],
+                            ['Dòng điện định mức (In)', '100A'],
+                            ['Chủng loại thiết bị', 'Aptomat khối công nghiệp (Molded Case Circuit Breaker - MCCB)'],
+                            ['Chức năng bảo vệ', 'Bảo vệ quá tải nhiệt và ngắn mạch dòng cắt cao cho tủ điện tổng & động cơ'],
+                            ['Tiêu chuẩn kỹ thuật', 'IEC 60947-2 | Độ bền đóng cắt cơ khí & điện cao']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'CBE-102N-75A - MCCB Cheil CBE-102N-75A'],
+                            ['Hãng sản xuất', 'Cheil Electric (Hàn Quốc)'],
+                            ['Số cực (Poles)', '3P'],
+                            ['Dòng điện định mức (In)', '75A'],
+                            ['Chủng loại thiết bị', 'Aptomat khối công nghiệp (Molded Case Circuit Breaker - MCCB)'],
+                            ['Chức năng bảo vệ', 'Bảo vệ quá tải nhiệt và ngắn mạch dòng cắt cao cho tủ điện tổng & động cơ'],
+                            ['Tiêu chuẩn kỹ thuật', 'IEC 60947-2 | Độ bền đóng cắt cơ khí & điện cao']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'CBE-103N-100A - MCCB Cheil CBE-103N-100A'],
+                            ['Hãng sản xuất', 'Cheil Electric (Hàn Quốc)'],
+                            ['Số cực (Poles)', '3P'],
+                            ['Dòng điện định mức (In)', '100A'],
+                            ['Chủng loại thiết bị', 'Aptomat khối công nghiệp (Molded Case Circuit Breaker - MCCB)'],
+                            ['Chức năng bảo vệ', 'Bảo vệ quá tải nhiệt và ngắn mạch dòng cắt cao cho tủ điện tổng & động cơ'],
+                            ['Tiêu chuẩn kỹ thuật', 'IEC 60947-2 | Độ bền đóng cắt cơ khí & điện cao']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'CBE-103N-50A - MCCB Cheil CBE-103N-50A'],
+                            ['Hãng sản xuất', 'Cheil Electric (Hàn Quốc)'],
+                            ['Số cực (Poles)', '3P'],
+                            ['Dòng điện định mức (In)', '50A'],
+                            ['Chủng loại thiết bị', 'Aptomat khối công nghiệp (Molded Case Circuit Breaker - MCCB)'],
+                            ['Chức năng bảo vệ', 'Bảo vệ quá tải nhiệt và ngắn mạch dòng cắt cao cho tủ điện tổng & động cơ'],
+                            ['Tiêu chuẩn kỹ thuật', 'IEC 60947-2 | Độ bền đóng cắt cơ khí & điện cao']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'CBE-103N-60A - MCCB Cheil CBE-103N-60A'],
+                            ['Hãng sản xuất', 'Cheil Electric (Hàn Quốc)'],
+                            ['Số cực (Poles)', '3P'],
+                            ['Dòng điện định mức (In)', '60A'],
+                            ['Chủng loại thiết bị', 'Aptomat khối công nghiệp (Molded Case Circuit Breaker - MCCB)'],
+                            ['Chức năng bảo vệ', 'Bảo vệ quá tải nhiệt và ngắn mạch dòng cắt cao cho tủ điện tổng & động cơ'],
+                            ['Tiêu chuẩn kỹ thuật', 'IEC 60947-2 | Độ bền đóng cắt cơ khí & điện cao']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'CBE-103N-75A - MCCB Cheil CBE-103N-75A'],
+                            ['Hãng sản xuất', 'Cheil Electric (Hàn Quốc)'],
+                            ['Số cực (Poles)', '3P'],
+                            ['Dòng điện định mức (In)', '75A'],
+                            ['Chủng loại thiết bị', 'Aptomat khối công nghiệp (Molded Case Circuit Breaker - MCCB)'],
+                            ['Chức năng bảo vệ', 'Bảo vệ quá tải nhiệt và ngắn mạch dòng cắt cao cho tủ điện tổng & động cơ'],
+                            ['Tiêu chuẩn kỹ thuật', 'IEC 60947-2 | Độ bền đóng cắt cơ khí & điện cao']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'CBE-104N-30A - MCCB Cheil CBE-104N-30A'],
+                            ['Hãng sản xuất', 'Cheil Electric (Hàn Quốc)'],
+                            ['Số cực (Poles)', '3P'],
+                            ['Dòng điện định mức (In)', '30A'],
+                            ['Chủng loại thiết bị', 'Aptomat khối công nghiệp (Molded Case Circuit Breaker - MCCB)'],
+                            ['Chức năng bảo vệ', 'Bảo vệ quá tải nhiệt và ngắn mạch dòng cắt cao cho tủ điện tổng & động cơ'],
+                            ['Tiêu chuẩn kỹ thuật', 'IEC 60947-2 | Độ bền đóng cắt cơ khí & điện cao']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'CBE-104N-50A - MCCB Cheil CBE-104N-50A'],
+                            ['Hãng sản xuất', 'Cheil Electric (Hàn Quốc)'],
+                            ['Số cực (Poles)', '3P'],
+                            ['Dòng điện định mức (In)', '50A'],
+                            ['Chủng loại thiết bị', 'Aptomat khối công nghiệp (Molded Case Circuit Breaker - MCCB)'],
+                            ['Chức năng bảo vệ', 'Bảo vệ quá tải nhiệt và ngắn mạch dòng cắt cao cho tủ điện tổng & động cơ'],
+                            ['Tiêu chuẩn kỹ thuật', 'IEC 60947-2 | Độ bền đóng cắt cơ khí & điện cao']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'CBE-202N-175A - MCCB Cheil CBE-202N-175A'],
+                            ['Hãng sản xuất', 'Cheil Electric (Hàn Quốc)'],
+                            ['Số cực (Poles)', '3P'],
+                            ['Dòng điện định mức (In)', '175A'],
+                            ['Chủng loại thiết bị', 'Aptomat khối công nghiệp (Molded Case Circuit Breaker - MCCB)'],
+                            ['Chức năng bảo vệ', 'Bảo vệ quá tải nhiệt và ngắn mạch dòng cắt cao cho tủ điện tổng & động cơ'],
+                            ['Tiêu chuẩn kỹ thuật', 'IEC 60947-2 | Độ bền đóng cắt cơ khí & điện cao']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'CBE-202N-200A - MCCB Cheil CBE-202N-200A'],
+                            ['Hãng sản xuất', 'Cheil Electric (Hàn Quốc)'],
+                            ['Số cực (Poles)', '3P'],
+                            ['Dòng điện định mức (In)', '200A'],
+                            ['Chủng loại thiết bị', 'Aptomat khối công nghiệp (Molded Case Circuit Breaker - MCCB)'],
+                            ['Chức năng bảo vệ', 'Bảo vệ quá tải nhiệt và ngắn mạch dòng cắt cao cho tủ điện tổng & động cơ'],
+                            ['Tiêu chuẩn kỹ thuật', 'IEC 60947-2 | Độ bền đóng cắt cơ khí & điện cao']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'CBE-202N-225A - MCCB Cheil CBE-202N-225A'],
+                            ['Hãng sản xuất', 'Cheil Electric (Hàn Quốc)'],
+                            ['Số cực (Poles)', '3P'],
+                            ['Dòng điện định mức (In)', '225A'],
+                            ['Chủng loại thiết bị', 'Aptomat khối công nghiệp (Molded Case Circuit Breaker - MCCB)'],
+                            ['Chức năng bảo vệ', 'Bảo vệ quá tải nhiệt và ngắn mạch dòng cắt cao cho tủ điện tổng & động cơ'],
+                            ['Tiêu chuẩn kỹ thuật', 'IEC 60947-2 | Độ bền đóng cắt cơ khí & điện cao']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'CBE-203N-150A - MCCB Cheil CBE-203N-150A'],
+                            ['Hãng sản xuất', 'Cheil Electric (Hàn Quốc)'],
+                            ['Số cực (Poles)', '3P'],
+                            ['Dòng điện định mức (In)', '150A'],
+                            ['Chủng loại thiết bị', 'Aptomat khối công nghiệp (Molded Case Circuit Breaker - MCCB)'],
+                            ['Chức năng bảo vệ', 'Bảo vệ quá tải nhiệt và ngắn mạch dòng cắt cao cho tủ điện tổng & động cơ'],
+                            ['Tiêu chuẩn kỹ thuật', 'IEC 60947-2 | Độ bền đóng cắt cơ khí & điện cao']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'CBE-203N-225A - MCCB Cheil CBE-203N-225A'],
+                            ['Hãng sản xuất', 'Cheil Electric (Hàn Quốc)'],
+                            ['Số cực (Poles)', '3P'],
+                            ['Dòng điện định mức (In)', '225A'],
+                            ['Chủng loại thiết bị', 'Aptomat khối công nghiệp (Molded Case Circuit Breaker - MCCB)'],
+                            ['Chức năng bảo vệ', 'Bảo vệ quá tải nhiệt và ngắn mạch dòng cắt cao cho tủ điện tổng & động cơ'],
+                            ['Tiêu chuẩn kỹ thuật', 'IEC 60947-2 | Độ bền đóng cắt cơ khí & điện cao']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'CBE-403N-300A - MCCB Cheil CBE-403N-300A'],
+                            ['Hãng sản xuất', 'Cheil Electric (Hàn Quốc)'],
+                            ['Số cực (Poles)', '3P'],
+                            ['Dòng điện định mức (In)', '300A'],
+                            ['Chủng loại thiết bị', 'Aptomat khối công nghiệp (Molded Case Circuit Breaker - MCCB)'],
+                            ['Chức năng bảo vệ', 'Bảo vệ quá tải nhiệt và ngắn mạch dòng cắt cao cho tủ điện tổng & động cơ'],
+                            ['Tiêu chuẩn kỹ thuật', 'IEC 60947-2 | Độ bền đóng cắt cơ khí & điện cao']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'CBE-52N-15A - MCCB CHEIL CBE-52N-15A'],
+                            ['Hãng sản xuất', 'Cheil Electric (Hàn Quốc)'],
+                            ['Số cực (Poles)', '3P'],
+                            ['Dòng điện định mức (In)', '15A'],
+                            ['Chủng loại thiết bị', 'Aptomat khối công nghiệp (Molded Case Circuit Breaker - MCCB)'],
+                            ['Chức năng bảo vệ', 'Bảo vệ quá tải nhiệt và ngắn mạch dòng cắt cao cho tủ điện tổng & động cơ'],
+                            ['Tiêu chuẩn kỹ thuật', 'IEC 60947-2 | Độ bền đóng cắt cơ khí & điện cao']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'CBE-52N-50A - MCCB CHEIL CBE-52N-50A'],
+                            ['Hãng sản xuất', 'Cheil Electric (Hàn Quốc)'],
+                            ['Số cực (Poles)', '3P'],
+                            ['Dòng điện định mức (In)', '50A'],
+                            ['Chủng loại thiết bị', 'Aptomat khối công nghiệp (Molded Case Circuit Breaker - MCCB)'],
+                            ['Chức năng bảo vệ', 'Bảo vệ quá tải nhiệt và ngắn mạch dòng cắt cao cho tủ điện tổng & động cơ'],
+                            ['Tiêu chuẩn kỹ thuật', 'IEC 60947-2 | Độ bền đóng cắt cơ khí & điện cao']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'CBE-53N-15A - MCCB CHEIL CBE-53N-15A'],
+                            ['Hãng sản xuất', 'Cheil Electric (Hàn Quốc)'],
+                            ['Số cực (Poles)', '3P'],
+                            ['Dòng điện định mức (In)', '15A'],
+                            ['Chủng loại thiết bị', 'Aptomat khối công nghiệp (Molded Case Circuit Breaker - MCCB)'],
+                            ['Chức năng bảo vệ', 'Bảo vệ quá tải nhiệt và ngắn mạch dòng cắt cao cho tủ điện tổng & động cơ'],
+                            ['Tiêu chuẩn kỹ thuật', 'IEC 60947-2 | Độ bền đóng cắt cơ khí & điện cao']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'CBE-53N-20A - MCCB CHEIL CBE-53N-20A'],
+                            ['Hãng sản xuất', 'Cheil Electric (Hàn Quốc)'],
+                            ['Số cực (Poles)', '3P'],
+                            ['Dòng điện định mức (In)', '20A'],
+                            ['Chủng loại thiết bị', 'Aptomat khối công nghiệp (Molded Case Circuit Breaker - MCCB)'],
+                            ['Chức năng bảo vệ', 'Bảo vệ quá tải nhiệt và ngắn mạch dòng cắt cao cho tủ điện tổng & động cơ'],
+                            ['Tiêu chuẩn kỹ thuật', 'IEC 60947-2 | Độ bền đóng cắt cơ khí & điện cao']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'CBE-53N-30A - MCCB CHEIL CBE-53N-30A'],
+                            ['Hãng sản xuất', 'Cheil Electric (Hàn Quốc)'],
+                            ['Số cực (Poles)', '3P'],
+                            ['Dòng điện định mức (In)', '30A'],
+                            ['Chủng loại thiết bị', 'Aptomat khối công nghiệp (Molded Case Circuit Breaker - MCCB)'],
+                            ['Chức năng bảo vệ', 'Bảo vệ quá tải nhiệt và ngắn mạch dòng cắt cao cho tủ điện tổng & động cơ'],
+                            ['Tiêu chuẩn kỹ thuật', 'IEC 60947-2 | Độ bền đóng cắt cơ khí & điện cao']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'CBE-53N-50A - MCCB CHEIL CBE-53N-50A'],
+                            ['Hãng sản xuất', 'Cheil Electric (Hàn Quốc)'],
+                            ['Số cực (Poles)', '3P'],
+                            ['Dòng điện định mức (In)', '50A'],
+                            ['Chủng loại thiết bị', 'Aptomat khối công nghiệp (Molded Case Circuit Breaker - MCCB)'],
+                            ['Chức năng bảo vệ', 'Bảo vệ quá tải nhiệt và ngắn mạch dòng cắt cao cho tủ điện tổng & động cơ'],
+                            ['Tiêu chuẩn kỹ thuật', 'IEC 60947-2 | Độ bền đóng cắt cơ khí & điện cao']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'CBE-54N-30A - MCCB Cheil CBE-54N-30A'],
+                            ['Hãng sản xuất', 'Cheil Electric (Hàn Quốc)'],
+                            ['Số cực (Poles)', '3P'],
+                            ['Dòng điện định mức (In)', '30A'],
+                            ['Chủng loại thiết bị', 'Aptomat khối công nghiệp (Molded Case Circuit Breaker - MCCB)'],
+                            ['Chức năng bảo vệ', 'Bảo vệ quá tải nhiệt và ngắn mạch dòng cắt cao cho tủ điện tổng & động cơ'],
+                            ['Tiêu chuẩn kỹ thuật', 'IEC 60947-2 | Độ bền đóng cắt cơ khí & điện cao']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'CBE-54N-40A - MCCB Cheil CBE-54N-40A'],
+                            ['Hãng sản xuất', 'Cheil Electric (Hàn Quốc)'],
+                            ['Số cực (Poles)', '3P'],
+                            ['Dòng điện định mức (In)', '40A'],
+                            ['Chủng loại thiết bị', 'Aptomat khối công nghiệp (Molded Case Circuit Breaker - MCCB)'],
+                            ['Chức năng bảo vệ', 'Bảo vệ quá tải nhiệt và ngắn mạch dòng cắt cao cho tủ điện tổng & động cơ'],
+                            ['Tiêu chuẩn kỹ thuật', 'IEC 60947-2 | Độ bền đóng cắt cơ khí & điện cao']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'CBE-54NC-30A - Cầu dao khối (MCCB) Cheil CBE-54NC-30A'],
+                            ['Hãng sản xuất', 'Cheil Electric (Hàn Quốc)'],
+                            ['Số cực (Poles)', '3P'],
+                            ['Dòng điện định mức (In)', '30A'],
+                            ['Chủng loại thiết bị', 'Aptomat khối công nghiệp (Molded Case Circuit Breaker - MCCB)'],
+                            ['Chức năng bảo vệ', 'Bảo vệ quá tải nhiệt và ngắn mạch dòng cắt cao cho tủ điện tổng & động cơ'],
+                            ['Tiêu chuẩn kỹ thuật', 'IEC 60947-2 | Độ bền đóng cắt cơ khí & điện cao']
+                        ]
+                    ]
+                },
+                // --- MCCB - CHINT - 3P ---
+                'MCCB_CHINT_3P': {
+                    images: [
+                        'Picture/MCCB/CHINT/3P/NM8N-1600S.jpg',
+                        'Picture/MCCB/CHINT/3P/NM8N-400C.jpg',
+                        'Picture/MCCB/CHINT/3P/NM8N-400H.jpg',
+                        'Picture/MCCB/CHINT/3P/NM8N-400Q.jpg'
+                    ],
+                    specs: [
+                        [
+                            ['Mã sản phẩm', 'NM8N-1600S - Aptomat khối MCCB CHINT NM8N-1600S TM 1000 3P'],
+                            ['Hãng sản xuất', 'CHINT Electric (Trung Quốc)'],
+                            ['Số cực (Poles)', '3P'],
+                            ['Dòng điện định mức (In)', 'Theo dòng định mức mã NM8N-1600S'],
+                            ['Chủng loại thiết bị', 'Aptomat khối công nghiệp (Molded Case Circuit Breaker - MCCB)'],
+                            ['Chức năng bảo vệ', 'Bảo vệ quá tải nhiệt và ngắn mạch dòng cắt cao cho tủ điện tổng & động cơ'],
+                            ['Tiêu chuẩn kỹ thuật', 'IEC 60947-2 | Độ bền đóng cắt cơ khí & điện cao']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'NM8N-400C - Aptomat khối MCCB CHINT NM8N-400C EM 250 3P'],
+                            ['Hãng sản xuất', 'CHINT Electric (Trung Quốc)'],
+                            ['Số cực (Poles)', '3P'],
+                            ['Dòng điện định mức (In)', 'Theo dòng định mức mã NM8N-400C'],
+                            ['Chủng loại thiết bị', 'Aptomat khối công nghiệp (Molded Case Circuit Breaker - MCCB)'],
+                            ['Chức năng bảo vệ', 'Bảo vệ quá tải nhiệt và ngắn mạch dòng cắt cao cho tủ điện tổng & động cơ'],
+                            ['Tiêu chuẩn kỹ thuật', 'IEC 60947-2 | Độ bền đóng cắt cơ khí & điện cao']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'NM8N-400H - Aptomat khối MCCB CHINT NM8N-400H EM 250 3P'],
+                            ['Hãng sản xuất', 'CHINT Electric (Trung Quốc)'],
+                            ['Số cực (Poles)', '3P'],
+                            ['Dòng điện định mức (In)', 'Theo dòng định mức mã NM8N-400H'],
+                            ['Chủng loại thiết bị', 'Aptomat khối công nghiệp (Molded Case Circuit Breaker - MCCB)'],
+                            ['Chức năng bảo vệ', 'Bảo vệ quá tải nhiệt và ngắn mạch dòng cắt cao cho tủ điện tổng & động cơ'],
+                            ['Tiêu chuẩn kỹ thuật', 'IEC 60947-2 | Độ bền đóng cắt cơ khí & điện cao']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'NM8N-400Q - Aptomat khối MCCB CHINT NM8N-400Q EM 250 3P'],
+                            ['Hãng sản xuất', 'CHINT Electric (Trung Quốc)'],
+                            ['Số cực (Poles)', '3P'],
+                            ['Dòng điện định mức (In)', 'Theo dòng định mức mã NM8N-400Q'],
+                            ['Chủng loại thiết bị', 'Aptomat khối công nghiệp (Molded Case Circuit Breaker - MCCB)'],
+                            ['Chức năng bảo vệ', 'Bảo vệ quá tải nhiệt và ngắn mạch dòng cắt cao cho tủ điện tổng & động cơ'],
+                            ['Tiêu chuẩn kỹ thuật', 'IEC 60947-2 | Độ bền đóng cắt cơ khí & điện cao']
+                        ]
+                    ]
+                },
+                // --- MCCB - Fuji - 2P ---
+                'MCCB_FUJI_2P': {
+                    images: [
+                        'Picture/MCCB/Fuji/2P/BW100EAG-2P075.jpg',
+                        'Picture/MCCB/Fuji/2P/BW100EAG-2P100.jpg',
+                        'Picture/MCCB/Fuji/2P/BW50EAG-2P005.jpg',
+                        'Picture/MCCB/Fuji/2P/BW50EAG-2P010.jpg',
+                        'Picture/MCCB/Fuji/2P/BW50EAG-2P015.jpg',
+                        'Picture/MCCB/Fuji/2P/BW50EAG-2P020.jpg',
+                        'Picture/MCCB/Fuji/2P/BW50EAG-2P030.jpg',
+                        'Picture/MCCB/Fuji/2P/BW50EAG-2P040.jpg',
+                        'Picture/MCCB/Fuji/2P/BW50EAG-2P050.jpg'
+                    ],
+                    specs: [
+                        [
+                            ['Mã sản phẩm', 'BW100EAG-2P075 - Aptomat Fuji BW100EAG-2P075 | MCCB 2 pha 10kA'],
+                            ['Hãng sản xuất', 'Fuji Electric (Nhật Bản)'],
+                            ['Số cực (Poles)', '2P'],
+                            ['Dòng điện định mức (In)', 'Theo dòng định mức mã BW100EAG-2P075'],
+                            ['Chủng loại thiết bị', 'Aptomat khối công nghiệp (Molded Case Circuit Breaker - MCCB)'],
+                            ['Chức năng bảo vệ', 'Bảo vệ quá tải nhiệt và ngắn mạch dòng cắt cao cho tủ điện tổng & động cơ'],
+                            ['Tiêu chuẩn kỹ thuật', 'IEC 60947-2 | Độ bền đóng cắt cơ khí & điện cao']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'BW100EAG-2P100 - Aptomat Fuji BW100EAG-2P100 | MCCB 2 pha 10kA'],
+                            ['Hãng sản xuất', 'Fuji Electric (Nhật Bản)'],
+                            ['Số cực (Poles)', '2P'],
+                            ['Dòng điện định mức (In)', 'Theo dòng định mức mã BW100EAG-2P100'],
+                            ['Chủng loại thiết bị', 'Aptomat khối công nghiệp (Molded Case Circuit Breaker - MCCB)'],
+                            ['Chức năng bảo vệ', 'Bảo vệ quá tải nhiệt và ngắn mạch dòng cắt cao cho tủ điện tổng & động cơ'],
+                            ['Tiêu chuẩn kỹ thuật', 'IEC 60947-2 | Độ bền đóng cắt cơ khí & điện cao']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'BW50EAG-2P005 - Aptomat Fuji BW50EAG-2P005 | MCCB 2 pha 5kA'],
+                            ['Hãng sản xuất', 'Fuji Electric (Nhật Bản)'],
+                            ['Số cực (Poles)', '2P'],
+                            ['Dòng điện định mức (In)', 'Theo dòng định mức mã BW50EAG-2P005'],
+                            ['Chủng loại thiết bị', 'Aptomat khối công nghiệp (Molded Case Circuit Breaker - MCCB)'],
+                            ['Chức năng bảo vệ', 'Bảo vệ quá tải nhiệt và ngắn mạch dòng cắt cao cho tủ điện tổng & động cơ'],
+                            ['Tiêu chuẩn kỹ thuật', 'IEC 60947-2 | Độ bền đóng cắt cơ khí & điện cao']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'BW50EAG-2P010 - Aptomat Fuji BW50EAG-2P010 | MCCB 2 pha 5kA'],
+                            ['Hãng sản xuất', 'Fuji Electric (Nhật Bản)'],
+                            ['Số cực (Poles)', '2P'],
+                            ['Dòng điện định mức (In)', 'Theo dòng định mức mã BW50EAG-2P010'],
+                            ['Chủng loại thiết bị', 'Aptomat khối công nghiệp (Molded Case Circuit Breaker - MCCB)'],
+                            ['Chức năng bảo vệ', 'Bảo vệ quá tải nhiệt và ngắn mạch dòng cắt cao cho tủ điện tổng & động cơ'],
+                            ['Tiêu chuẩn kỹ thuật', 'IEC 60947-2 | Độ bền đóng cắt cơ khí & điện cao']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'BW50EAG-2P015 - Aptomat Fuji BW50EAG-2P015 | MCCB 2 pha 5kA'],
+                            ['Hãng sản xuất', 'Fuji Electric (Nhật Bản)'],
+                            ['Số cực (Poles)', '2P'],
+                            ['Dòng điện định mức (In)', 'Theo dòng định mức mã BW50EAG-2P015'],
+                            ['Chủng loại thiết bị', 'Aptomat khối công nghiệp (Molded Case Circuit Breaker - MCCB)'],
+                            ['Chức năng bảo vệ', 'Bảo vệ quá tải nhiệt và ngắn mạch dòng cắt cao cho tủ điện tổng & động cơ'],
+                            ['Tiêu chuẩn kỹ thuật', 'IEC 60947-2 | Độ bền đóng cắt cơ khí & điện cao']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'BW50EAG-2P020 - Aptomat Fuji BW50EAG-2P020 | MCCB 2 pha 5kA'],
+                            ['Hãng sản xuất', 'Fuji Electric (Nhật Bản)'],
+                            ['Số cực (Poles)', '2P'],
+                            ['Dòng điện định mức (In)', 'Theo dòng định mức mã BW50EAG-2P020'],
+                            ['Chủng loại thiết bị', 'Aptomat khối công nghiệp (Molded Case Circuit Breaker - MCCB)'],
+                            ['Chức năng bảo vệ', 'Bảo vệ quá tải nhiệt và ngắn mạch dòng cắt cao cho tủ điện tổng & động cơ'],
+                            ['Tiêu chuẩn kỹ thuật', 'IEC 60947-2 | Độ bền đóng cắt cơ khí & điện cao']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'BW50EAG-2P030 - Aptomat Fuji BW50EAG-2P030 | MCCB 2 pha 5kA'],
+                            ['Hãng sản xuất', 'Fuji Electric (Nhật Bản)'],
+                            ['Số cực (Poles)', '2P'],
+                            ['Dòng điện định mức (In)', 'Theo dòng định mức mã BW50EAG-2P030'],
+                            ['Chủng loại thiết bị', 'Aptomat khối công nghiệp (Molded Case Circuit Breaker - MCCB)'],
+                            ['Chức năng bảo vệ', 'Bảo vệ quá tải nhiệt và ngắn mạch dòng cắt cao cho tủ điện tổng & động cơ'],
+                            ['Tiêu chuẩn kỹ thuật', 'IEC 60947-2 | Độ bền đóng cắt cơ khí & điện cao']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'BW50EAG-2P040 - Aptomat Fuji BW50EAG-2P040 | MCCB 2 pha 5kA'],
+                            ['Hãng sản xuất', 'Fuji Electric (Nhật Bản)'],
+                            ['Số cực (Poles)', '2P'],
+                            ['Dòng điện định mức (In)', 'Theo dòng định mức mã BW50EAG-2P040'],
+                            ['Chủng loại thiết bị', 'Aptomat khối công nghiệp (Molded Case Circuit Breaker - MCCB)'],
+                            ['Chức năng bảo vệ', 'Bảo vệ quá tải nhiệt và ngắn mạch dòng cắt cao cho tủ điện tổng & động cơ'],
+                            ['Tiêu chuẩn kỹ thuật', 'IEC 60947-2 | Độ bền đóng cắt cơ khí & điện cao']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'BW50EAG-2P050 - Aptomat Fuji BW50EAG-2P050 | MCCB 2 pha 5kA'],
+                            ['Hãng sản xuất', 'Fuji Electric (Nhật Bản)'],
+                            ['Số cực (Poles)', '2P'],
+                            ['Dòng điện định mức (In)', 'Theo dòng định mức mã BW50EAG-2P050'],
+                            ['Chủng loại thiết bị', 'Aptomat khối công nghiệp (Molded Case Circuit Breaker - MCCB)'],
+                            ['Chức năng bảo vệ', 'Bảo vệ quá tải nhiệt và ngắn mạch dòng cắt cao cho tủ điện tổng & động cơ'],
+                            ['Tiêu chuẩn kỹ thuật', 'IEC 60947-2 | Độ bền đóng cắt cơ khí & điện cao']
+                        ]
+                    ]
+                },
+                // --- MCCB - Fuji - 3P ---
+                'MCCB_FUJI_3P': {
+                    images: [
+                        'Picture/MCCB/Fuji/3P/BW100EAG-3P050.jpg',
+                        'Picture/MCCB/Fuji/3P/BW100EAG-3P060.jpg',
+                        'Picture/MCCB/Fuji/3P/BW100EAG-3P063.jpg',
+                        'Picture/MCCB/Fuji/3P/BW100EAG-3P075.jpg',
+                        'Picture/MCCB/Fuji/3P/BW32AAG-3P005.jpg',
+                        'Picture/MCCB/Fuji/3P/BW403S0250.jpg',
+                        'Picture/MCCB/Fuji/3P/BW403S0300.jpg',
+                        'Picture/MCCB/Fuji/3P/BW403S0350.jpg',
+                        'Picture/MCCB/Fuji/3P/BW403S0400.jpg',
+                        'Picture/MCCB/Fuji/3P/BW630EAG-3P500.jpg',
+                        'Picture/MCCB/Fuji/3P/BW630EAG-3P600.jpg',
+                        'Picture/MCCB/Fuji/3P/BW630EAG-3P630.jpg',
+                        'Picture/MCCB/Fuji/3P/BW630HAG-3P500.jpg',
+                        'Picture/MCCB/Fuji/3P/BW630HAG-3P600.jpg',
+                        'Picture/MCCB/Fuji/3P/BW630HAG-3P630.jpg',
+                        'Picture/MCCB/Fuji/3P/BW630RAG-3P500.jpg',
+                        'Picture/MCCB/Fuji/3P/BW63RAG-3P060.jpg',
+                        'Picture/MCCB/Fuji/3P/BW63RAG-3P063.jpg'
+                    ],
+                    specs: [
+                        [
+                            ['Mã sản phẩm', 'BW100EAG-3P050 - Aptomat Fuji BW100EAG-3P050 | MCCB 3 pha 10kA'],
+                            ['Hãng sản xuất', 'Fuji Electric (Nhật Bản)'],
+                            ['Số cực (Poles)', '3P'],
+                            ['Dòng điện định mức (In)', 'Theo dòng định mức mã BW100EAG-3P050'],
+                            ['Chủng loại thiết bị', 'Aptomat khối công nghiệp (Molded Case Circuit Breaker - MCCB)'],
+                            ['Chức năng bảo vệ', 'Bảo vệ quá tải nhiệt và ngắn mạch dòng cắt cao cho tủ điện tổng & động cơ'],
+                            ['Tiêu chuẩn kỹ thuật', 'IEC 60947-2 | Độ bền đóng cắt cơ khí & điện cao']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'BW100EAG-3P060 - Aptomat Fuji BW100EAG-3P060 | MCCB 3 pha 10kA'],
+                            ['Hãng sản xuất', 'Fuji Electric (Nhật Bản)'],
+                            ['Số cực (Poles)', '3P'],
+                            ['Dòng điện định mức (In)', 'Theo dòng định mức mã BW100EAG-3P060'],
+                            ['Chủng loại thiết bị', 'Aptomat khối công nghiệp (Molded Case Circuit Breaker - MCCB)'],
+                            ['Chức năng bảo vệ', 'Bảo vệ quá tải nhiệt và ngắn mạch dòng cắt cao cho tủ điện tổng & động cơ'],
+                            ['Tiêu chuẩn kỹ thuật', 'IEC 60947-2 | Độ bền đóng cắt cơ khí & điện cao']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'BW100EAG-3P063 - Aptomat Fuji BW100EAG-3P063 | MCCB 3 pha 10kA'],
+                            ['Hãng sản xuất', 'Fuji Electric (Nhật Bản)'],
+                            ['Số cực (Poles)', '3P'],
+                            ['Dòng điện định mức (In)', 'Theo dòng định mức mã BW100EAG-3P063'],
+                            ['Chủng loại thiết bị', 'Aptomat khối công nghiệp (Molded Case Circuit Breaker - MCCB)'],
+                            ['Chức năng bảo vệ', 'Bảo vệ quá tải nhiệt và ngắn mạch dòng cắt cao cho tủ điện tổng & động cơ'],
+                            ['Tiêu chuẩn kỹ thuật', 'IEC 60947-2 | Độ bền đóng cắt cơ khí & điện cao']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'BW100EAG-3P075 - Aptomat Fuji BW100EAG-3P075 | MCCB 3 pha 10kA'],
+                            ['Hãng sản xuất', 'Fuji Electric (Nhật Bản)'],
+                            ['Số cực (Poles)', '3P'],
+                            ['Dòng điện định mức (In)', 'Theo dòng định mức mã BW100EAG-3P075'],
+                            ['Chủng loại thiết bị', 'Aptomat khối công nghiệp (Molded Case Circuit Breaker - MCCB)'],
+                            ['Chức năng bảo vệ', 'Bảo vệ quá tải nhiệt và ngắn mạch dòng cắt cao cho tủ điện tổng & động cơ'],
+                            ['Tiêu chuẩn kỹ thuật', 'IEC 60947-2 | Độ bền đóng cắt cơ khí & điện cao']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'BW32AAG-3P005 - MCCB Fuji BW32AAG-3P005 Aptomat 3 pha 1,5kA'],
+                            ['Hãng sản xuất', 'Fuji Electric (Nhật Bản)'],
+                            ['Số cực (Poles)', '3P'],
+                            ['Dòng điện định mức (In)', 'Theo dòng định mức mã BW32AAG-3P005'],
+                            ['Chủng loại thiết bị', 'Aptomat khối công nghiệp (Molded Case Circuit Breaker - MCCB)'],
+                            ['Chức năng bảo vệ', 'Bảo vệ quá tải nhiệt và ngắn mạch dòng cắt cao cho tủ điện tổng & động cơ'],
+                            ['Tiêu chuẩn kỹ thuật', 'IEC 60947-2 | Độ bền đóng cắt cơ khí & điện cao']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'BW403S0250 - Aptomat Fuji BW403S0250 | MCCB dòng cắt 36kA'],
+                            ['Hãng sản xuất', 'Fuji Electric (Nhật Bản)'],
+                            ['Số cực (Poles)', '3P'],
+                            ['Dòng điện định mức (In)', 'Theo dòng định mức mã BW403S0250'],
+                            ['Chủng loại thiết bị', 'Aptomat khối công nghiệp (Molded Case Circuit Breaker - MCCB)'],
+                            ['Chức năng bảo vệ', 'Bảo vệ quá tải nhiệt và ngắn mạch dòng cắt cao cho tủ điện tổng & động cơ'],
+                            ['Tiêu chuẩn kỹ thuật', 'IEC 60947-2 | Độ bền đóng cắt cơ khí & điện cao']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'BW403S0300 - Aptomat Fuji BW403S0300 | MCCB dòng cắt 36kA'],
+                            ['Hãng sản xuất', 'Fuji Electric (Nhật Bản)'],
+                            ['Số cực (Poles)', '3P'],
+                            ['Dòng điện định mức (In)', 'Theo dòng định mức mã BW403S0300'],
+                            ['Chủng loại thiết bị', 'Aptomat khối công nghiệp (Molded Case Circuit Breaker - MCCB)'],
+                            ['Chức năng bảo vệ', 'Bảo vệ quá tải nhiệt và ngắn mạch dòng cắt cao cho tủ điện tổng & động cơ'],
+                            ['Tiêu chuẩn kỹ thuật', 'IEC 60947-2 | Độ bền đóng cắt cơ khí & điện cao']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'BW403S0350 - Aptomat Fuji BW403S0350 | MCCB dòng cắt 36kA'],
+                            ['Hãng sản xuất', 'Fuji Electric (Nhật Bản)'],
+                            ['Số cực (Poles)', '3P'],
+                            ['Dòng điện định mức (In)', 'Theo dòng định mức mã BW403S0350'],
+                            ['Chủng loại thiết bị', 'Aptomat khối công nghiệp (Molded Case Circuit Breaker - MCCB)'],
+                            ['Chức năng bảo vệ', 'Bảo vệ quá tải nhiệt và ngắn mạch dòng cắt cao cho tủ điện tổng & động cơ'],
+                            ['Tiêu chuẩn kỹ thuật', 'IEC 60947-2 | Độ bền đóng cắt cơ khí & điện cao']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'BW403S0400 - Aptomat Fuji BW403S0400 | MCCB dòng cắt 36kA'],
+                            ['Hãng sản xuất', 'Fuji Electric (Nhật Bản)'],
+                            ['Số cực (Poles)', '3P'],
+                            ['Dòng điện định mức (In)', 'Theo dòng định mức mã BW403S0400'],
+                            ['Chủng loại thiết bị', 'Aptomat khối công nghiệp (Molded Case Circuit Breaker - MCCB)'],
+                            ['Chức năng bảo vệ', 'Bảo vệ quá tải nhiệt và ngắn mạch dòng cắt cao cho tủ điện tổng & động cơ'],
+                            ['Tiêu chuẩn kỹ thuật', 'IEC 60947-2 | Độ bền đóng cắt cơ khí & điện cao']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'BW630EAG-3P500 - Aptomat Fuji BW630EAG-3P500 | MCCB 3 pha 36kA'],
+                            ['Hãng sản xuất', 'Fuji Electric (Nhật Bản)'],
+                            ['Số cực (Poles)', '3P'],
+                            ['Dòng điện định mức (In)', 'Theo dòng định mức mã BW630EAG-3P500'],
+                            ['Chủng loại thiết bị', 'Aptomat khối công nghiệp (Molded Case Circuit Breaker - MCCB)'],
+                            ['Chức năng bảo vệ', 'Bảo vệ quá tải nhiệt và ngắn mạch dòng cắt cao cho tủ điện tổng & động cơ'],
+                            ['Tiêu chuẩn kỹ thuật', 'IEC 60947-2 | Độ bền đóng cắt cơ khí & điện cao']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'BW630EAG-3P600 - Aptomat Fuji BW630EAG-3P600 | MCCB 3 pha 36kA'],
+                            ['Hãng sản xuất', 'Fuji Electric (Nhật Bản)'],
+                            ['Số cực (Poles)', '3P'],
+                            ['Dòng điện định mức (In)', 'Theo dòng định mức mã BW630EAG-3P600'],
+                            ['Chủng loại thiết bị', 'Aptomat khối công nghiệp (Molded Case Circuit Breaker - MCCB)'],
+                            ['Chức năng bảo vệ', 'Bảo vệ quá tải nhiệt và ngắn mạch dòng cắt cao cho tủ điện tổng & động cơ'],
+                            ['Tiêu chuẩn kỹ thuật', 'IEC 60947-2 | Độ bền đóng cắt cơ khí & điện cao']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'BW630EAG-3P630 - Aptomat Fuji BW630EAG-3P630 | MCCB 3 pha 36kA'],
+                            ['Hãng sản xuất', 'Fuji Electric (Nhật Bản)'],
+                            ['Số cực (Poles)', '3P'],
+                            ['Dòng điện định mức (In)', 'Theo dòng định mức mã BW630EAG-3P630'],
+                            ['Chủng loại thiết bị', 'Aptomat khối công nghiệp (Molded Case Circuit Breaker - MCCB)'],
+                            ['Chức năng bảo vệ', 'Bảo vệ quá tải nhiệt và ngắn mạch dòng cắt cao cho tủ điện tổng & động cơ'],
+                            ['Tiêu chuẩn kỹ thuật', 'IEC 60947-2 | Độ bền đóng cắt cơ khí & điện cao']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'BW630HAG-3P500 - Aptomat Fuji BW630HAG-3P500 | MCCB 3 pha 70kA'],
+                            ['Hãng sản xuất', 'Fuji Electric (Nhật Bản)'],
+                            ['Số cực (Poles)', '3P'],
+                            ['Dòng điện định mức (In)', 'Theo dòng định mức mã BW630HAG-3P500'],
+                            ['Chủng loại thiết bị', 'Aptomat khối công nghiệp (Molded Case Circuit Breaker - MCCB)'],
+                            ['Chức năng bảo vệ', 'Bảo vệ quá tải nhiệt và ngắn mạch dòng cắt cao cho tủ điện tổng & động cơ'],
+                            ['Tiêu chuẩn kỹ thuật', 'IEC 60947-2 | Độ bền đóng cắt cơ khí & điện cao']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'BW630HAG-3P600 - Aptomat Fuji BW630HAG-3P600 | MCCB 3 pha 70kA'],
+                            ['Hãng sản xuất', 'Fuji Electric (Nhật Bản)'],
+                            ['Số cực (Poles)', '3P'],
+                            ['Dòng điện định mức (In)', 'Theo dòng định mức mã BW630HAG-3P600'],
+                            ['Chủng loại thiết bị', 'Aptomat khối công nghiệp (Molded Case Circuit Breaker - MCCB)'],
+                            ['Chức năng bảo vệ', 'Bảo vệ quá tải nhiệt và ngắn mạch dòng cắt cao cho tủ điện tổng & động cơ'],
+                            ['Tiêu chuẩn kỹ thuật', 'IEC 60947-2 | Độ bền đóng cắt cơ khí & điện cao']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'BW630HAG-3P630 - Aptomat Fuji BW630HAG-3P630 | MCCB 3 pha 70kA'],
+                            ['Hãng sản xuất', 'Fuji Electric (Nhật Bản)'],
+                            ['Số cực (Poles)', '3P'],
+                            ['Dòng điện định mức (In)', 'Theo dòng định mức mã BW630HAG-3P630'],
+                            ['Chủng loại thiết bị', 'Aptomat khối công nghiệp (Molded Case Circuit Breaker - MCCB)'],
+                            ['Chức năng bảo vệ', 'Bảo vệ quá tải nhiệt và ngắn mạch dòng cắt cao cho tủ điện tổng & động cơ'],
+                            ['Tiêu chuẩn kỹ thuật', 'IEC 60947-2 | Độ bền đóng cắt cơ khí & điện cao']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'BW630RAG-3P500 - Aptomat Fuji BW630RAG-3P500 | MCCB 3 pha 50kA'],
+                            ['Hãng sản xuất', 'Fuji Electric (Nhật Bản)'],
+                            ['Số cực (Poles)', '3P'],
+                            ['Dòng điện định mức (In)', 'Theo dòng định mức mã BW630RAG-3P500'],
+                            ['Chủng loại thiết bị', 'Aptomat khối công nghiệp (Molded Case Circuit Breaker - MCCB)'],
+                            ['Chức năng bảo vệ', 'Bảo vệ quá tải nhiệt và ngắn mạch dòng cắt cao cho tủ điện tổng & động cơ'],
+                            ['Tiêu chuẩn kỹ thuật', 'IEC 60947-2 | Độ bền đóng cắt cơ khí & điện cao']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'BW63RAG-3P060 - Aptomat Fuji BW63RAG-3P060 | MCCB 3 pha 10kA'],
+                            ['Hãng sản xuất', 'Fuji Electric (Nhật Bản)'],
+                            ['Số cực (Poles)', '3P'],
+                            ['Dòng điện định mức (In)', 'Theo dòng định mức mã BW63RAG-3P060'],
+                            ['Chủng loại thiết bị', 'Aptomat khối công nghiệp (Molded Case Circuit Breaker - MCCB)'],
+                            ['Chức năng bảo vệ', 'Bảo vệ quá tải nhiệt và ngắn mạch dòng cắt cao cho tủ điện tổng & động cơ'],
+                            ['Tiêu chuẩn kỹ thuật', 'IEC 60947-2 | Độ bền đóng cắt cơ khí & điện cao']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'BW63RAG-3P063 - Aptomat Fuji BW63RAG-3P063 | MCCB 3 pha 10kA'],
+                            ['Hãng sản xuất', 'Fuji Electric (Nhật Bản)'],
+                            ['Số cực (Poles)', '3P'],
+                            ['Dòng điện định mức (In)', 'Theo dòng định mức mã BW63RAG-3P063'],
+                            ['Chủng loại thiết bị', 'Aptomat khối công nghiệp (Molded Case Circuit Breaker - MCCB)'],
+                            ['Chức năng bảo vệ', 'Bảo vệ quá tải nhiệt và ngắn mạch dòng cắt cao cho tủ điện tổng & động cơ'],
+                            ['Tiêu chuẩn kỹ thuật', 'IEC 60947-2 | Độ bền đóng cắt cơ khí & điện cao']
+                        ]
+                    ]
+                },
+                // --- MCCB - Fuji - 4P ---
+                'MCCB_FUJI_4P': {
+                    images: [
+                        'Picture/MCCB/Fuji/4P/BW630HAG-4P500.jpg',
+                        'Picture/MCCB/Fuji/4P/BW630HAG-4P600.jpg',
+                        'Picture/MCCB/Fuji/4P/BW630HAG-4P630.jpg'
+                    ],
+                    specs: [
+                        [
+                            ['Mã sản phẩm', 'BW630HAG-4P500 - Aptomat Fuji BW630HAG-4P500 | MCCB 4 pha 70kA'],
+                            ['Hãng sản xuất', 'Fuji Electric (Nhật Bản)'],
+                            ['Số cực (Poles)', '4P'],
+                            ['Dòng điện định mức (In)', 'Theo dòng định mức mã BW630HAG-4P500'],
+                            ['Chủng loại thiết bị', 'Aptomat khối công nghiệp (Molded Case Circuit Breaker - MCCB)'],
+                            ['Chức năng bảo vệ', 'Bảo vệ quá tải nhiệt và ngắn mạch dòng cắt cao cho tủ điện tổng & động cơ'],
+                            ['Tiêu chuẩn kỹ thuật', 'IEC 60947-2 | Độ bền đóng cắt cơ khí & điện cao']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'BW630HAG-4P600 - Aptomat Fuji BW630HAG-4P600 | MCCB 4 pha 70kA'],
+                            ['Hãng sản xuất', 'Fuji Electric (Nhật Bản)'],
+                            ['Số cực (Poles)', '4P'],
+                            ['Dòng điện định mức (In)', 'Theo dòng định mức mã BW630HAG-4P600'],
+                            ['Chủng loại thiết bị', 'Aptomat khối công nghiệp (Molded Case Circuit Breaker - MCCB)'],
+                            ['Chức năng bảo vệ', 'Bảo vệ quá tải nhiệt và ngắn mạch dòng cắt cao cho tủ điện tổng & động cơ'],
+                            ['Tiêu chuẩn kỹ thuật', 'IEC 60947-2 | Độ bền đóng cắt cơ khí & điện cao']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'BW630HAG-4P630 - Aptomat Fuji BW630HAG-4P630 | MCCB 4 pha 70kA'],
+                            ['Hãng sản xuất', 'Fuji Electric (Nhật Bản)'],
+                            ['Số cực (Poles)', '4P'],
+                            ['Dòng điện định mức (In)', 'Theo dòng định mức mã BW630HAG-4P630'],
+                            ['Chủng loại thiết bị', 'Aptomat khối công nghiệp (Molded Case Circuit Breaker - MCCB)'],
+                            ['Chức năng bảo vệ', 'Bảo vệ quá tải nhiệt và ngắn mạch dòng cắt cao cho tủ điện tổng & động cơ'],
+                            ['Tiêu chuẩn kỹ thuật', 'IEC 60947-2 | Độ bền đóng cắt cơ khí & điện cao']
+                        ]
+                    ]
+                },
+                // --- Nut_Nhan - Autonics - S16 Series Ø16 ---
+                'NUTNHAN_AUTONICS_S16 Series Ø16': {
+                    images: [
+                        'Picture/Nut_Nhan/Nut_Nhan_Tu_Giu/Autonics/S16 Series Ø16/S16PR-E2B2C.jpg',
+                        'Picture/Nut_Nhan/Nut_Nhan_Tu_Giu/Autonics/S16 Series Ø16/S16PR-E3B.jpg',
+                        'Picture/Nut_Nhan/Nut_Nhan_Tu_Giu/Autonics/S16 Series Ø16/S16PR-E3Y2C24.jpg',
+                        'Picture/Nut_Nhan/Nut_Nhan_Tu_Giu/Autonics/S16 Series Ø16/S16PR-E4R2C12.jpg',
+                        'Picture/Nut_Nhan/Nut_Nhan_Tu_Giu/Autonics/S16 Series Ø16/S16PR-E4R2C24.jpg',
+                        'Picture/Nut_Nhan/Nut_Nhan_Tu_Giu/Autonics/S16 Series Ø16/S16PR-E4W2C5.jpg',
+                        'Picture/Nut_Nhan/Nut_Nhan_Tu_Giu/Autonics/S16 Series Ø16/S16PRS-H1R2C.jpg',
+                        'Picture/Nut_Nhan/Nut_Nhan_Tu_Giu/Autonics/S16 Series Ø16/S16PRS-H1RC.jpg',
+                        'Picture/Nut_Nhan/Nut_Nhan_Tu_Giu/Autonics/S16 Series Ø16/S16PRS-H1W3C.jpg',
+                        'Picture/Nut_Nhan/Nut_Nhan_Tu_Giu/Autonics/S16 Series Ø16/S16PRS-H2B3C.jpg',
+                        'Picture/Nut_Nhan/Nut_Nhan_Tu_Giu/Autonics/S16 Series Ø16/S16PRS-H2G.jpg',
+                        'Picture/Nut_Nhan/Nut_Nhan_Tu_Giu/Autonics/S16 Series Ø16/S16PRT-H1BC.jpg',
+                        'Picture/Nut_Nhan/Nut_Nhan_Tu_Giu/Autonics/S16 Series Ø16/S16PRT-H1G.jpg',
+                        'Picture/Nut_Nhan/Nut_Nhan_Tu_Giu/Autonics/S16 Series Ø16/S16PRT-H1GC.jpg',
+                        'Picture/Nut_Nhan/Nut_Nhan_Tu_Giu/Autonics/S16 Series Ø16/S16PRT-H1WC.jpg',
+                        'Picture/Nut_Nhan/Nut_Nhan_Tu_Giu/Autonics/S16 Series Ø16/S16PRT-H1Y.jpg',
+                        'Picture/Nut_Nhan/Nut_Nhan_Tu_Giu/Autonics/S16 Series Ø16/S16PRT-H3G2C5.jpg'
+                    ],
+                    specs: [
+                        [
+                            ['Mã sản phẩm', 'S16PR-E2B2C - Nút nhấn Autonics S16PR-E2B2C Ø16 có lỗ lắp đặt'],
+                            ['Hãng sản xuất', 'Autonics (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'S16 Series Ø16'],
+                            ['Chủng loại thiết bị', 'Nút nhấn điều khiển mặt tủ công nghiệp (Push Button)'],
+                            ['Đặc tính kỹ thuật', 'Thiết kế công nghiệp chắc chắn, tiếp điểm tháo lắp dạng mô-đun dễ bảo trì'],
+                            ['Cấp bảo vệ & Tiêu chuẩn', 'IP65 mặt trước chống bụi/nước | Tiêu chuẩn IEC/EN 60947-5-1']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'S16PR-E3B - Nút nhấn Autonics S16PR-E3B Ø16 có lỗ lắp đặt'],
+                            ['Hãng sản xuất', 'Autonics (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'S16 Series Ø16'],
+                            ['Chủng loại thiết bị', 'Nút nhấn điều khiển mặt tủ công nghiệp (Push Button)'],
+                            ['Đặc tính kỹ thuật', 'Thiết kế công nghiệp chắc chắn, tiếp điểm tháo lắp dạng mô-đun dễ bảo trì'],
+                            ['Cấp bảo vệ & Tiêu chuẩn', 'IP65 mặt trước chống bụi/nước | Tiêu chuẩn IEC/EN 60947-5-1']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'S16PR-E3Y2C24 - Nút nhấn Autonics S16PR-E3Y2C24 Ø16 có lỗ lắp đặt'],
+                            ['Hãng sản xuất', 'Autonics (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'S16 Series Ø16'],
+                            ['Chủng loại thiết bị', 'Nút nhấn điều khiển mặt tủ công nghiệp (Push Button)'],
+                            ['Đặc tính kỹ thuật', 'Thiết kế công nghiệp chắc chắn, tiếp điểm tháo lắp dạng mô-đun dễ bảo trì'],
+                            ['Cấp bảo vệ & Tiêu chuẩn', 'IP65 mặt trước chống bụi/nước | Tiêu chuẩn IEC/EN 60947-5-1']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'S16PR-E4R2C12 - Nút nhấn Autonics S16PR-E4R2C12 Ø16 có lỗ lắp đặt'],
+                            ['Hãng sản xuất', 'Autonics (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'S16 Series Ø16'],
+                            ['Chủng loại thiết bị', 'Nút nhấn điều khiển mặt tủ công nghiệp (Push Button)'],
+                            ['Đặc tính kỹ thuật', 'Thiết kế công nghiệp chắc chắn, tiếp điểm tháo lắp dạng mô-đun dễ bảo trì'],
+                            ['Cấp bảo vệ & Tiêu chuẩn', 'IP65 mặt trước chống bụi/nước | Tiêu chuẩn IEC/EN 60947-5-1']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'S16PR-E4R2C24 - Nút nhấn Autonics S16PR-E4R2C24 Ø16 có lỗ lắp đặt'],
+                            ['Hãng sản xuất', 'Autonics (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'S16 Series Ø16'],
+                            ['Chủng loại thiết bị', 'Nút nhấn điều khiển mặt tủ công nghiệp (Push Button)'],
+                            ['Đặc tính kỹ thuật', 'Thiết kế công nghiệp chắc chắn, tiếp điểm tháo lắp dạng mô-đun dễ bảo trì'],
+                            ['Cấp bảo vệ & Tiêu chuẩn', 'IP65 mặt trước chống bụi/nước | Tiêu chuẩn IEC/EN 60947-5-1']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'S16PR-E4W2C5 - Nút nhấn Autonics S16PR-E4W2C5 Ø16 có lỗ lắp đặt'],
+                            ['Hãng sản xuất', 'Autonics (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'S16 Series Ø16'],
+                            ['Chủng loại thiết bị', 'Nút nhấn điều khiển mặt tủ công nghiệp (Push Button)'],
+                            ['Đặc tính kỹ thuật', 'Thiết kế công nghiệp chắc chắn, tiếp điểm tháo lắp dạng mô-đun dễ bảo trì'],
+                            ['Cấp bảo vệ & Tiêu chuẩn', 'IP65 mặt trước chống bụi/nước | Tiêu chuẩn IEC/EN 60947-5-1']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'S16PRS-H1R2C - Nút nhấn Autonics S16PRS-H1R2C Ø16 có lỗ lắp đặt'],
+                            ['Hãng sản xuất', 'Autonics (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'S16 Series Ø16'],
+                            ['Chủng loại thiết bị', 'Nút nhấn điều khiển mặt tủ công nghiệp (Push Button)'],
+                            ['Đặc tính kỹ thuật', 'Thiết kế công nghiệp chắc chắn, tiếp điểm tháo lắp dạng mô-đun dễ bảo trì'],
+                            ['Cấp bảo vệ & Tiêu chuẩn', 'IP65 mặt trước chống bụi/nước | Tiêu chuẩn IEC/EN 60947-5-1']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'S16PRS-H1RC - Nút nhấn Autonics S16PRS-H1RC Ø16 có lỗ lắp đặt'],
+                            ['Hãng sản xuất', 'Autonics (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'S16 Series Ø16'],
+                            ['Chủng loại thiết bị', 'Nút nhấn điều khiển mặt tủ công nghiệp (Push Button)'],
+                            ['Đặc tính kỹ thuật', 'Thiết kế công nghiệp chắc chắn, tiếp điểm tháo lắp dạng mô-đun dễ bảo trì'],
+                            ['Cấp bảo vệ & Tiêu chuẩn', 'IP65 mặt trước chống bụi/nước | Tiêu chuẩn IEC/EN 60947-5-1']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'S16PRS-H1W3C - Nút nhấn Autonics S16PRS-H1W3C Ø16 có lỗ lắp đặt'],
+                            ['Hãng sản xuất', 'Autonics (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'S16 Series Ø16'],
+                            ['Chủng loại thiết bị', 'Nút nhấn điều khiển mặt tủ công nghiệp (Push Button)'],
+                            ['Đặc tính kỹ thuật', 'Thiết kế công nghiệp chắc chắn, tiếp điểm tháo lắp dạng mô-đun dễ bảo trì'],
+                            ['Cấp bảo vệ & Tiêu chuẩn', 'IP65 mặt trước chống bụi/nước | Tiêu chuẩn IEC/EN 60947-5-1']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'S16PRS-H2B3C - Nút nhấn Autonics S16PRS-H2B3C Ø16 có lỗ lắp đặt'],
+                            ['Hãng sản xuất', 'Autonics (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'S16 Series Ø16'],
+                            ['Chủng loại thiết bị', 'Nút nhấn điều khiển mặt tủ công nghiệp (Push Button)'],
+                            ['Đặc tính kỹ thuật', 'Thiết kế công nghiệp chắc chắn, tiếp điểm tháo lắp dạng mô-đun dễ bảo trì'],
+                            ['Cấp bảo vệ & Tiêu chuẩn', 'IP65 mặt trước chống bụi/nước | Tiêu chuẩn IEC/EN 60947-5-1']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'S16PRS-H2G - Nút nhấn Autonics S16PRS-H2G Ø16 có lỗ lắp đặt'],
+                            ['Hãng sản xuất', 'Autonics (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'S16 Series Ø16'],
+                            ['Chủng loại thiết bị', 'Nút nhấn điều khiển mặt tủ công nghiệp (Push Button)'],
+                            ['Đặc tính kỹ thuật', 'Thiết kế công nghiệp chắc chắn, tiếp điểm tháo lắp dạng mô-đun dễ bảo trì'],
+                            ['Cấp bảo vệ & Tiêu chuẩn', 'IP65 mặt trước chống bụi/nước | Tiêu chuẩn IEC/EN 60947-5-1']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'S16PRT-H1BC - Nút nhấn Autonics S16PRT-H1BC Ø16 có lỗ lắp đặt'],
+                            ['Hãng sản xuất', 'Autonics (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'S16 Series Ø16'],
+                            ['Chủng loại thiết bị', 'Nút nhấn điều khiển mặt tủ công nghiệp (Push Button)'],
+                            ['Đặc tính kỹ thuật', 'Thiết kế công nghiệp chắc chắn, tiếp điểm tháo lắp dạng mô-đun dễ bảo trì'],
+                            ['Cấp bảo vệ & Tiêu chuẩn', 'IP65 mặt trước chống bụi/nước | Tiêu chuẩn IEC/EN 60947-5-1']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'S16PRT-H1G - Nút nhấn Autonics S16PRT-H1G Ø16 có lỗ lắp đặt'],
+                            ['Hãng sản xuất', 'Autonics (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'S16 Series Ø16'],
+                            ['Chủng loại thiết bị', 'Nút nhấn điều khiển mặt tủ công nghiệp (Push Button)'],
+                            ['Đặc tính kỹ thuật', 'Thiết kế công nghiệp chắc chắn, tiếp điểm tháo lắp dạng mô-đun dễ bảo trì'],
+                            ['Cấp bảo vệ & Tiêu chuẩn', 'IP65 mặt trước chống bụi/nước | Tiêu chuẩn IEC/EN 60947-5-1']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'S16PRT-H1GC - Nút nhấn Autonics S16PRT-H1GC Ø16 có lỗ lắp đặt'],
+                            ['Hãng sản xuất', 'Autonics (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'S16 Series Ø16'],
+                            ['Chủng loại thiết bị', 'Nút nhấn điều khiển mặt tủ công nghiệp (Push Button)'],
+                            ['Đặc tính kỹ thuật', 'Thiết kế công nghiệp chắc chắn, tiếp điểm tháo lắp dạng mô-đun dễ bảo trì'],
+                            ['Cấp bảo vệ & Tiêu chuẩn', 'IP65 mặt trước chống bụi/nước | Tiêu chuẩn IEC/EN 60947-5-1']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'S16PRT-H1WC - Nút nhấn Autonics S16PRT-H1WC Ø16 có lỗ lắp đặt'],
+                            ['Hãng sản xuất', 'Autonics (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'S16 Series Ø16'],
+                            ['Chủng loại thiết bị', 'Nút nhấn điều khiển mặt tủ công nghiệp (Push Button)'],
+                            ['Đặc tính kỹ thuật', 'Thiết kế công nghiệp chắc chắn, tiếp điểm tháo lắp dạng mô-đun dễ bảo trì'],
+                            ['Cấp bảo vệ & Tiêu chuẩn', 'IP65 mặt trước chống bụi/nước | Tiêu chuẩn IEC/EN 60947-5-1']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'S16PRT-H1Y - Nút nhấn Autonics S16PRT-H1Y Ø16 có lỗ lắp đặt'],
+                            ['Hãng sản xuất', 'Autonics (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'S16 Series Ø16'],
+                            ['Chủng loại thiết bị', 'Nút nhấn điều khiển mặt tủ công nghiệp (Push Button)'],
+                            ['Đặc tính kỹ thuật', 'Thiết kế công nghiệp chắc chắn, tiếp điểm tháo lắp dạng mô-đun dễ bảo trì'],
+                            ['Cấp bảo vệ & Tiêu chuẩn', 'IP65 mặt trước chống bụi/nước | Tiêu chuẩn IEC/EN 60947-5-1']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'S16PRT-H3G2C5 - Nút nhấn Autonics S16PRT-H3G2C5 Ø16 có lỗ lắp đặt'],
+                            ['Hãng sản xuất', 'Autonics (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'S16 Series Ø16'],
+                            ['Chủng loại thiết bị', 'Nút nhấn điều khiển mặt tủ công nghiệp (Push Button)'],
+                            ['Đặc tính kỹ thuật', 'Thiết kế công nghiệp chắc chắn, tiếp điểm tháo lắp dạng mô-đun dễ bảo trì'],
+                            ['Cấp bảo vệ & Tiêu chuẩn', 'IP65 mặt trước chống bụi/nước | Tiêu chuẩn IEC/EN 60947-5-1']
+                        ]
+                    ]
+                },
+                // --- Nut_Nhan - CHINT - NP2 Series Ø22 ---
+                'NUTNHAN_CHINT_NP2 Series Ø22': {
+                    images: [
+                        'Picture/Nut_Nhan/Nut_Nhan_Tu_Giu/CHINT/NP2 Series Ø22/NP2-B363.jpg',
+                        'Picture/Nut_Nhan/Nut_Nhan_Tu_Giu/CHINT/NP2 Series Ø22/NP2-BL832.jpg',
+                        'Picture/Nut_Nhan/Nut_Nhan_Tu_Giu/CHINT/NP2 Series Ø22/NP2-BL8325.jpg',
+                        'Picture/Nut_Nhan/Nut_Nhan_Tu_Giu/CHINT/NP2 Series Ø22/NP2-BL842.jpg',
+                        'Picture/Nut_Nhan/Nut_Nhan_Tu_Giu/CHINT/NP2 Series Ø22/NP2-BL8425.jpg',
+                        'Picture/Nut_Nhan/Nut_Nhan_Tu_Giu/CHINT/NP2 Series Ø22/NP2-BR21.jpg',
+                        'Picture/Nut_Nhan/Nut_Nhan_Tu_Giu/CHINT/NP2 Series Ø22/NP2-BR22.jpg',
+                        'Picture/Nut_Nhan/Nut_Nhan_Tu_Giu/CHINT/NP2 Series Ø22/NP2-BR25.jpg',
+                        'Picture/Nut_Nhan/Nut_Nhan_Tu_Giu/CHINT/NP2 Series Ø22/NP2-BR31.jpg',
+                        'Picture/Nut_Nhan/Nut_Nhan_Tu_Giu/CHINT/NP2 Series Ø22/NP2-BR32.jpg',
+                        'Picture/Nut_Nhan/Nut_Nhan_Tu_Giu/CHINT/NP2 Series Ø22/NP2-BR35.jpg',
+                        'Picture/Nut_Nhan/Nut_Nhan_Tu_Giu/CHINT/NP2 Series Ø22/NP2-BR42.jpg',
+                        'Picture/Nut_Nhan/Nut_Nhan_Tu_Giu/CHINT/NP2 Series Ø22/NP2-BR44.jpg',
+                        'Picture/Nut_Nhan/Nut_Nhan_Tu_Giu/CHINT/NP2 Series Ø22/NP2-BR45.jpg',
+                        'Picture/Nut_Nhan/Nut_Nhan_Tu_Giu/CHINT/NP2 Series Ø22/NP2-BR52.jpg',
+                        'Picture/Nut_Nhan/Nut_Nhan_Tu_Giu/CHINT/NP2 Series Ø22/NP2-BS441.jpg',
+                        'Picture/Nut_Nhan/Nut_Nhan_Tu_Giu/CHINT/NP2 Series Ø22/NP2-BS442.jpg',
+                        'Picture/Nut_Nhan/Nut_Nhan_Tu_Giu/CHINT/NP2 Series Ø22/NP2-BS443.jpg',
+                        'Picture/Nut_Nhan/Nut_Nhan_Tu_Giu/CHINT/NP2 Series Ø22/NP2-BS444.jpg',
+                        'Picture/Nut_Nhan/Nut_Nhan_Tu_Giu/CHINT/NP2 Series Ø22/NP2-BS445.jpg',
+                        'Picture/Nut_Nhan/Nut_Nhan_Tu_Giu/CHINT/NP2 Series Ø22/NP2-BS541.jpg',
+                        'Picture/Nut_Nhan/Nut_Nhan_Tu_Giu/CHINT/NP2 Series Ø22/NP2-BS542.jpg',
+                        'Picture/Nut_Nhan/Nut_Nhan_Tu_Giu/CHINT/NP2 Series Ø22/NP2-BS543.jpg',
+                        'Picture/Nut_Nhan/Nut_Nhan_Tu_Giu/CHINT/NP2 Series Ø22/NP2-BS544.jpg',
+                        'Picture/Nut_Nhan/Nut_Nhan_Tu_Giu/CHINT/NP2 Series Ø22/NP2-BS545.jpg',
+                        'Picture/Nut_Nhan/Nut_Nhan_Tu_Giu/CHINT/NP2 Series Ø22/NP2-BS642.jpg',
+                        'Picture/Nut_Nhan/Nut_Nhan_Tu_Giu/CHINT/NP2 Series Ø22/NP2-BZ009.jpg',
+                        'Picture/Nut_Nhan/Nut_Nhan_Tu_Giu/CHINT/NP2 Series Ø22/NP2-EL8425.jpg',
+                        'Picture/Nut_Nhan/Nut_Nhan_Tu_Giu/CHINT/NP2 Series Ø22/NP2-EW8465.jpg',
+                        'Picture/Nut_Nhan/Nut_Nhan_Tu_Giu/CHINT/NP2 Series Ø22/NP2-EZ009.jpg'
+                    ],
+                    specs: [
+                        [
+                            ['Mã sản phẩm', 'NP2-B363 - Nút nhấn CHINT NP2-B363'],
+                            ['Hãng sản xuất', 'CHINT Electric (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'NP2 Series Ø22'],
+                            ['Chủng loại thiết bị', 'Nút nhấn điều khiển mặt tủ công nghiệp (Push Button)'],
+                            ['Đặc tính kỹ thuật', 'Thiết kế công nghiệp chắc chắn, tiếp điểm tháo lắp dạng mô-đun dễ bảo trì'],
+                            ['Cấp bảo vệ & Tiêu chuẩn', 'IP65 mặt trước chống bụi/nước | Tiêu chuẩn IEC/EN 60947-5-1']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'NP2-BL832 - Nút nhấn kiểu 2 nút CHINT NP2-BL832'],
+                            ['Hãng sản xuất', 'CHINT Electric (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'NP2 Series Ø22'],
+                            ['Chủng loại thiết bị', 'Nút nhấn điều khiển mặt tủ công nghiệp (Push Button)'],
+                            ['Đặc tính kỹ thuật', 'Thiết kế công nghiệp chắc chắn, tiếp điểm tháo lắp dạng mô-đun dễ bảo trì'],
+                            ['Cấp bảo vệ & Tiêu chuẩn', 'IP65 mặt trước chống bụi/nước | Tiêu chuẩn IEC/EN 60947-5-1']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'NP2-BL8325 - Nút nhấn kiểu 2 nút CHINT NP2-BL8325'],
+                            ['Hãng sản xuất', 'CHINT Electric (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'NP2 Series Ø22'],
+                            ['Chủng loại thiết bị', 'Nút nhấn điều khiển mặt tủ công nghiệp (Push Button)'],
+                            ['Đặc tính kỹ thuật', 'Thiết kế công nghiệp chắc chắn, tiếp điểm tháo lắp dạng mô-đun dễ bảo trì'],
+                            ['Cấp bảo vệ & Tiêu chuẩn', 'IP65 mặt trước chống bụi/nước | Tiêu chuẩn IEC/EN 60947-5-1']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'NP2-BL842 - Nút nhấn kiểu 2 nút CHINT NP2-BL842'],
+                            ['Hãng sản xuất', 'CHINT Electric (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'NP2 Series Ø22'],
+                            ['Chủng loại thiết bị', 'Nút nhấn điều khiển mặt tủ công nghiệp (Push Button)'],
+                            ['Đặc tính kỹ thuật', 'Thiết kế công nghiệp chắc chắn, tiếp điểm tháo lắp dạng mô-đun dễ bảo trì'],
+                            ['Cấp bảo vệ & Tiêu chuẩn', 'IP65 mặt trước chống bụi/nước | Tiêu chuẩn IEC/EN 60947-5-1']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'NP2-BL8425 - Nút nhấn kiểu 2 nút CHINT NP2-BL8425'],
+                            ['Hãng sản xuất', 'CHINT Electric (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'NP2 Series Ø22'],
+                            ['Chủng loại thiết bị', 'Nút nhấn điều khiển mặt tủ công nghiệp (Push Button)'],
+                            ['Đặc tính kỹ thuật', 'Thiết kế công nghiệp chắc chắn, tiếp điểm tháo lắp dạng mô-đun dễ bảo trì'],
+                            ['Cấp bảo vệ & Tiêu chuẩn', 'IP65 mặt trước chống bụi/nước | Tiêu chuẩn IEC/EN 60947-5-1']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'NP2-BR21 - Nút nhấn dù CHINT NP2-BR21 phi 60'],
+                            ['Hãng sản xuất', 'CHINT Electric (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'NP2 Series Ø22'],
+                            ['Chủng loại thiết bị', 'Nút nhấn điều khiển mặt tủ công nghiệp (Push Button)'],
+                            ['Đặc tính kỹ thuật', 'Thiết kế công nghiệp chắc chắn, tiếp điểm tháo lắp dạng mô-đun dễ bảo trì'],
+                            ['Cấp bảo vệ & Tiêu chuẩn', 'IP65 mặt trước chống bụi/nước | Tiêu chuẩn IEC/EN 60947-5-1']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'NP2-BR22 - Nút nhấn dù CHINT NP2-BR22 phi 60'],
+                            ['Hãng sản xuất', 'CHINT Electric (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'NP2 Series Ø22'],
+                            ['Chủng loại thiết bị', 'Nút nhấn điều khiển mặt tủ công nghiệp (Push Button)'],
+                            ['Đặc tính kỹ thuật', 'Thiết kế công nghiệp chắc chắn, tiếp điểm tháo lắp dạng mô-đun dễ bảo trì'],
+                            ['Cấp bảo vệ & Tiêu chuẩn', 'IP65 mặt trước chống bụi/nước | Tiêu chuẩn IEC/EN 60947-5-1']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'NP2-BR25 - Nút nhấn dù CHINT NP2-BR25 phi 60'],
+                            ['Hãng sản xuất', 'CHINT Electric (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'NP2 Series Ø22'],
+                            ['Chủng loại thiết bị', 'Nút nhấn điều khiển mặt tủ công nghiệp (Push Button)'],
+                            ['Đặc tính kỹ thuật', 'Thiết kế công nghiệp chắc chắn, tiếp điểm tháo lắp dạng mô-đun dễ bảo trì'],
+                            ['Cấp bảo vệ & Tiêu chuẩn', 'IP65 mặt trước chống bụi/nước | Tiêu chuẩn IEC/EN 60947-5-1']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'NP2-BR31 - Nút nhấn dù CHINT NP2-BR31 phi 60'],
+                            ['Hãng sản xuất', 'CHINT Electric (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'NP2 Series Ø22'],
+                            ['Chủng loại thiết bị', 'Nút nhấn điều khiển mặt tủ công nghiệp (Push Button)'],
+                            ['Đặc tính kỹ thuật', 'Thiết kế công nghiệp chắc chắn, tiếp điểm tháo lắp dạng mô-đun dễ bảo trì'],
+                            ['Cấp bảo vệ & Tiêu chuẩn', 'IP65 mặt trước chống bụi/nước | Tiêu chuẩn IEC/EN 60947-5-1']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'NP2-BR32 - Nút nhấn dù CHINT NP2-BR32 phi 60'],
+                            ['Hãng sản xuất', 'CHINT Electric (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'NP2 Series Ø22'],
+                            ['Chủng loại thiết bị', 'Nút nhấn điều khiển mặt tủ công nghiệp (Push Button)'],
+                            ['Đặc tính kỹ thuật', 'Thiết kế công nghiệp chắc chắn, tiếp điểm tháo lắp dạng mô-đun dễ bảo trì'],
+                            ['Cấp bảo vệ & Tiêu chuẩn', 'IP65 mặt trước chống bụi/nước | Tiêu chuẩn IEC/EN 60947-5-1']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'NP2-BR35 - Nút nhấn dù CHINT NP2-BR35 phi 60'],
+                            ['Hãng sản xuất', 'CHINT Electric (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'NP2 Series Ø22'],
+                            ['Chủng loại thiết bị', 'Nút nhấn điều khiển mặt tủ công nghiệp (Push Button)'],
+                            ['Đặc tính kỹ thuật', 'Thiết kế công nghiệp chắc chắn, tiếp điểm tháo lắp dạng mô-đun dễ bảo trì'],
+                            ['Cấp bảo vệ & Tiêu chuẩn', 'IP65 mặt trước chống bụi/nước | Tiêu chuẩn IEC/EN 60947-5-1']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'NP2-BR42 - Nút nhấn dù CHINT NP2-BR42 phi 60'],
+                            ['Hãng sản xuất', 'CHINT Electric (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'NP2 Series Ø22'],
+                            ['Chủng loại thiết bị', 'Nút nhấn điều khiển mặt tủ công nghiệp (Push Button)'],
+                            ['Đặc tính kỹ thuật', 'Thiết kế công nghiệp chắc chắn, tiếp điểm tháo lắp dạng mô-đun dễ bảo trì'],
+                            ['Cấp bảo vệ & Tiêu chuẩn', 'IP65 mặt trước chống bụi/nước | Tiêu chuẩn IEC/EN 60947-5-1']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'NP2-BR44 - Nút nhấn dù CHINT NP2-BR44 phi 60'],
+                            ['Hãng sản xuất', 'CHINT Electric (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'NP2 Series Ø22'],
+                            ['Chủng loại thiết bị', 'Nút nhấn điều khiển mặt tủ công nghiệp (Push Button)'],
+                            ['Đặc tính kỹ thuật', 'Thiết kế công nghiệp chắc chắn, tiếp điểm tháo lắp dạng mô-đun dễ bảo trì'],
+                            ['Cấp bảo vệ & Tiêu chuẩn', 'IP65 mặt trước chống bụi/nước | Tiêu chuẩn IEC/EN 60947-5-1']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'NP2-BR45 - Nút nhấn dù CHINT NP2-BR45 phi 60'],
+                            ['Hãng sản xuất', 'CHINT Electric (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'NP2 Series Ø22'],
+                            ['Chủng loại thiết bị', 'Nút nhấn điều khiển mặt tủ công nghiệp (Push Button)'],
+                            ['Đặc tính kỹ thuật', 'Thiết kế công nghiệp chắc chắn, tiếp điểm tháo lắp dạng mô-đun dễ bảo trì'],
+                            ['Cấp bảo vệ & Tiêu chuẩn', 'IP65 mặt trước chống bụi/nước | Tiêu chuẩn IEC/EN 60947-5-1']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'NP2-BR52 - Nút nhấn dù CHINT NP2-BR52 phi 60'],
+                            ['Hãng sản xuất', 'CHINT Electric (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'NP2 Series Ø22'],
+                            ['Chủng loại thiết bị', 'Nút nhấn điều khiển mặt tủ công nghiệp (Push Button)'],
+                            ['Đặc tính kỹ thuật', 'Thiết kế công nghiệp chắc chắn, tiếp điểm tháo lắp dạng mô-đun dễ bảo trì'],
+                            ['Cấp bảo vệ & Tiêu chuẩn', 'IP65 mặt trước chống bụi/nước | Tiêu chuẩn IEC/EN 60947-5-1']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'NP2-BS441 - Nút nhấn dù tự giữ CHINT NP2-BS441 xoay để thiết lập lại'],
+                            ['Hãng sản xuất', 'CHINT Electric (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'NP2 Series Ø22'],
+                            ['Chủng loại thiết bị', 'Nút nhấn điều khiển mặt tủ công nghiệp (Push Button)'],
+                            ['Đặc tính kỹ thuật', 'Thiết kế công nghiệp chắc chắn, tiếp điểm tháo lắp dạng mô-đun dễ bảo trì'],
+                            ['Cấp bảo vệ & Tiêu chuẩn', 'IP65 mặt trước chống bụi/nước | Tiêu chuẩn IEC/EN 60947-5-1']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'NP2-BS442 - Nút nhấn dù tự giữ CHINT NP2-BS442 xoay để thiết lập lại'],
+                            ['Hãng sản xuất', 'CHINT Electric (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'NP2 Series Ø22'],
+                            ['Chủng loại thiết bị', 'Nút nhấn điều khiển mặt tủ công nghiệp (Push Button)'],
+                            ['Đặc tính kỹ thuật', 'Thiết kế công nghiệp chắc chắn, tiếp điểm tháo lắp dạng mô-đun dễ bảo trì'],
+                            ['Cấp bảo vệ & Tiêu chuẩn', 'IP65 mặt trước chống bụi/nước | Tiêu chuẩn IEC/EN 60947-5-1']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'NP2-BS443 - Nút nhấn dù tự giữ CHINT NP2-BS443 xoay để thiết lập lại'],
+                            ['Hãng sản xuất', 'CHINT Electric (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'NP2 Series Ø22'],
+                            ['Chủng loại thiết bị', 'Nút nhấn điều khiển mặt tủ công nghiệp (Push Button)'],
+                            ['Đặc tính kỹ thuật', 'Thiết kế công nghiệp chắc chắn, tiếp điểm tháo lắp dạng mô-đun dễ bảo trì'],
+                            ['Cấp bảo vệ & Tiêu chuẩn', 'IP65 mặt trước chống bụi/nước | Tiêu chuẩn IEC/EN 60947-5-1']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'NP2-BS444 - Nút nhấn dù tự giữ CHINT NP2-BS444 xoay để thiết lập lại'],
+                            ['Hãng sản xuất', 'CHINT Electric (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'NP2 Series Ø22'],
+                            ['Chủng loại thiết bị', 'Nút nhấn điều khiển mặt tủ công nghiệp (Push Button)'],
+                            ['Đặc tính kỹ thuật', 'Thiết kế công nghiệp chắc chắn, tiếp điểm tháo lắp dạng mô-đun dễ bảo trì'],
+                            ['Cấp bảo vệ & Tiêu chuẩn', 'IP65 mặt trước chống bụi/nước | Tiêu chuẩn IEC/EN 60947-5-1']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'NP2-BS445 - Nút nhấn dù tự giữ CHINT NP2-BS445 xoay để thiết lập lại'],
+                            ['Hãng sản xuất', 'CHINT Electric (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'NP2 Series Ø22'],
+                            ['Chủng loại thiết bị', 'Nút nhấn điều khiển mặt tủ công nghiệp (Push Button)'],
+                            ['Đặc tính kỹ thuật', 'Thiết kế công nghiệp chắc chắn, tiếp điểm tháo lắp dạng mô-đun dễ bảo trì'],
+                            ['Cấp bảo vệ & Tiêu chuẩn', 'IP65 mặt trước chống bụi/nước | Tiêu chuẩn IEC/EN 60947-5-1']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'NP2-BS541 - Nút nhấn dù tự giữ CHINT NP2-BS541 xoay để thiết lập lại'],
+                            ['Hãng sản xuất', 'CHINT Electric (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'NP2 Series Ø22'],
+                            ['Chủng loại thiết bị', 'Nút nhấn điều khiển mặt tủ công nghiệp (Push Button)'],
+                            ['Đặc tính kỹ thuật', 'Thiết kế công nghiệp chắc chắn, tiếp điểm tháo lắp dạng mô-đun dễ bảo trì'],
+                            ['Cấp bảo vệ & Tiêu chuẩn', 'IP65 mặt trước chống bụi/nước | Tiêu chuẩn IEC/EN 60947-5-1']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'NP2-BS542 - Nút nhấn dù tự giữ CHINT NP2-BS542 xoay để thiết lập lại'],
+                            ['Hãng sản xuất', 'CHINT Electric (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'NP2 Series Ø22'],
+                            ['Chủng loại thiết bị', 'Nút nhấn điều khiển mặt tủ công nghiệp (Push Button)'],
+                            ['Đặc tính kỹ thuật', 'Thiết kế công nghiệp chắc chắn, tiếp điểm tháo lắp dạng mô-đun dễ bảo trì'],
+                            ['Cấp bảo vệ & Tiêu chuẩn', 'IP65 mặt trước chống bụi/nước | Tiêu chuẩn IEC/EN 60947-5-1']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'NP2-BS543 - Nút nhấn dù tự giữ CHINT NP2-BS543 xoay để thiết lập lại'],
+                            ['Hãng sản xuất', 'CHINT Electric (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'NP2 Series Ø22'],
+                            ['Chủng loại thiết bị', 'Nút nhấn điều khiển mặt tủ công nghiệp (Push Button)'],
+                            ['Đặc tính kỹ thuật', 'Thiết kế công nghiệp chắc chắn, tiếp điểm tháo lắp dạng mô-đun dễ bảo trì'],
+                            ['Cấp bảo vệ & Tiêu chuẩn', 'IP65 mặt trước chống bụi/nước | Tiêu chuẩn IEC/EN 60947-5-1']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'NP2-BS544 - Nút nhấn dù tự giữ CHINT NP2-BS544 xoay để thiết lập lại'],
+                            ['Hãng sản xuất', 'CHINT Electric (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'NP2 Series Ø22'],
+                            ['Chủng loại thiết bị', 'Nút nhấn điều khiển mặt tủ công nghiệp (Push Button)'],
+                            ['Đặc tính kỹ thuật', 'Thiết kế công nghiệp chắc chắn, tiếp điểm tháo lắp dạng mô-đun dễ bảo trì'],
+                            ['Cấp bảo vệ & Tiêu chuẩn', 'IP65 mặt trước chống bụi/nước | Tiêu chuẩn IEC/EN 60947-5-1']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'NP2-BS545 - Nút nhấn dù tự giữ CHINT NP2-BS545 xoay để thiết lập lại'],
+                            ['Hãng sản xuất', 'CHINT Electric (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'NP2 Series Ø22'],
+                            ['Chủng loại thiết bị', 'Nút nhấn điều khiển mặt tủ công nghiệp (Push Button)'],
+                            ['Đặc tính kỹ thuật', 'Thiết kế công nghiệp chắc chắn, tiếp điểm tháo lắp dạng mô-đun dễ bảo trì'],
+                            ['Cấp bảo vệ & Tiêu chuẩn', 'IP65 mặt trước chống bụi/nước | Tiêu chuẩn IEC/EN 60947-5-1']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'NP2-BS642 - Nút nhấn dù tự giữ CHINT NP2-BS642 xoay để thiết lập lại'],
+                            ['Hãng sản xuất', 'CHINT Electric (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'NP2 Series Ø22'],
+                            ['Chủng loại thiết bị', 'Nút nhấn điều khiển mặt tủ công nghiệp (Push Button)'],
+                            ['Đặc tính kỹ thuật', 'Thiết kế công nghiệp chắc chắn, tiếp điểm tháo lắp dạng mô-đun dễ bảo trì'],
+                            ['Cấp bảo vệ & Tiêu chuẩn', 'IP65 mặt trước chống bụi/nước | Tiêu chuẩn IEC/EN 60947-5-1']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'NP2-BZ009 - Nút nhấn CHINT NP2-BZ009'],
+                            ['Hãng sản xuất', 'CHINT Electric (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'NP2 Series Ø22'],
+                            ['Chủng loại thiết bị', 'Nút nhấn điều khiển mặt tủ công nghiệp (Push Button)'],
+                            ['Đặc tính kỹ thuật', 'Thiết kế công nghiệp chắc chắn, tiếp điểm tháo lắp dạng mô-đun dễ bảo trì'],
+                            ['Cấp bảo vệ & Tiêu chuẩn', 'IP65 mặt trước chống bụi/nước | Tiêu chuẩn IEC/EN 60947-5-1']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'NP2-EL8425 - Nút nhấn đôi CHINT NP2-EL8425'],
+                            ['Hãng sản xuất', 'CHINT Electric (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'NP2 Series Ø22'],
+                            ['Chủng loại thiết bị', 'Nút nhấn điều khiển mặt tủ công nghiệp (Push Button)'],
+                            ['Đặc tính kỹ thuật', 'Thiết kế công nghiệp chắc chắn, tiếp điểm tháo lắp dạng mô-đun dễ bảo trì'],
+                            ['Cấp bảo vệ & Tiêu chuẩn', 'IP65 mặt trước chống bụi/nước | Tiêu chuẩn IEC/EN 60947-5-1']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'NP2-EW8465 - Nút nhấn 2 nút có đèn CHINT NP2-EW8465 230V LED'],
+                            ['Hãng sản xuất', 'CHINT Electric (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'NP2 Series Ø22'],
+                            ['Chủng loại thiết bị', 'Nút nhấn điều khiển mặt tủ công nghiệp (Push Button)'],
+                            ['Đặc tính kỹ thuật', 'Thiết kế công nghiệp chắc chắn, tiếp điểm tháo lắp dạng mô-đun dễ bảo trì'],
+                            ['Cấp bảo vệ & Tiêu chuẩn', 'IP65 mặt trước chống bụi/nước | Tiêu chuẩn IEC/EN 60947-5-1']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'NP2-EZ009 - Nút nhấn CHINT NP2-EZ009'],
+                            ['Hãng sản xuất', 'CHINT Electric (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'NP2 Series Ø22'],
+                            ['Chủng loại thiết bị', 'Nút nhấn điều khiển mặt tủ công nghiệp (Push Button)'],
+                            ['Đặc tính kỹ thuật', 'Thiết kế công nghiệp chắc chắn, tiếp điểm tháo lắp dạng mô-đun dễ bảo trì'],
+                            ['Cấp bảo vệ & Tiêu chuẩn', 'IP65 mặt trước chống bụi/nước | Tiêu chuẩn IEC/EN 60947-5-1']
+                        ]
+                    ]
+                },
+                // --- Nut_Nhan - KOINO - KOINO Push Series ---
+                'NUTNHAN_KOINO_KOINO Push Series': {
+                    images: [
+                        'Picture/Nut_Nhan/Nut_Nhan_Tu_Giu/KOINO/KOINO Push Series/NF30-PA11-W.jpg',
+                        'Picture/Nut_Nhan/Nut_Nhan_Tu_Giu/KOINO/KOINO Push Series/NF30-PA11-Y.jpg',
+                        'Picture/Nut_Nhan/Nut_Nhan_Tu_Giu/KOINO/KOINO Push Series/NF30-PEM11-G.jpg',
+                        'Picture/Nut_Nhan/Nut_Nhan_Tu_Giu/KOINO/KOINO Push Series/NF30-PEM11-R.jpg',
+                        'Picture/Nut_Nhan/Nut_Nhan_Tu_Giu/KOINO/KOINO Push Series/NF30-PEM11-Y.jpg',
+                        'Picture/Nut_Nhan/Nut_Nhan_Tu_Giu/KOINO/KOINO Push Series/NF30-PER11-G.jpg',
+                        'Picture/Nut_Nhan/Nut_Nhan_Tu_Giu/KOINO/KOINO Push Series/NF30-PER11-R.jpg',
+                        'Picture/Nut_Nhan/Nut_Nhan_Tu_Giu/KOINO/KOINO Push Series/NF30-PER11-Y.jpg',
+                        'Picture/Nut_Nhan/Nut_Nhan_Tu_Giu/KOINO/KOINO Push Series/NF30-PM11-B.jpg',
+                        'Picture/Nut_Nhan/Nut_Nhan_Tu_Giu/KOINO/KOINO Push Series/NF30-PM11-G.jpg',
+                        'Picture/Nut_Nhan/Nut_Nhan_Tu_Giu/KOINO/KOINO Push Series/NF30-PM11-R.jpg',
+                        'Picture/Nut_Nhan/Nut_Nhan_Tu_Giu/KOINO/KOINO Push Series/NF30-PM11-W.jpg',
+                        'Picture/Nut_Nhan/Nut_Nhan_Tu_Giu/KOINO/KOINO Push Series/NF30-PM11-Y.jpg',
+                        'Picture/Nut_Nhan/Nut_Nhan_Tu_Giu/KOINO/KOINO Push Series/NF30W-PA11-B.jpg',
+                        'Picture/Nut_Nhan/Nut_Nhan_Tu_Giu/KOINO/KOINO Push Series/NF30W-PA11-G.jpg',
+                        'Picture/Nut_Nhan/Nut_Nhan_Tu_Giu/KOINO/KOINO Push Series/NF30W-PA11-R.jpg',
+                        'Picture/Nut_Nhan/Nut_Nhan_Tu_Giu/KOINO/KOINO Push Series/NF30W-PA11-W.jpg',
+                        'Picture/Nut_Nhan/Nut_Nhan_Tu_Giu/KOINO/KOINO Push Series/NF30W-PA11-Y.jpg',
+                        'Picture/Nut_Nhan/Nut_Nhan_Tu_Giu/KOINO/KOINO Push Series/NF30W-PEM11-G.jpg',
+                        'Picture/Nut_Nhan/Nut_Nhan_Tu_Giu/KOINO/KOINO Push Series/NF30W-PEM11-R.jpg',
+                        'Picture/Nut_Nhan/Nut_Nhan_Tu_Giu/KOINO/KOINO Push Series/NF30W-PEM11-Y.jpg',
+                        'Picture/Nut_Nhan/Nut_Nhan_Tu_Giu/KOINO/KOINO Push Series/NF30W-PER11-G.jpg',
+                        'Picture/Nut_Nhan/Nut_Nhan_Tu_Giu/KOINO/KOINO Push Series/NF30W-PER11-R.jpg',
+                        'Picture/Nut_Nhan/Nut_Nhan_Tu_Giu/KOINO/KOINO Push Series/NF30W-PER11-Y.jpg'
+                    ],
+                    specs: [
+                        [
+                            ['Mã sản phẩm', 'NF30-PA11-W - Nút nhấn giữ KOINO NF30-PA11-W màu trắng'],
+                            ['Hãng sản xuất', 'KOINO / Kun Hung Electric (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'KOINO Push Series'],
+                            ['Chủng loại thiết bị', 'Nút nhấn điều khiển mặt tủ công nghiệp (Push Button)'],
+                            ['Đặc tính kỹ thuật', 'Thiết kế công nghiệp chắc chắn, tiếp điểm tháo lắp dạng mô-đun dễ bảo trì'],
+                            ['Cấp bảo vệ & Tiêu chuẩn', 'IP65 mặt trước chống bụi/nước | Tiêu chuẩn IEC/EN 60947-5-1']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'NF30-PA11-Y - Nút nhấn giữ KOINO NF30-PA11-Y màu vàng'],
+                            ['Hãng sản xuất', 'KOINO / Kun Hung Electric (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'KOINO Push Series'],
+                            ['Chủng loại thiết bị', 'Nút nhấn điều khiển mặt tủ công nghiệp (Push Button)'],
+                            ['Đặc tính kỹ thuật', 'Thiết kế công nghiệp chắc chắn, tiếp điểm tháo lắp dạng mô-đun dễ bảo trì'],
+                            ['Cấp bảo vệ & Tiêu chuẩn', 'IP65 mặt trước chống bụi/nước | Tiêu chuẩn IEC/EN 60947-5-1']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'NF30-PEM11-G - Nút nhấn đầu nấm KOINO NF30-PEM11-G màu xanh lá'],
+                            ['Hãng sản xuất', 'KOINO / Kun Hung Electric (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'KOINO Push Series'],
+                            ['Chủng loại thiết bị', 'Nút nhấn điều khiển mặt tủ công nghiệp (Push Button)'],
+                            ['Đặc tính kỹ thuật', 'Thiết kế công nghiệp chắc chắn, tiếp điểm tháo lắp dạng mô-đun dễ bảo trì'],
+                            ['Cấp bảo vệ & Tiêu chuẩn', 'IP65 mặt trước chống bụi/nước | Tiêu chuẩn IEC/EN 60947-5-1']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'NF30-PEM11-R - Nút nhấn đầu nấm KOINO NF30-PEM11-R màu đỏ'],
+                            ['Hãng sản xuất', 'KOINO / Kun Hung Electric (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'KOINO Push Series'],
+                            ['Chủng loại thiết bị', 'Nút nhấn điều khiển mặt tủ công nghiệp (Push Button)'],
+                            ['Đặc tính kỹ thuật', 'Thiết kế công nghiệp chắc chắn, tiếp điểm tháo lắp dạng mô-đun dễ bảo trì'],
+                            ['Cấp bảo vệ & Tiêu chuẩn', 'IP65 mặt trước chống bụi/nước | Tiêu chuẩn IEC/EN 60947-5-1']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'NF30-PEM11-Y - Nút nhấn đầu nấm KOINO NF30-PEM11-Y màu vàng'],
+                            ['Hãng sản xuất', 'KOINO / Kun Hung Electric (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'KOINO Push Series'],
+                            ['Chủng loại thiết bị', 'Nút nhấn điều khiển mặt tủ công nghiệp (Push Button)'],
+                            ['Đặc tính kỹ thuật', 'Thiết kế công nghiệp chắc chắn, tiếp điểm tháo lắp dạng mô-đun dễ bảo trì'],
+                            ['Cấp bảo vệ & Tiêu chuẩn', 'IP65 mặt trước chống bụi/nước | Tiêu chuẩn IEC/EN 60947-5-1']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'NF30-PER11-G - Nút nhấn đầu nấm KOINO NF30-PER11-G màu xanh lá'],
+                            ['Hãng sản xuất', 'KOINO / Kun Hung Electric (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'KOINO Push Series'],
+                            ['Chủng loại thiết bị', 'Nút nhấn điều khiển mặt tủ công nghiệp (Push Button)'],
+                            ['Đặc tính kỹ thuật', 'Thiết kế công nghiệp chắc chắn, tiếp điểm tháo lắp dạng mô-đun dễ bảo trì'],
+                            ['Cấp bảo vệ & Tiêu chuẩn', 'IP65 mặt trước chống bụi/nước | Tiêu chuẩn IEC/EN 60947-5-1']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'NF30-PER11-R - Nút nhấn đầu nấm KOINO NF30-PER11-R màu đỏ'],
+                            ['Hãng sản xuất', 'KOINO / Kun Hung Electric (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'KOINO Push Series'],
+                            ['Chủng loại thiết bị', 'Nút nhấn điều khiển mặt tủ công nghiệp (Push Button)'],
+                            ['Đặc tính kỹ thuật', 'Thiết kế công nghiệp chắc chắn, tiếp điểm tháo lắp dạng mô-đun dễ bảo trì'],
+                            ['Cấp bảo vệ & Tiêu chuẩn', 'IP65 mặt trước chống bụi/nước | Tiêu chuẩn IEC/EN 60947-5-1']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'NF30-PER11-Y - Nút nhấn đầu nấm KOINO NF30-PER11-Y màu vàng'],
+                            ['Hãng sản xuất', 'KOINO / Kun Hung Electric (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'KOINO Push Series'],
+                            ['Chủng loại thiết bị', 'Nút nhấn điều khiển mặt tủ công nghiệp (Push Button)'],
+                            ['Đặc tính kỹ thuật', 'Thiết kế công nghiệp chắc chắn, tiếp điểm tháo lắp dạng mô-đun dễ bảo trì'],
+                            ['Cấp bảo vệ & Tiêu chuẩn', 'IP65 mặt trước chống bụi/nước | Tiêu chuẩn IEC/EN 60947-5-1']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'NF30-PM11-B - Nút nhấn nhả KOINO NF30-PM11-B màu xanh dương'],
+                            ['Hãng sản xuất', 'KOINO / Kun Hung Electric (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'KOINO Push Series'],
+                            ['Chủng loại thiết bị', 'Nút nhấn điều khiển mặt tủ công nghiệp (Push Button)'],
+                            ['Đặc tính kỹ thuật', 'Thiết kế công nghiệp chắc chắn, tiếp điểm tháo lắp dạng mô-đun dễ bảo trì'],
+                            ['Cấp bảo vệ & Tiêu chuẩn', 'IP65 mặt trước chống bụi/nước | Tiêu chuẩn IEC/EN 60947-5-1']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'NF30-PM11-G - Nút nhấn nhả KOINO NF30-PM11-G màu xanh lá'],
+                            ['Hãng sản xuất', 'KOINO / Kun Hung Electric (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'KOINO Push Series'],
+                            ['Chủng loại thiết bị', 'Nút nhấn điều khiển mặt tủ công nghiệp (Push Button)'],
+                            ['Đặc tính kỹ thuật', 'Thiết kế công nghiệp chắc chắn, tiếp điểm tháo lắp dạng mô-đun dễ bảo trì'],
+                            ['Cấp bảo vệ & Tiêu chuẩn', 'IP65 mặt trước chống bụi/nước | Tiêu chuẩn IEC/EN 60947-5-1']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'NF30-PM11-R - Nút nhấn nhả KOINO NF30-PM11-R màu đỏ'],
+                            ['Hãng sản xuất', 'KOINO / Kun Hung Electric (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'KOINO Push Series'],
+                            ['Chủng loại thiết bị', 'Nút nhấn điều khiển mặt tủ công nghiệp (Push Button)'],
+                            ['Đặc tính kỹ thuật', 'Thiết kế công nghiệp chắc chắn, tiếp điểm tháo lắp dạng mô-đun dễ bảo trì'],
+                            ['Cấp bảo vệ & Tiêu chuẩn', 'IP65 mặt trước chống bụi/nước | Tiêu chuẩn IEC/EN 60947-5-1']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'NF30-PM11-W - Nút nhấn nhả KOINO NF30-PM11-W màu trắng'],
+                            ['Hãng sản xuất', 'KOINO / Kun Hung Electric (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'KOINO Push Series'],
+                            ['Chủng loại thiết bị', 'Nút nhấn điều khiển mặt tủ công nghiệp (Push Button)'],
+                            ['Đặc tính kỹ thuật', 'Thiết kế công nghiệp chắc chắn, tiếp điểm tháo lắp dạng mô-đun dễ bảo trì'],
+                            ['Cấp bảo vệ & Tiêu chuẩn', 'IP65 mặt trước chống bụi/nước | Tiêu chuẩn IEC/EN 60947-5-1']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'NF30-PM11-Y - Nút nhấn nhả KOINO NF30-PM11-Y màu vàng'],
+                            ['Hãng sản xuất', 'KOINO / Kun Hung Electric (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'KOINO Push Series'],
+                            ['Chủng loại thiết bị', 'Nút nhấn điều khiển mặt tủ công nghiệp (Push Button)'],
+                            ['Đặc tính kỹ thuật', 'Thiết kế công nghiệp chắc chắn, tiếp điểm tháo lắp dạng mô-đun dễ bảo trì'],
+                            ['Cấp bảo vệ & Tiêu chuẩn', 'IP65 mặt trước chống bụi/nước | Tiêu chuẩn IEC/EN 60947-5-1']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'NF30W-PA11-B - Nút nhấn giữ KOINO NF30W-PA11-B màu xanh dương'],
+                            ['Hãng sản xuất', 'KOINO / Kun Hung Electric (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'KOINO Push Series'],
+                            ['Chủng loại thiết bị', 'Nút nhấn điều khiển mặt tủ công nghiệp (Push Button)'],
+                            ['Đặc tính kỹ thuật', 'Thiết kế công nghiệp chắc chắn, tiếp điểm tháo lắp dạng mô-đun dễ bảo trì'],
+                            ['Cấp bảo vệ & Tiêu chuẩn', 'IP65 mặt trước chống bụi/nước | Tiêu chuẩn IEC/EN 60947-5-1']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'NF30W-PA11-G - Nút nhấn giữ KOINO NF30W-PA11-G màu xanh lá'],
+                            ['Hãng sản xuất', 'KOINO / Kun Hung Electric (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'KOINO Push Series'],
+                            ['Chủng loại thiết bị', 'Nút nhấn điều khiển mặt tủ công nghiệp (Push Button)'],
+                            ['Đặc tính kỹ thuật', 'Thiết kế công nghiệp chắc chắn, tiếp điểm tháo lắp dạng mô-đun dễ bảo trì'],
+                            ['Cấp bảo vệ & Tiêu chuẩn', 'IP65 mặt trước chống bụi/nước | Tiêu chuẩn IEC/EN 60947-5-1']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'NF30W-PA11-R - Nút nhấn giữ KOINO NF30W-PA11-R màu đỏ'],
+                            ['Hãng sản xuất', 'KOINO / Kun Hung Electric (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'KOINO Push Series'],
+                            ['Chủng loại thiết bị', 'Nút nhấn điều khiển mặt tủ công nghiệp (Push Button)'],
+                            ['Đặc tính kỹ thuật', 'Thiết kế công nghiệp chắc chắn, tiếp điểm tháo lắp dạng mô-đun dễ bảo trì'],
+                            ['Cấp bảo vệ & Tiêu chuẩn', 'IP65 mặt trước chống bụi/nước | Tiêu chuẩn IEC/EN 60947-5-1']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'NF30W-PA11-W - Nút nhấn giữ KOINO NF30W-PA11-W màu trắng'],
+                            ['Hãng sản xuất', 'KOINO / Kun Hung Electric (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'KOINO Push Series'],
+                            ['Chủng loại thiết bị', 'Nút nhấn điều khiển mặt tủ công nghiệp (Push Button)'],
+                            ['Đặc tính kỹ thuật', 'Thiết kế công nghiệp chắc chắn, tiếp điểm tháo lắp dạng mô-đun dễ bảo trì'],
+                            ['Cấp bảo vệ & Tiêu chuẩn', 'IP65 mặt trước chống bụi/nước | Tiêu chuẩn IEC/EN 60947-5-1']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'NF30W-PA11-Y - Nút nhấn giữ KOINO NF30W-PA11-Y màu vàng'],
+                            ['Hãng sản xuất', 'KOINO / Kun Hung Electric (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'KOINO Push Series'],
+                            ['Chủng loại thiết bị', 'Nút nhấn điều khiển mặt tủ công nghiệp (Push Button)'],
+                            ['Đặc tính kỹ thuật', 'Thiết kế công nghiệp chắc chắn, tiếp điểm tháo lắp dạng mô-đun dễ bảo trì'],
+                            ['Cấp bảo vệ & Tiêu chuẩn', 'IP65 mặt trước chống bụi/nước | Tiêu chuẩn IEC/EN 60947-5-1']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'NF30W-PEM11-G - Nút nhấn đầu nấm KOINO NF30W-PEM11-G màu xanh lá'],
+                            ['Hãng sản xuất', 'KOINO / Kun Hung Electric (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'KOINO Push Series'],
+                            ['Chủng loại thiết bị', 'Nút nhấn điều khiển mặt tủ công nghiệp (Push Button)'],
+                            ['Đặc tính kỹ thuật', 'Thiết kế công nghiệp chắc chắn, tiếp điểm tháo lắp dạng mô-đun dễ bảo trì'],
+                            ['Cấp bảo vệ & Tiêu chuẩn', 'IP65 mặt trước chống bụi/nước | Tiêu chuẩn IEC/EN 60947-5-1']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'NF30W-PEM11-R - Nút nhấn đầu nấm KOINO NF30W-PEM11-R màu đỏ'],
+                            ['Hãng sản xuất', 'KOINO / Kun Hung Electric (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'KOINO Push Series'],
+                            ['Chủng loại thiết bị', 'Nút nhấn điều khiển mặt tủ công nghiệp (Push Button)'],
+                            ['Đặc tính kỹ thuật', 'Thiết kế công nghiệp chắc chắn, tiếp điểm tháo lắp dạng mô-đun dễ bảo trì'],
+                            ['Cấp bảo vệ & Tiêu chuẩn', 'IP65 mặt trước chống bụi/nước | Tiêu chuẩn IEC/EN 60947-5-1']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'NF30W-PEM11-Y - Nút nhấn đầu nấm KOINO NF30W-PEM11-Y màu vàng'],
+                            ['Hãng sản xuất', 'KOINO / Kun Hung Electric (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'KOINO Push Series'],
+                            ['Chủng loại thiết bị', 'Nút nhấn điều khiển mặt tủ công nghiệp (Push Button)'],
+                            ['Đặc tính kỹ thuật', 'Thiết kế công nghiệp chắc chắn, tiếp điểm tháo lắp dạng mô-đun dễ bảo trì'],
+                            ['Cấp bảo vệ & Tiêu chuẩn', 'IP65 mặt trước chống bụi/nước | Tiêu chuẩn IEC/EN 60947-5-1']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'NF30W-PER11-G - Nút nhấn đầu nấm KOINO NF30W-PER11-G màu xanh lá'],
+                            ['Hãng sản xuất', 'KOINO / Kun Hung Electric (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'KOINO Push Series'],
+                            ['Chủng loại thiết bị', 'Nút nhấn điều khiển mặt tủ công nghiệp (Push Button)'],
+                            ['Đặc tính kỹ thuật', 'Thiết kế công nghiệp chắc chắn, tiếp điểm tháo lắp dạng mô-đun dễ bảo trì'],
+                            ['Cấp bảo vệ & Tiêu chuẩn', 'IP65 mặt trước chống bụi/nước | Tiêu chuẩn IEC/EN 60947-5-1']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'NF30W-PER11-R - Nút nhấn đầu nấm KOINO NF30W-PER11-R màu đỏ'],
+                            ['Hãng sản xuất', 'KOINO / Kun Hung Electric (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'KOINO Push Series'],
+                            ['Chủng loại thiết bị', 'Nút nhấn điều khiển mặt tủ công nghiệp (Push Button)'],
+                            ['Đặc tính kỹ thuật', 'Thiết kế công nghiệp chắc chắn, tiếp điểm tháo lắp dạng mô-đun dễ bảo trì'],
+                            ['Cấp bảo vệ & Tiêu chuẩn', 'IP65 mặt trước chống bụi/nước | Tiêu chuẩn IEC/EN 60947-5-1']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'NF30W-PER11-Y - Nút nhấn đầu nấm KOINO NF30W-PER11-Y màu vàng'],
+                            ['Hãng sản xuất', 'KOINO / Kun Hung Electric (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'KOINO Push Series'],
+                            ['Chủng loại thiết bị', 'Nút nhấn điều khiển mặt tủ công nghiệp (Push Button)'],
+                            ['Đặc tính kỹ thuật', 'Thiết kế công nghiệp chắc chắn, tiếp điểm tháo lắp dạng mô-đun dễ bảo trì'],
+                            ['Cấp bảo vệ & Tiêu chuẩn', 'IP65 mặt trước chống bụi/nước | Tiêu chuẩn IEC/EN 60947-5-1']
+                        ]
+                    ]
+                },
+                // --- Nut_Nhan - KOINO - NS22 Series Ø22 ---
+                'NUTNHAN_KOINO_NS22 Series Ø22': {
+                    images: [
+                        'Picture/Nut_Nhan/Nut_Nhan_Tu_Giu/KOINO/NS22 Series Ø22/NS22-PEM-G1A01B.jpg',
+                        'Picture/Nut_Nhan/Nut_Nhan_Tu_Giu/KOINO/NS22 Series Ø22/NS22-PEM-R1A01B.jpg',
+                        'Picture/Nut_Nhan/Nut_Nhan_Tu_Giu/KOINO/NS22 Series Ø22/NS22-PEM-Y1A01B.jpg',
+                        'Picture/Nut_Nhan/Nut_Nhan_Tu_Giu/KOINO/NS22 Series Ø22/NS22-PER-G1A01B.jpg',
+                        'Picture/Nut_Nhan/Nut_Nhan_Tu_Giu/KOINO/NS22 Series Ø22/NS22-PER-R1A01B.jpg',
+                        'Picture/Nut_Nhan/Nut_Nhan_Tu_Giu/KOINO/NS22 Series Ø22/NS22-PER-Y1A01B.jpg'
+                    ],
+                    specs: [
+                        [
+                            ['Mã sản phẩm', 'NS22-PEM-G1A01B - Nút nhấn đầu nấm KOINO NS22-PEM-G1A01B màu xanh lá'],
+                            ['Hãng sản xuất', 'KOINO / Kun Hung Electric (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'NS22 Series Ø22'],
+                            ['Chủng loại thiết bị', 'Nút nhấn điều khiển mặt tủ công nghiệp (Push Button)'],
+                            ['Đặc tính kỹ thuật', 'Thiết kế công nghiệp chắc chắn, tiếp điểm tháo lắp dạng mô-đun dễ bảo trì'],
+                            ['Cấp bảo vệ & Tiêu chuẩn', 'IP65 mặt trước chống bụi/nước | Tiêu chuẩn IEC/EN 60947-5-1']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'NS22-PEM-R1A01B - Nút nhấn đầu nấm KOINO NS22-PEM-R1A01B màu đỏ'],
+                            ['Hãng sản xuất', 'KOINO / Kun Hung Electric (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'NS22 Series Ø22'],
+                            ['Chủng loại thiết bị', 'Nút nhấn điều khiển mặt tủ công nghiệp (Push Button)'],
+                            ['Đặc tính kỹ thuật', 'Thiết kế công nghiệp chắc chắn, tiếp điểm tháo lắp dạng mô-đun dễ bảo trì'],
+                            ['Cấp bảo vệ & Tiêu chuẩn', 'IP65 mặt trước chống bụi/nước | Tiêu chuẩn IEC/EN 60947-5-1']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'NS22-PEM-Y1A01B - Nút nhấn đầu nấm KOINO NS22-PEM-Y1A01B màu vàng'],
+                            ['Hãng sản xuất', 'KOINO / Kun Hung Electric (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'NS22 Series Ø22'],
+                            ['Chủng loại thiết bị', 'Nút nhấn điều khiển mặt tủ công nghiệp (Push Button)'],
+                            ['Đặc tính kỹ thuật', 'Thiết kế công nghiệp chắc chắn, tiếp điểm tháo lắp dạng mô-đun dễ bảo trì'],
+                            ['Cấp bảo vệ & Tiêu chuẩn', 'IP65 mặt trước chống bụi/nước | Tiêu chuẩn IEC/EN 60947-5-1']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'NS22-PER-G1A01B - Nút nhấn đầu nấm KOINO NS22-PER-G1A01B màu xanh lá'],
+                            ['Hãng sản xuất', 'KOINO / Kun Hung Electric (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'NS22 Series Ø22'],
+                            ['Chủng loại thiết bị', 'Nút nhấn điều khiển mặt tủ công nghiệp (Push Button)'],
+                            ['Đặc tính kỹ thuật', 'Thiết kế công nghiệp chắc chắn, tiếp điểm tháo lắp dạng mô-đun dễ bảo trì'],
+                            ['Cấp bảo vệ & Tiêu chuẩn', 'IP65 mặt trước chống bụi/nước | Tiêu chuẩn IEC/EN 60947-5-1']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'NS22-PER-R1A01B - Nút nhấn đầu nấm KOINO NS22-PER-R1A01B màu đỏ'],
+                            ['Hãng sản xuất', 'KOINO / Kun Hung Electric (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'NS22 Series Ø22'],
+                            ['Chủng loại thiết bị', 'Nút nhấn điều khiển mặt tủ công nghiệp (Push Button)'],
+                            ['Đặc tính kỹ thuật', 'Thiết kế công nghiệp chắc chắn, tiếp điểm tháo lắp dạng mô-đun dễ bảo trì'],
+                            ['Cấp bảo vệ & Tiêu chuẩn', 'IP65 mặt trước chống bụi/nước | Tiêu chuẩn IEC/EN 60947-5-1']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'NS22-PER-Y1A01B - Nút nhấn đầu nấm KOINO NS22-PER-Y1A01B màu vàng'],
+                            ['Hãng sản xuất', 'KOINO / Kun Hung Electric (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'NS22 Series Ø22'],
+                            ['Chủng loại thiết bị', 'Nút nhấn điều khiển mặt tủ công nghiệp (Push Button)'],
+                            ['Đặc tính kỹ thuật', 'Thiết kế công nghiệp chắc chắn, tiếp điểm tháo lắp dạng mô-đun dễ bảo trì'],
+                            ['Cấp bảo vệ & Tiêu chuẩn', 'IP65 mặt trước chống bụi/nước | Tiêu chuẩn IEC/EN 60947-5-1']
+                        ]
+                    ]
+                },
+                // --- PLC - Wecon - LX3V Series ---
+                'PLC_WECON_LX3V Series': {
+                    images: [
+                        'Picture/PLC/Wecon/LX3V Series/LX3V-0806MR-A2.jpg',
+                        'Picture/PLC/Wecon/LX3V Series/LX3V-0806MT-A2.jpg',
+                        'Picture/PLC/Wecon/LX3V Series/LX3V-1212MR-A.jpg',
+                        'Picture/PLC/Wecon/LX3V Series/LX3V-1212MT-A.jpg',
+                        'Picture/PLC/Wecon/LX3V Series/LX3V-1412MR-A.jpg',
+                        'Picture/PLC/Wecon/LX3V Series/LX3V-1412MT-A.jpg',
+                        'Picture/PLC/Wecon/LX3V Series/LX3V-1616MT-A.jpg',
+                        'Picture/PLC/Wecon/LX3V Series/LX3V-3624MR-A.jpg',
+                        'Picture/PLC/Wecon/LX3V Series/LX3V-3624MT-A.jpg'
+                    ],
+                    specs: [
+                        [
+                            ['Mã sản phẩm', 'LX3V-0806MR-A2 - PLC Wecon LX3V-0806MR-A2 nguồn 220VAC'],
+                            ['Hãng sản xuất', 'Wecon Technology (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'LX3V Series'],
+                            ['Chủng loại thiết bị', 'Bộ điều khiển lập trình công nghiệp (PLC)'],
+                            ['Nguồn cấp', '3V'],
+                            ['Truyền thông & Mở rộng', 'Hỗ trợ cổng lập trình USB/RS485/Ethernet Modbus, mở rộng module I/O linh hoạt'],
+                            ['Ứng dụng tiêu biểu', 'Tự động hóa dây chuyền sản xuất, điều khiển máy đóng gói, HVAC, hệ thống băng tải']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'LX3V-0806MT-A2 - PLC Wecon LX3V-0806MT-A2 nguồn 220VAC'],
+                            ['Hãng sản xuất', 'Wecon Technology (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'LX3V Series'],
+                            ['Chủng loại thiết bị', 'Bộ điều khiển lập trình công nghiệp (PLC)'],
+                            ['Nguồn cấp', '3V'],
+                            ['Truyền thông & Mở rộng', 'Hỗ trợ cổng lập trình USB/RS485/Ethernet Modbus, mở rộng module I/O linh hoạt'],
+                            ['Ứng dụng tiêu biểu', 'Tự động hóa dây chuyền sản xuất, điều khiển máy đóng gói, HVAC, hệ thống băng tải']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'LX3V-1212MR-A - PLC Wecon LX3V-1212MR-A nguồn 220VAC'],
+                            ['Hãng sản xuất', 'Wecon Technology (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'LX3V Series'],
+                            ['Chủng loại thiết bị', 'Bộ điều khiển lập trình công nghiệp (PLC)'],
+                            ['Nguồn cấp', '3V'],
+                            ['Truyền thông & Mở rộng', 'Hỗ trợ cổng lập trình USB/RS485/Ethernet Modbus, mở rộng module I/O linh hoạt'],
+                            ['Ứng dụng tiêu biểu', 'Tự động hóa dây chuyền sản xuất, điều khiển máy đóng gói, HVAC, hệ thống băng tải']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'LX3V-1212MT-A - PLC Wecon LX3V-1212MT-A nguồn 220VAC'],
+                            ['Hãng sản xuất', 'Wecon Technology (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'LX3V Series'],
+                            ['Chủng loại thiết bị', 'Bộ điều khiển lập trình công nghiệp (PLC)'],
+                            ['Nguồn cấp', '3V'],
+                            ['Truyền thông & Mở rộng', 'Hỗ trợ cổng lập trình USB/RS485/Ethernet Modbus, mở rộng module I/O linh hoạt'],
+                            ['Ứng dụng tiêu biểu', 'Tự động hóa dây chuyền sản xuất, điều khiển máy đóng gói, HVAC, hệ thống băng tải']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'LX3V-1412MR-A - PLC Wecon LX3V-1412MR-A nguồn 220VAC'],
+                            ['Hãng sản xuất', 'Wecon Technology (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'LX3V Series'],
+                            ['Chủng loại thiết bị', 'Bộ điều khiển lập trình công nghiệp (PLC)'],
+                            ['Nguồn cấp', '3V'],
+                            ['Truyền thông & Mở rộng', 'Hỗ trợ cổng lập trình USB/RS485/Ethernet Modbus, mở rộng module I/O linh hoạt'],
+                            ['Ứng dụng tiêu biểu', 'Tự động hóa dây chuyền sản xuất, điều khiển máy đóng gói, HVAC, hệ thống băng tải']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'LX3V-1412MT-A - PLC Wecon LX3V-1412MT-A nguồn 220VAC'],
+                            ['Hãng sản xuất', 'Wecon Technology (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'LX3V Series'],
+                            ['Chủng loại thiết bị', 'Bộ điều khiển lập trình công nghiệp (PLC)'],
+                            ['Nguồn cấp', '3V'],
+                            ['Truyền thông & Mở rộng', 'Hỗ trợ cổng lập trình USB/RS485/Ethernet Modbus, mở rộng module I/O linh hoạt'],
+                            ['Ứng dụng tiêu biểu', 'Tự động hóa dây chuyền sản xuất, điều khiển máy đóng gói, HVAC, hệ thống băng tải']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'LX3V-1616MT-A - PLC Wecon LX3V-1616MT-A nguồn 220VAC'],
+                            ['Hãng sản xuất', 'Wecon Technology (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'LX3V Series'],
+                            ['Chủng loại thiết bị', 'Bộ điều khiển lập trình công nghiệp (PLC)'],
+                            ['Nguồn cấp', '3V'],
+                            ['Truyền thông & Mở rộng', 'Hỗ trợ cổng lập trình USB/RS485/Ethernet Modbus, mở rộng module I/O linh hoạt'],
+                            ['Ứng dụng tiêu biểu', 'Tự động hóa dây chuyền sản xuất, điều khiển máy đóng gói, HVAC, hệ thống băng tải']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'LX3V-3624MR-A - PLC Wecon LX3V-3624MR-A nguồn 220VAC'],
+                            ['Hãng sản xuất', 'Wecon Technology (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'LX3V Series'],
+                            ['Chủng loại thiết bị', 'Bộ điều khiển lập trình công nghiệp (PLC)'],
+                            ['Nguồn cấp', '3V'],
+                            ['Truyền thông & Mở rộng', 'Hỗ trợ cổng lập trình USB/RS485/Ethernet Modbus, mở rộng module I/O linh hoạt'],
+                            ['Ứng dụng tiêu biểu', 'Tự động hóa dây chuyền sản xuất, điều khiển máy đóng gói, HVAC, hệ thống băng tải']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'LX3V-3624MT-A - PLC Wecon LX3V-3624MT-A nguồn 220VAC'],
+                            ['Hãng sản xuất', 'Wecon Technology (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'LX3V Series'],
+                            ['Chủng loại thiết bị', 'Bộ điều khiển lập trình công nghiệp (PLC)'],
+                            ['Nguồn cấp', '3V'],
+                            ['Truyền thông & Mở rộng', 'Hỗ trợ cổng lập trình USB/RS485/Ethernet Modbus, mở rộng module I/O linh hoạt'],
+                            ['Ứng dụng tiêu biểu', 'Tự động hóa dây chuyền sản xuất, điều khiển máy đóng gói, HVAC, hệ thống băng tải']
+                        ]
+                    ]
+                },
+                // --- PLC - Wecon - LX5V Series ---
+                'PLC_WECON_LX5V Series': {
+                    images: [
+                        'Picture/PLC/Wecon/LX5V Series/LX5V-1412MT-A.jpg',
+                        'Picture/PLC/Wecon/LX5V Series/LX5V-1412MT-AN.jpg',
+                        'Picture/PLC/Wecon/LX5V Series/LX5V-1616MT-A.jpg',
+                        'Picture/PLC/Wecon/LX5V Series/LX5V-1616MT-AN.jpg',
+                        'Picture/PLC/Wecon/LX5V Series/LX5V-2424MT-A.jpg',
+                        'Picture/PLC/Wecon/LX5V Series/LX5V-3624MT-AN.jpg'
+                    ],
+                    specs: [
+                        [
+                            ['Mã sản phẩm', 'LX5V-1412MT-A - PLC Wecon LX5V-1412MT-A nguồn 220VAC'],
+                            ['Hãng sản xuất', 'Wecon Technology (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'LX5V Series'],
+                            ['Chủng loại thiết bị', 'Bộ điều khiển lập trình công nghiệp (PLC)'],
+                            ['Nguồn cấp', '5V'],
+                            ['Truyền thông & Mở rộng', 'Hỗ trợ cổng lập trình USB/RS485/Ethernet Modbus, mở rộng module I/O linh hoạt'],
+                            ['Ứng dụng tiêu biểu', 'Tự động hóa dây chuyền sản xuất, điều khiển máy đóng gói, HVAC, hệ thống băng tải']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'LX5V-1412MT-AN - PLC cổng Ethernet Wecon LX5V-1412MT-AN nguồn 220VAC'],
+                            ['Hãng sản xuất', 'Wecon Technology (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'LX5V Series'],
+                            ['Chủng loại thiết bị', 'Bộ điều khiển lập trình công nghiệp (PLC)'],
+                            ['Nguồn cấp', '5V'],
+                            ['Truyền thông & Mở rộng', 'Hỗ trợ cổng lập trình USB/RS485/Ethernet Modbus, mở rộng module I/O linh hoạt'],
+                            ['Ứng dụng tiêu biểu', 'Tự động hóa dây chuyền sản xuất, điều khiển máy đóng gói, HVAC, hệ thống băng tải']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'LX5V-1616MT-A - PLC Wecon LX5V-1616MT-A nguồn 220VAC'],
+                            ['Hãng sản xuất', 'Wecon Technology (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'LX5V Series'],
+                            ['Chủng loại thiết bị', 'Bộ điều khiển lập trình công nghiệp (PLC)'],
+                            ['Nguồn cấp', '5V'],
+                            ['Truyền thông & Mở rộng', 'Hỗ trợ cổng lập trình USB/RS485/Ethernet Modbus, mở rộng module I/O linh hoạt'],
+                            ['Ứng dụng tiêu biểu', 'Tự động hóa dây chuyền sản xuất, điều khiển máy đóng gói, HVAC, hệ thống băng tải']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'LX5V-1616MT-AN - PLC cổng Ethernet Wecon LX5V-1616MT-AN nguồn 220VAC'],
+                            ['Hãng sản xuất', 'Wecon Technology (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'LX5V Series'],
+                            ['Chủng loại thiết bị', 'Bộ điều khiển lập trình công nghiệp (PLC)'],
+                            ['Nguồn cấp', '5V'],
+                            ['Truyền thông & Mở rộng', 'Hỗ trợ cổng lập trình USB/RS485/Ethernet Modbus, mở rộng module I/O linh hoạt'],
+                            ['Ứng dụng tiêu biểu', 'Tự động hóa dây chuyền sản xuất, điều khiển máy đóng gói, HVAC, hệ thống băng tải']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'LX5V-2424MT-A - PLC cổng Ethernet Wecon LX5V-2424MT-A nguồn 220VAC'],
+                            ['Hãng sản xuất', 'Wecon Technology (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'LX5V Series'],
+                            ['Chủng loại thiết bị', 'Bộ điều khiển lập trình công nghiệp (PLC)'],
+                            ['Nguồn cấp', '5V'],
+                            ['Truyền thông & Mở rộng', 'Hỗ trợ cổng lập trình USB/RS485/Ethernet Modbus, mở rộng module I/O linh hoạt'],
+                            ['Ứng dụng tiêu biểu', 'Tự động hóa dây chuyền sản xuất, điều khiển máy đóng gói, HVAC, hệ thống băng tải']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'LX5V-3624MT-AN - PLC cổng Ethernet Wecon LX5V-3624MT-AN nguồn 220VAC'],
+                            ['Hãng sản xuất', 'Wecon Technology (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'LX5V Series'],
+                            ['Chủng loại thiết bị', 'Bộ điều khiển lập trình công nghiệp (PLC)'],
+                            ['Nguồn cấp', '5V'],
+                            ['Truyền thông & Mở rộng', 'Hỗ trợ cổng lập trình USB/RS485/Ethernet Modbus, mở rộng module I/O linh hoạt'],
+                            ['Ứng dụng tiêu biểu', 'Tự động hóa dây chuyền sản xuất, điều khiển máy đóng gói, HVAC, hệ thống băng tải']
+                        ]
+                    ]
+                },
+                // --- PLC - Wecon - Wecon PLC Series ---
+                'PLC_WECON_Wecon PLC Series': {
+                    images: [
+                        'Picture/PLC/Wecon/Wecon PLC Series/LX5S-1412MR-AN.jpg',
+                        'Picture/PLC/Wecon/Wecon PLC Series/LX5S-1412MT-AN.jpg',
+                        'Picture/PLC/Wecon/Wecon PLC Series/LX5S-3624MR-AN.jpg',
+                        'Picture/PLC/Wecon/Wecon PLC Series/LX5S-3624MT-AN.jpg'
+                    ],
+                    specs: [
+                        [
+                            ['Mã sản phẩm', 'LX5S-1412MR-AN - PLC cổng Ethernet Wecon LX5S-1412MR-AN nguồn 220VAC'],
+                            ['Hãng sản xuất', 'Wecon Technology (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'Wecon PLC Series'],
+                            ['Chủng loại thiết bị', 'Bộ điều khiển lập trình công nghiệp (PLC)'],
+                            ['Nguồn cấp', '220VAC'],
+                            ['Truyền thông & Mở rộng', 'Hỗ trợ cổng lập trình USB/RS485/Ethernet Modbus, mở rộng module I/O linh hoạt'],
+                            ['Ứng dụng tiêu biểu', 'Tự động hóa dây chuyền sản xuất, điều khiển máy đóng gói, HVAC, hệ thống băng tải']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'LX5S-1412MT-AN - PLC cổng Ethernet Wecon LX5S-1412MT-AN nguồn 220VAC'],
+                            ['Hãng sản xuất', 'Wecon Technology (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'Wecon PLC Series'],
+                            ['Chủng loại thiết bị', 'Bộ điều khiển lập trình công nghiệp (PLC)'],
+                            ['Nguồn cấp', '220VAC'],
+                            ['Truyền thông & Mở rộng', 'Hỗ trợ cổng lập trình USB/RS485/Ethernet Modbus, mở rộng module I/O linh hoạt'],
+                            ['Ứng dụng tiêu biểu', 'Tự động hóa dây chuyền sản xuất, điều khiển máy đóng gói, HVAC, hệ thống băng tải']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'LX5S-3624MR-AN - PLC cổng Ethernet Wecon LX5S-3624MR-AN nguồn 220VAC'],
+                            ['Hãng sản xuất', 'Wecon Technology (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'Wecon PLC Series'],
+                            ['Chủng loại thiết bị', 'Bộ điều khiển lập trình công nghiệp (PLC)'],
+                            ['Nguồn cấp', '220VAC'],
+                            ['Truyền thông & Mở rộng', 'Hỗ trợ cổng lập trình USB/RS485/Ethernet Modbus, mở rộng module I/O linh hoạt'],
+                            ['Ứng dụng tiêu biểu', 'Tự động hóa dây chuyền sản xuất, điều khiển máy đóng gói, HVAC, hệ thống băng tải']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'LX5S-3624MT-AN - PLC cổng Ethernet Wecon LX5S-3624MT-AN nguồn 220VAC'],
+                            ['Hãng sản xuất', 'Wecon Technology (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'Wecon PLC Series'],
+                            ['Chủng loại thiết bị', 'Bộ điều khiển lập trình công nghiệp (PLC)'],
+                            ['Nguồn cấp', '220VAC'],
+                            ['Truyền thông & Mở rộng', 'Hỗ trợ cổng lập trình USB/RS485/Ethernet Modbus, mở rộng module I/O linh hoạt'],
+                            ['Ứng dụng tiêu biểu', 'Tự động hóa dây chuyền sản xuất, điều khiển máy đóng gói, HVAC, hệ thống băng tải']
+                        ]
+                    ]
+                },
+                // --- Relay-Nhiet - Fuji - TR-0N Series ---
+                'RELAYNHIET_FUJI_TR-0N Series': {
+                    images: [
+                        'Picture/Relay-Nhiet/Fuji/TR-0N Series/TR-0N.jpg'
+                    ],
+                    specs: [
+                        [
+                            ['Mã sản phẩm', 'TR-0N - Relay nhiệt Fuji Electric TR-0N 9-13A'],
+                            ['Hãng sản xuất', 'Fuji Electric (Nhật Bản)'],
+                            ['Dòng sản phẩm (Series)', 'TR-0N Series'],
+                            ['Dải dòng bảo vệ', '9-13A'],
+                            ['Chức năng chính', 'Bảo vệ quá tải nhiệt và mất pha cho động cơ điện 3 pha, lắp trực tiếp dưới Contactor'],
+                            ['Tính năng & Tiêu chuẩn', 'Tích hợp nút Test/Reset (Manual/Auto), tiếp điểm phụ 1NO+1NC | IEC 60947-4-1']
+                        ]
+                    ]
+                },
+                // --- Relay-Nhiet - Fuji - TR-5-1N Series ---
+                'RELAYNHIET_FUJI_TR-5-1N Series': {
+                    images: [
+                        'Picture/Relay-Nhiet/Fuji/TR-5-1N Series/TR-5-1N.jpg'
+                    ],
+                    specs: [
+                        [
+                            ['Mã sản phẩm', 'TR-5-1N - Rơle nhiệt Fuji Electric TR-5-1N 12A Dùng cho SC-4-0, SC-4-1, SC-5-1'],
+                            ['Hãng sản xuất', 'Fuji Electric (Nhật Bản)'],
+                            ['Dòng sản phẩm (Series)', 'TR-5-1N Series'],
+                            ['Dải dòng bảo vệ', '12A'],
+                            ['Chức năng chính', 'Bảo vệ quá tải nhiệt và mất pha cho động cơ điện 3 pha, lắp trực tiếp dưới Contactor'],
+                            ['Tính năng & Tiêu chuẩn', 'Tích hợp nút Test/Reset (Manual/Auto), tiếp điểm phụ 1NO+1NC | IEC 60947-4-1']
+                        ]
+                    ]
+                },
+                // --- Relay-Nhiet - Fuji - TR-N Series ---
+                'RELAYNHIET_FUJI_TR-N Series': {
+                    images: [
+                        'Picture/Relay-Nhiet/Fuji/TR-N Series/SC-N2S.jpg',
+                        'Picture/Relay-Nhiet/Fuji/TR-N Series/TR-N10.jpg',
+                        'Picture/Relay-Nhiet/Fuji/TR-N Series/TR-N2.jpg',
+                        'Picture/Relay-Nhiet/Fuji/TR-N Series/TR-N5.jpg',
+                        'Picture/Relay-Nhiet/Fuji/TR-N Series/TR-N6.jpg',
+                        'Picture/Relay-Nhiet/Fuji/TR-N Series/TR-N7.jpg',
+                        'Picture/Relay-Nhiet/Fuji/TR-N Series/TR-N8.jpg'
+                    ],
+                    specs: [
+                        [
+                            ['Mã sản phẩm', 'SC-N2S - Rơle nhiệt Fuji Electric TR-N3 24A | Relay nhiệt Dùng cho SC-N2S, SC-N3'],
+                            ['Hãng sản xuất', 'Fuji Electric (Nhật Bản)'],
+                            ['Dòng sản phẩm (Series)', 'TR-N Series'],
+                            ['Dải dòng bảo vệ', '24A'],
+                            ['Chức năng chính', 'Bảo vệ quá tải nhiệt và mất pha cho động cơ điện 3 pha, lắp trực tiếp dưới Contactor'],
+                            ['Tính năng & Tiêu chuẩn', 'Tích hợp nút Test/Reset (Manual/Auto), tiếp điểm phụ 1NO+1NC | IEC 60947-4-1']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'TR-N10 - Rơle nhiệt Fuji Electric TR-N10 125A | Relay nhiệt Dùng cho SC-N10'],
+                            ['Hãng sản xuất', 'Fuji Electric (Nhật Bản)'],
+                            ['Dòng sản phẩm (Series)', 'TR-N Series'],
+                            ['Dải dòng bảo vệ', '125A'],
+                            ['Chức năng chính', 'Bảo vệ quá tải nhiệt và mất pha cho động cơ điện 3 pha, lắp trực tiếp dưới Contactor'],
+                            ['Tính năng & Tiêu chuẩn', 'Tích hợp nút Test/Reset (Manual/Auto), tiếp điểm phụ 1NO+1NC | IEC 60947-4-1']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'TR-N2 - Rơle nhiệt Fuji Electric TR-N2 12A | Relay nhiệt cho SC-N1, SC-N2'],
+                            ['Hãng sản xuất', 'Fuji Electric (Nhật Bản)'],
+                            ['Dòng sản phẩm (Series)', 'TR-N Series'],
+                            ['Dải dòng bảo vệ', '12A'],
+                            ['Chức năng chính', 'Bảo vệ quá tải nhiệt và mất pha cho động cơ điện 3 pha, lắp trực tiếp dưới Contactor'],
+                            ['Tính năng & Tiêu chuẩn', 'Tích hợp nút Test/Reset (Manual/Auto), tiếp điểm phụ 1NO+1NC | IEC 60947-4-1']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'TR-N5 - Rơle nhiệt Fuji Electric TR-N5 53A | Relay nhiệt Dùng cho SC-N4, SC-N5'],
+                            ['Hãng sản xuất', 'Fuji Electric (Nhật Bản)'],
+                            ['Dòng sản phẩm (Series)', 'TR-N Series'],
+                            ['Dải dòng bảo vệ', '53A'],
+                            ['Chức năng chính', 'Bảo vệ quá tải nhiệt và mất pha cho động cơ điện 3 pha, lắp trực tiếp dưới Contactor'],
+                            ['Tính năng & Tiêu chuẩn', 'Tích hợp nút Test/Reset (Manual/Auto), tiếp điểm phụ 1NO+1NC | IEC 60947-4-1']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'TR-N6 - Rơle nhiệt Fuji Electric TR-N6 85A | Relay nhiệt Dùng cho SC-N6'],
+                            ['Hãng sản xuất', 'Fuji Electric (Nhật Bản)'],
+                            ['Dòng sản phẩm (Series)', 'TR-N Series'],
+                            ['Dải dòng bảo vệ', '85A'],
+                            ['Chức năng chính', 'Bảo vệ quá tải nhiệt và mất pha cho động cơ điện 3 pha, lắp trực tiếp dưới Contactor'],
+                            ['Tính năng & Tiêu chuẩn', 'Tích hợp nút Test/Reset (Manual/Auto), tiếp điểm phụ 1NO+1NC | IEC 60947-4-1']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'TR-N7 - Rơle nhiệt Fuji Electric TR-N7 110A | Relay nhiệt Dùng cho SC-N7'],
+                            ['Hãng sản xuất', 'Fuji Electric (Nhật Bản)'],
+                            ['Dòng sản phẩm (Series)', 'TR-N Series'],
+                            ['Dải dòng bảo vệ', '110A'],
+                            ['Chức năng chính', 'Bảo vệ quá tải nhiệt và mất pha cho động cơ điện 3 pha, lắp trực tiếp dưới Contactor'],
+                            ['Tính năng & Tiêu chuẩn', 'Tích hợp nút Test/Reset (Manual/Auto), tiếp điểm phụ 1NO+1NC | IEC 60947-4-1']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'TR-N8 - Rơle nhiệt Fuji Electric TR-N8 110A | Relay nhiệt Dùng cho SC-N8'],
+                            ['Hãng sản xuất', 'Fuji Electric (Nhật Bản)'],
+                            ['Dòng sản phẩm (Series)', 'TR-N Series'],
+                            ['Dải dòng bảo vệ', '110A'],
+                            ['Chức năng chính', 'Bảo vệ quá tải nhiệt và mất pha cho động cơ điện 3 pha, lắp trực tiếp dưới Contactor'],
+                            ['Tính năng & Tiêu chuẩn', 'Tích hợp nút Test/Reset (Manual/Auto), tiếp điểm phụ 1NO+1NC | IEC 60947-4-1']
+                        ]
+                    ]
+                },
+                // --- Relay-TrungGian - CHINT - CHINT Relay Series ---
+                'RELAYTG_CHINT_CHINT Relay Series': {
+                    images: [
+                        'Picture/Relay-TrungGian/CHINT/CHINT Relay Series/NJYB3-13P.jpg',
+                        'Picture/Relay-TrungGian/CHINT/CHINT Relay Series/NJYB3-14.jpg',
+                        'Picture/Relay-TrungGian/CHINT/CHINT Relay Series/NJYB3-14P.jpg',
+                        'Picture/Relay-TrungGian/CHINT/CHINT Relay Series/NJYB3-15.jpg',
+                        'Picture/Relay-TrungGian/CHINT/CHINT Relay Series/NJYB3-15P.jpg',
+                        'Picture/Relay-TrungGian/CHINT/CHINT Relay Series/NJYB3-16.jpg',
+                        'Picture/Relay-TrungGian/CHINT/CHINT Relay Series/NJYB3-16P.jpg',
+                        'Picture/Relay-TrungGian/CHINT/CHINT Relay Series/NJYB3-17P.jpg',
+                        'Picture/Relay-TrungGian/CHINT/CHINT Relay Series/NJYB3-18.jpg',
+                        'Picture/Relay-TrungGian/CHINT/CHINT Relay Series/NJYB3-1P.jpg',
+                        'Picture/Relay-TrungGian/CHINT/CHINT Relay Series/NJYB3-2.jpg',
+                        'Picture/Relay-TrungGian/CHINT/CHINT Relay Series/NJYB3-3.jpg',
+                        'Picture/Relay-TrungGian/CHINT/CHINT Relay Series/NJYB3-4.jpg',
+                        'Picture/Relay-TrungGian/CHINT/CHINT Relay Series/NJYB3-5.jpg',
+                        'Picture/Relay-TrungGian/CHINT/CHINT Relay Series/NJYB3-6.jpg',
+                        'Picture/Relay-TrungGian/CHINT/CHINT Relay Series/NJYB3-6P.jpg',
+                        'Picture/Relay-TrungGian/CHINT/CHINT Relay Series/NJYB3-7.jpg',
+                        'Picture/Relay-TrungGian/CHINT/CHINT Relay Series/NJYB3-7P.jpg',
+                        'Picture/Relay-TrungGian/CHINT/CHINT Relay Series/NJYB3-8.jpg',
+                        'Picture/Relay-TrungGian/CHINT/CHINT Relay Series/NJYB3-8P.jpg',
+                        'Picture/Relay-TrungGian/CHINT/CHINT Relay Series/NJYB3-9.jpg'
+                    ],
+                    specs: [
+                        [
+                            ['Mã sản phẩm', 'NJYB3-13P - Rơ le trung gian CHINT NJYB3-13P AC220V'],
+                            ['Hãng sản xuất', 'CHINT Electric (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'CHINT Relay Series'],
+                            ['Điện áp cuộn dây / Định mức', '220V | Theo dòng định mức mã NJYB3-13P'],
+                            ['Chức năng chính', 'Chuyển mạch tín hiệu điều khiển, cách ly mạch PLC với tải trung gian trong tủ điện'],
+                            ['Kiểu lắp đặt', 'Cắm đế DIN-Rail tháo lắp nhanh, có đèn báo trạng thái tùy mã']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'NJYB3-14 - Rơ le trung gian CHINT NJYB3-14 AC220V'],
+                            ['Hãng sản xuất', 'CHINT Electric (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'CHINT Relay Series'],
+                            ['Điện áp cuộn dây / Định mức', '220V | Theo dòng định mức mã NJYB3-14'],
+                            ['Chức năng chính', 'Chuyển mạch tín hiệu điều khiển, cách ly mạch PLC với tải trung gian trong tủ điện'],
+                            ['Kiểu lắp đặt', 'Cắm đế DIN-Rail tháo lắp nhanh, có đèn báo trạng thái tùy mã']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'NJYB3-14P - Rơ le trung gian CHINT NJYB3-14P AC220V'],
+                            ['Hãng sản xuất', 'CHINT Electric (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'CHINT Relay Series'],
+                            ['Điện áp cuộn dây / Định mức', '220V | Theo dòng định mức mã NJYB3-14P'],
+                            ['Chức năng chính', 'Chuyển mạch tín hiệu điều khiển, cách ly mạch PLC với tải trung gian trong tủ điện'],
+                            ['Kiểu lắp đặt', 'Cắm đế DIN-Rail tháo lắp nhanh, có đèn báo trạng thái tùy mã']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'NJYB3-15 - Rơ le trung gian CHINT NJYB3-15 AC220V'],
+                            ['Hãng sản xuất', 'CHINT Electric (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'CHINT Relay Series'],
+                            ['Điện áp cuộn dây / Định mức', '220V | Theo dòng định mức mã NJYB3-15'],
+                            ['Chức năng chính', 'Chuyển mạch tín hiệu điều khiển, cách ly mạch PLC với tải trung gian trong tủ điện'],
+                            ['Kiểu lắp đặt', 'Cắm đế DIN-Rail tháo lắp nhanh, có đèn báo trạng thái tùy mã']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'NJYB3-15P - Rơ le trung gian CHINT NJYB3-15P AC220V'],
+                            ['Hãng sản xuất', 'CHINT Electric (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'CHINT Relay Series'],
+                            ['Điện áp cuộn dây / Định mức', '220V | Theo dòng định mức mã NJYB3-15P'],
+                            ['Chức năng chính', 'Chuyển mạch tín hiệu điều khiển, cách ly mạch PLC với tải trung gian trong tủ điện'],
+                            ['Kiểu lắp đặt', 'Cắm đế DIN-Rail tháo lắp nhanh, có đèn báo trạng thái tùy mã']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'NJYB3-16 - Rơ le trung gian CHINT NJYB3-16 AC220V'],
+                            ['Hãng sản xuất', 'CHINT Electric (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'CHINT Relay Series'],
+                            ['Điện áp cuộn dây / Định mức', '220V | Theo dòng định mức mã NJYB3-16'],
+                            ['Chức năng chính', 'Chuyển mạch tín hiệu điều khiển, cách ly mạch PLC với tải trung gian trong tủ điện'],
+                            ['Kiểu lắp đặt', 'Cắm đế DIN-Rail tháo lắp nhanh, có đèn báo trạng thái tùy mã']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'NJYB3-16P - Rơ le trung gian CHINT NJYB3-16P AC220V'],
+                            ['Hãng sản xuất', 'CHINT Electric (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'CHINT Relay Series'],
+                            ['Điện áp cuộn dây / Định mức', '220V | Theo dòng định mức mã NJYB3-16P'],
+                            ['Chức năng chính', 'Chuyển mạch tín hiệu điều khiển, cách ly mạch PLC với tải trung gian trong tủ điện'],
+                            ['Kiểu lắp đặt', 'Cắm đế DIN-Rail tháo lắp nhanh, có đèn báo trạng thái tùy mã']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'NJYB3-17P - Rơ le trung gian CHINT NJYB3-17P AC380V'],
+                            ['Hãng sản xuất', 'CHINT Electric (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'CHINT Relay Series'],
+                            ['Điện áp cuộn dây / Định mức', '380V | Theo dòng định mức mã NJYB3-17P'],
+                            ['Chức năng chính', 'Chuyển mạch tín hiệu điều khiển, cách ly mạch PLC với tải trung gian trong tủ điện'],
+                            ['Kiểu lắp đặt', 'Cắm đế DIN-Rail tháo lắp nhanh, có đèn báo trạng thái tùy mã']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'NJYB3-18 - Rơ le trung gian CHINT NJYB3-18 AC380V'],
+                            ['Hãng sản xuất', 'CHINT Electric (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'CHINT Relay Series'],
+                            ['Điện áp cuộn dây / Định mức', '380V | Theo dòng định mức mã NJYB3-18'],
+                            ['Chức năng chính', 'Chuyển mạch tín hiệu điều khiển, cách ly mạch PLC với tải trung gian trong tủ điện'],
+                            ['Kiểu lắp đặt', 'Cắm đế DIN-Rail tháo lắp nhanh, có đèn báo trạng thái tùy mã']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'NJYB3-1P - Rơ le trung gian CHINT NJYB3-1P AC380V'],
+                            ['Hãng sản xuất', 'CHINT Electric (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'CHINT Relay Series'],
+                            ['Điện áp cuộn dây / Định mức', '380V | Theo dòng định mức mã NJYB3-1P'],
+                            ['Chức năng chính', 'Chuyển mạch tín hiệu điều khiển, cách ly mạch PLC với tải trung gian trong tủ điện'],
+                            ['Kiểu lắp đặt', 'Cắm đế DIN-Rail tháo lắp nhanh, có đèn báo trạng thái tùy mã']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'NJYB3-2 - Rơ le trung gian CHINT NJYB3-2 AC380V'],
+                            ['Hãng sản xuất', 'CHINT Electric (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'CHINT Relay Series'],
+                            ['Điện áp cuộn dây / Định mức', '380V | Theo dòng định mức mã NJYB3-2'],
+                            ['Chức năng chính', 'Chuyển mạch tín hiệu điều khiển, cách ly mạch PLC với tải trung gian trong tủ điện'],
+                            ['Kiểu lắp đặt', 'Cắm đế DIN-Rail tháo lắp nhanh, có đèn báo trạng thái tùy mã']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'NJYB3-3 - Rơ le trung gian CHINT NJYB3-3 AC380V'],
+                            ['Hãng sản xuất', 'CHINT Electric (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'CHINT Relay Series'],
+                            ['Điện áp cuộn dây / Định mức', '380V | Theo dòng định mức mã NJYB3-3'],
+                            ['Chức năng chính', 'Chuyển mạch tín hiệu điều khiển, cách ly mạch PLC với tải trung gian trong tủ điện'],
+                            ['Kiểu lắp đặt', 'Cắm đế DIN-Rail tháo lắp nhanh, có đèn báo trạng thái tùy mã']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'NJYB3-4 - Rơ le trung gian CHINT NJYB3-4 AC380V'],
+                            ['Hãng sản xuất', 'CHINT Electric (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'CHINT Relay Series'],
+                            ['Điện áp cuộn dây / Định mức', '380V | Theo dòng định mức mã NJYB3-4'],
+                            ['Chức năng chính', 'Chuyển mạch tín hiệu điều khiển, cách ly mạch PLC với tải trung gian trong tủ điện'],
+                            ['Kiểu lắp đặt', 'Cắm đế DIN-Rail tháo lắp nhanh, có đèn báo trạng thái tùy mã']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'NJYB3-5 - Rơ le trung gian CHINT NJYB3-5 AC380V'],
+                            ['Hãng sản xuất', 'CHINT Electric (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'CHINT Relay Series'],
+                            ['Điện áp cuộn dây / Định mức', '380V | Theo dòng định mức mã NJYB3-5'],
+                            ['Chức năng chính', 'Chuyển mạch tín hiệu điều khiển, cách ly mạch PLC với tải trung gian trong tủ điện'],
+                            ['Kiểu lắp đặt', 'Cắm đế DIN-Rail tháo lắp nhanh, có đèn báo trạng thái tùy mã']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'NJYB3-6 - Rơ le trung gian CHINT NJYB3-6 AC380V'],
+                            ['Hãng sản xuất', 'CHINT Electric (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'CHINT Relay Series'],
+                            ['Điện áp cuộn dây / Định mức', '380V | Theo dòng định mức mã NJYB3-6'],
+                            ['Chức năng chính', 'Chuyển mạch tín hiệu điều khiển, cách ly mạch PLC với tải trung gian trong tủ điện'],
+                            ['Kiểu lắp đặt', 'Cắm đế DIN-Rail tháo lắp nhanh, có đèn báo trạng thái tùy mã']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'NJYB3-6P - Rơ le trung gian CHINT NJYB3-6P AC380V'],
+                            ['Hãng sản xuất', 'CHINT Electric (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'CHINT Relay Series'],
+                            ['Điện áp cuộn dây / Định mức', '380V | Theo dòng định mức mã NJYB3-6P'],
+                            ['Chức năng chính', 'Chuyển mạch tín hiệu điều khiển, cách ly mạch PLC với tải trung gian trong tủ điện'],
+                            ['Kiểu lắp đặt', 'Cắm đế DIN-Rail tháo lắp nhanh, có đèn báo trạng thái tùy mã']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'NJYB3-7 - Rơ le trung gian CHINT NJYB3-7 AC380V'],
+                            ['Hãng sản xuất', 'CHINT Electric (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'CHINT Relay Series'],
+                            ['Điện áp cuộn dây / Định mức', '380V | Theo dòng định mức mã NJYB3-7'],
+                            ['Chức năng chính', 'Chuyển mạch tín hiệu điều khiển, cách ly mạch PLC với tải trung gian trong tủ điện'],
+                            ['Kiểu lắp đặt', 'Cắm đế DIN-Rail tháo lắp nhanh, có đèn báo trạng thái tùy mã']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'NJYB3-7P - Rơ le trung gian CHINT NJYB3-7P AC380V'],
+                            ['Hãng sản xuất', 'CHINT Electric (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'CHINT Relay Series'],
+                            ['Điện áp cuộn dây / Định mức', '380V | Theo dòng định mức mã NJYB3-7P'],
+                            ['Chức năng chính', 'Chuyển mạch tín hiệu điều khiển, cách ly mạch PLC với tải trung gian trong tủ điện'],
+                            ['Kiểu lắp đặt', 'Cắm đế DIN-Rail tháo lắp nhanh, có đèn báo trạng thái tùy mã']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'NJYB3-8 - Rơ le trung gian CHINT NJYB3-8 AC380V'],
+                            ['Hãng sản xuất', 'CHINT Electric (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'CHINT Relay Series'],
+                            ['Điện áp cuộn dây / Định mức', '380V | Theo dòng định mức mã NJYB3-8'],
+                            ['Chức năng chính', 'Chuyển mạch tín hiệu điều khiển, cách ly mạch PLC với tải trung gian trong tủ điện'],
+                            ['Kiểu lắp đặt', 'Cắm đế DIN-Rail tháo lắp nhanh, có đèn báo trạng thái tùy mã']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'NJYB3-8P - Rơ le trung gian CHINT NJYB3-8P AC380V'],
+                            ['Hãng sản xuất', 'CHINT Electric (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'CHINT Relay Series'],
+                            ['Điện áp cuộn dây / Định mức', '380V | Theo dòng định mức mã NJYB3-8P'],
+                            ['Chức năng chính', 'Chuyển mạch tín hiệu điều khiển, cách ly mạch PLC với tải trung gian trong tủ điện'],
+                            ['Kiểu lắp đặt', 'Cắm đế DIN-Rail tháo lắp nhanh, có đèn báo trạng thái tùy mã']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'NJYB3-9 - Rơ le trung gian CHINT NJYB3-9 AC220V'],
+                            ['Hãng sản xuất', 'CHINT Electric (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'CHINT Relay Series'],
+                            ['Điện áp cuộn dây / Định mức', '220V | Theo dòng định mức mã NJYB3-9'],
+                            ['Chức năng chính', 'Chuyển mạch tín hiệu điều khiển, cách ly mạch PLC với tải trung gian trong tủ điện'],
+                            ['Kiểu lắp đặt', 'Cắm đế DIN-Rail tháo lắp nhanh, có đèn báo trạng thái tùy mã']
+                        ]
+                    ]
+                },
+                // --- Relay-TrungGian - CHINT - NJX6 Slim Series ---
+                'RELAYTG_CHINT_NJX6 Slim Series': {
+                    images: [
+                        'Picture/Relay-TrungGian/CHINT/NJX6 Slim Series/NJX6-CTT-10A.jpg',
+                        'Picture/Relay-TrungGian/CHINT/NJX6 Slim Series/NJX6-CTT-6A.jpg'
+                    ],
+                    specs: [
+                        [
+                            ['Mã sản phẩm', 'NJX6-CTT-10A - Relay mini dẹp phi 22mm CHINT NJX6-CTT-10A AC/DC24V có đế (dùng cho PLC)'],
+                            ['Hãng sản xuất', 'CHINT Electric (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'NJX6 Slim Series'],
+                            ['Điện áp cuộn dây / Định mức', '24V | 10A'],
+                            ['Chức năng chính', 'Chuyển mạch tín hiệu điều khiển, cách ly mạch PLC với tải trung gian trong tủ điện'],
+                            ['Kiểu lắp đặt', 'Cắm đế DIN-Rail tháo lắp nhanh, có đèn báo trạng thái tùy mã']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'NJX6-CTT-6A - Relay mini dẹp phi 22mm CHINT NJX6-CTT-6A AC/DC24V có đế (dùng cho PLC)'],
+                            ['Hãng sản xuất', 'CHINT Electric (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'NJX6 Slim Series'],
+                            ['Điện áp cuộn dây / Định mức', '24V | 6A'],
+                            ['Chức năng chính', 'Chuyển mạch tín hiệu điều khiển, cách ly mạch PLC với tải trung gian trong tủ điện'],
+                            ['Kiểu lắp đặt', 'Cắm đế DIN-Rail tháo lắp nhanh, có đèn báo trạng thái tùy mã']
+                        ]
+                    ]
+                },
+                // --- Relay-TrungGian - CHINT - NXJ Series ---
+                'RELAYTG_CHINT_NXJ Series': {
+                    images: [
+                        'Picture/Relay-TrungGian/CHINT/NXJ Series/NXJ-AC220V-2Z1.jpg',
+                        'Picture/Relay-TrungGian/CHINT/NXJ Series/NXJ-AC220V-2ZH1.jpg',
+                        'Picture/Relay-TrungGian/CHINT/NXJ Series/NXJ-AC220V-3Z1.jpg',
+                        'Picture/Relay-TrungGian/CHINT/NXJ Series/NXJ-AC220V-4Z1.jpg',
+                        'Picture/Relay-TrungGian/CHINT/NXJ Series/NXJ-DC24V-2Z1.jpg',
+                        'Picture/Relay-TrungGian/CHINT/NXJ Series/NXJ-DC24V-2ZH1.jpg',
+                        'Picture/Relay-TrungGian/CHINT/NXJ Series/NXJ-DC24V-3Z1.jpg',
+                        'Picture/Relay-TrungGian/CHINT/NXJ Series/NXJ-DC24V-4Z1.jpg',
+                        'Picture/Relay-TrungGian/CHINT/NXJ Series/RS-NXJ-2Z-C1.jpg',
+                        'Picture/Relay-TrungGian/CHINT/NXJ Series/RS-NXJ-2ZH-C1.jpg',
+                        'Picture/Relay-TrungGian/CHINT/NXJ Series/RS-NXJ-3Z-C1.jpg',
+                        'Picture/Relay-TrungGian/CHINT/NXJ Series/RS-NXJ-4Z-C1.jpg'
+                    ],
+                    specs: [
+                        [
+                            ['Mã sản phẩm', 'NXJ-AC220V-2Z1 - Rơ le trung gian CHINT NXJ-AC220V-2Z1(D)'],
+                            ['Hãng sản xuất', 'CHINT Electric (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'NXJ Series'],
+                            ['Điện áp cuộn dây / Định mức', '220V | Theo dòng định mức mã NXJ-AC220V-2Z1'],
+                            ['Chức năng chính', 'Chuyển mạch tín hiệu điều khiển, cách ly mạch PLC với tải trung gian trong tủ điện'],
+                            ['Kiểu lắp đặt', 'Cắm đế DIN-Rail tháo lắp nhanh, có đèn báo trạng thái tùy mã']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'NXJ-AC220V-2ZH1 - Rơ le trung gian CHINT NXJ-AC220V-2ZH1(D)'],
+                            ['Hãng sản xuất', 'CHINT Electric (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'NXJ Series'],
+                            ['Điện áp cuộn dây / Định mức', '220V | Theo dòng định mức mã NXJ-AC220V-2ZH1'],
+                            ['Chức năng chính', 'Chuyển mạch tín hiệu điều khiển, cách ly mạch PLC với tải trung gian trong tủ điện'],
+                            ['Kiểu lắp đặt', 'Cắm đế DIN-Rail tháo lắp nhanh, có đèn báo trạng thái tùy mã']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'NXJ-AC220V-3Z1 - Rơ le trung gian CHINT NXJ-AC220V-3Z1(D)'],
+                            ['Hãng sản xuất', 'CHINT Electric (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'NXJ Series'],
+                            ['Điện áp cuộn dây / Định mức', '220V | Theo dòng định mức mã NXJ-AC220V-3Z1'],
+                            ['Chức năng chính', 'Chuyển mạch tín hiệu điều khiển, cách ly mạch PLC với tải trung gian trong tủ điện'],
+                            ['Kiểu lắp đặt', 'Cắm đế DIN-Rail tháo lắp nhanh, có đèn báo trạng thái tùy mã']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'NXJ-AC220V-4Z1 - Rơ le trung gian CHINT NXJ-AC220V-4Z1(D)'],
+                            ['Hãng sản xuất', 'CHINT Electric (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'NXJ Series'],
+                            ['Điện áp cuộn dây / Định mức', '220V | Theo dòng định mức mã NXJ-AC220V-4Z1'],
+                            ['Chức năng chính', 'Chuyển mạch tín hiệu điều khiển, cách ly mạch PLC với tải trung gian trong tủ điện'],
+                            ['Kiểu lắp đặt', 'Cắm đế DIN-Rail tháo lắp nhanh, có đèn báo trạng thái tùy mã']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'NXJ-DC24V-2Z1 - Rơ le trung gian CHINT NXJ-DC24V-2Z1(D)'],
+                            ['Hãng sản xuất', 'CHINT Electric (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'NXJ Series'],
+                            ['Điện áp cuộn dây / Định mức', '24V | Theo dòng định mức mã NXJ-DC24V-2Z1'],
+                            ['Chức năng chính', 'Chuyển mạch tín hiệu điều khiển, cách ly mạch PLC với tải trung gian trong tủ điện'],
+                            ['Kiểu lắp đặt', 'Cắm đế DIN-Rail tháo lắp nhanh, có đèn báo trạng thái tùy mã']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'NXJ-DC24V-2ZH1 - Rơ le trung gian CHINT NXJ-DC24V-2ZH1(D)'],
+                            ['Hãng sản xuất', 'CHINT Electric (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'NXJ Series'],
+                            ['Điện áp cuộn dây / Định mức', '24V | Theo dòng định mức mã NXJ-DC24V-2ZH1'],
+                            ['Chức năng chính', 'Chuyển mạch tín hiệu điều khiển, cách ly mạch PLC với tải trung gian trong tủ điện'],
+                            ['Kiểu lắp đặt', 'Cắm đế DIN-Rail tháo lắp nhanh, có đèn báo trạng thái tùy mã']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'NXJ-DC24V-3Z1 - Rơ le trung gian CHINT NXJ-DC24V-3Z1(D)'],
+                            ['Hãng sản xuất', 'CHINT Electric (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'NXJ Series'],
+                            ['Điện áp cuộn dây / Định mức', '24V | Theo dòng định mức mã NXJ-DC24V-3Z1'],
+                            ['Chức năng chính', 'Chuyển mạch tín hiệu điều khiển, cách ly mạch PLC với tải trung gian trong tủ điện'],
+                            ['Kiểu lắp đặt', 'Cắm đế DIN-Rail tháo lắp nhanh, có đèn báo trạng thái tùy mã']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'NXJ-DC24V-4Z1 - Rơ le trung gian CHINT NXJ-DC24V-4Z1(D)'],
+                            ['Hãng sản xuất', 'CHINT Electric (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'NXJ Series'],
+                            ['Điện áp cuộn dây / Định mức', '24V | Theo dòng định mức mã NXJ-DC24V-4Z1'],
+                            ['Chức năng chính', 'Chuyển mạch tín hiệu điều khiển, cách ly mạch PLC với tải trung gian trong tủ điện'],
+                            ['Kiểu lắp đặt', 'Cắm đế DIN-Rail tháo lắp nhanh, có đèn báo trạng thái tùy mã']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'RS-NXJ-2Z-C1 - Rơ le trung gian CHINT RS-NXJ-2Z/C1'],
+                            ['Hãng sản xuất', 'CHINT Electric (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'NXJ Series'],
+                            ['Điện áp cuộn dây / Định mức', 'Theo thông số tiêu chuẩn của mã thiết bị | Theo dòng định mức mã RS-NXJ-2Z-C1'],
+                            ['Chức năng chính', 'Chuyển mạch tín hiệu điều khiển, cách ly mạch PLC với tải trung gian trong tủ điện'],
+                            ['Kiểu lắp đặt', 'Cắm đế DIN-Rail tháo lắp nhanh, có đèn báo trạng thái tùy mã']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'RS-NXJ-2ZH-C1 - Rơ le trung gian CHINT RS-NXJ-2ZH/C1'],
+                            ['Hãng sản xuất', 'CHINT Electric (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'NXJ Series'],
+                            ['Điện áp cuộn dây / Định mức', 'Theo thông số tiêu chuẩn của mã thiết bị | Theo dòng định mức mã RS-NXJ-2ZH-C1'],
+                            ['Chức năng chính', 'Chuyển mạch tín hiệu điều khiển, cách ly mạch PLC với tải trung gian trong tủ điện'],
+                            ['Kiểu lắp đặt', 'Cắm đế DIN-Rail tháo lắp nhanh, có đèn báo trạng thái tùy mã']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'RS-NXJ-3Z-C1 - Rơ le trung gian CHINT RS-NXJ-3Z/C1'],
+                            ['Hãng sản xuất', 'CHINT Electric (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'NXJ Series'],
+                            ['Điện áp cuộn dây / Định mức', 'Theo thông số tiêu chuẩn của mã thiết bị | Theo dòng định mức mã RS-NXJ-3Z-C1'],
+                            ['Chức năng chính', 'Chuyển mạch tín hiệu điều khiển, cách ly mạch PLC với tải trung gian trong tủ điện'],
+                            ['Kiểu lắp đặt', 'Cắm đế DIN-Rail tháo lắp nhanh, có đèn báo trạng thái tùy mã']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'RS-NXJ-4Z-C1 - Rơ le trung gian CHINT RS-NXJ-4Z/C1'],
+                            ['Hãng sản xuất', 'CHINT Electric (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'NXJ Series'],
+                            ['Điện áp cuộn dây / Định mức', 'Theo thông số tiêu chuẩn của mã thiết bị | Theo dòng định mức mã RS-NXJ-4Z-C1'],
+                            ['Chức năng chính', 'Chuyển mạch tín hiệu điều khiển, cách ly mạch PLC với tải trung gian trong tủ điện'],
+                            ['Kiểu lắp đặt', 'Cắm đế DIN-Rail tháo lắp nhanh, có đèn báo trạng thái tùy mã']
+                        ]
+                    ]
+                },
+                // --- Relay-TrungGian - Hanyoung - Hanyoung Relay Series ---
+                'RELAYTG_HANYOUNG_Hanyoung Relay Series': {
+                    images: [
+                        'Picture/Relay-TrungGian/Hanyoung/Hanyoung Relay Series/HRL-2LZA1.jpg',
+                        'Picture/Relay-TrungGian/Hanyoung/Hanyoung Relay Series/HRL-2LZA2.jpg',
+                        'Picture/Relay-TrungGian/Hanyoung/Hanyoung Relay Series/HRL-2LZD1.jpg',
+                        'Picture/Relay-TrungGian/Hanyoung/Hanyoung Relay Series/HRL-2LZD2.jpg',
+                        'Picture/Relay-TrungGian/Hanyoung/Hanyoung Relay Series/HRL-4LZA1.jpg',
+                        'Picture/Relay-TrungGian/Hanyoung/Hanyoung Relay Series/HRL-4LZA2.jpg',
+                        'Picture/Relay-TrungGian/Hanyoung/Hanyoung Relay Series/HRL-4LZD1.jpg',
+                        'Picture/Relay-TrungGian/Hanyoung/Hanyoung Relay Series/HRL-4LZD2.jpg',
+                        'Picture/Relay-TrungGian/Hanyoung/Hanyoung Relay Series/HS-BRACKET-01.jpg',
+                        'Picture/Relay-TrungGian/Hanyoung/Hanyoung Relay Series/HSR-2A202R.jpg',
+                        'Picture/Relay-TrungGian/Hanyoung/Hanyoung Relay Series/HSR-2A502Z.jpg',
+                        'Picture/Relay-TrungGian/Hanyoung/Hanyoung Relay Series/HSR-2A702Z.jpg',
+                        'Picture/Relay-TrungGian/Hanyoung/Hanyoung Relay Series/HSR-2D204R.jpg',
+                        'Picture/Relay-TrungGian/Hanyoung/Hanyoung Relay Series/HSR-3D704R.jpg'
+                    ],
+                    specs: [
+                        [
+                            ['Mã sản phẩm', 'HRL-2LZA1 - Relay trung gian Hanyoung HRL-2LZA1 - Rơ le 8 chân 2 cực 12A 110VAC'],
+                            ['Hãng sản xuất', 'Hanyoung NUX (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'Hanyoung Relay Series'],
+                            ['Điện áp cuộn dây / Định mức', '110VAC | 12A'],
+                            ['Chức năng chính', 'Chuyển mạch tín hiệu điều khiển, cách ly mạch PLC với tải trung gian trong tủ điện'],
+                            ['Kiểu lắp đặt', 'Cắm đế DIN-Rail tháo lắp nhanh, có đèn báo trạng thái tùy mã']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'HRL-2LZA2 - Relay trung gian Hanyoung HRL-2LZA2 - Rơ le 8 chân 2 cực 12A 220VAC'],
+                            ['Hãng sản xuất', 'Hanyoung NUX (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'Hanyoung Relay Series'],
+                            ['Điện áp cuộn dây / Định mức', '220VAC | 12A'],
+                            ['Chức năng chính', 'Chuyển mạch tín hiệu điều khiển, cách ly mạch PLC với tải trung gian trong tủ điện'],
+                            ['Kiểu lắp đặt', 'Cắm đế DIN-Rail tháo lắp nhanh, có đèn báo trạng thái tùy mã']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'HRL-2LZD1 - Relay trung gian Hanyoung HRL-2LZD1 - Rơ le 8 chân 2 cực 12A 12VDC'],
+                            ['Hãng sản xuất', 'Hanyoung NUX (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'Hanyoung Relay Series'],
+                            ['Điện áp cuộn dây / Định mức', '12VDC | 12A'],
+                            ['Chức năng chính', 'Chuyển mạch tín hiệu điều khiển, cách ly mạch PLC với tải trung gian trong tủ điện'],
+                            ['Kiểu lắp đặt', 'Cắm đế DIN-Rail tháo lắp nhanh, có đèn báo trạng thái tùy mã']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'HRL-2LZD2 - Relay trung gian Hanyoung HRL-2LZD2 - Rơ le 8 chân 2 cực 12A 24VDC'],
+                            ['Hãng sản xuất', 'Hanyoung NUX (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'Hanyoung Relay Series'],
+                            ['Điện áp cuộn dây / Định mức', '24VDC | 12A'],
+                            ['Chức năng chính', 'Chuyển mạch tín hiệu điều khiển, cách ly mạch PLC với tải trung gian trong tủ điện'],
+                            ['Kiểu lắp đặt', 'Cắm đế DIN-Rail tháo lắp nhanh, có đèn báo trạng thái tùy mã']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'HRL-4LZA1 - Relay trung gian Hanyoung HRL-4LZA1 - Rơ le 14 chân 4 cực 12A 110VAC'],
+                            ['Hãng sản xuất', 'Hanyoung NUX (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'Hanyoung Relay Series'],
+                            ['Điện áp cuộn dây / Định mức', '110VAC | 12A'],
+                            ['Chức năng chính', 'Chuyển mạch tín hiệu điều khiển, cách ly mạch PLC với tải trung gian trong tủ điện'],
+                            ['Kiểu lắp đặt', 'Cắm đế DIN-Rail tháo lắp nhanh, có đèn báo trạng thái tùy mã']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'HRL-4LZA2 - Relay trung gian Hanyoung HRL-4LZA2 - Rơ le 14 chân 4 cực 12A 220VAC'],
+                            ['Hãng sản xuất', 'Hanyoung NUX (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'Hanyoung Relay Series'],
+                            ['Điện áp cuộn dây / Định mức', '220VAC | 12A'],
+                            ['Chức năng chính', 'Chuyển mạch tín hiệu điều khiển, cách ly mạch PLC với tải trung gian trong tủ điện'],
+                            ['Kiểu lắp đặt', 'Cắm đế DIN-Rail tháo lắp nhanh, có đèn báo trạng thái tùy mã']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'HRL-4LZD1 - Relay trung gian Hanyoung HRL-4LZD1 - Rơ le 14 chân 4 cực 12A 12VDC'],
+                            ['Hãng sản xuất', 'Hanyoung NUX (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'Hanyoung Relay Series'],
+                            ['Điện áp cuộn dây / Định mức', '12VDC | 12A'],
+                            ['Chức năng chính', 'Chuyển mạch tín hiệu điều khiển, cách ly mạch PLC với tải trung gian trong tủ điện'],
+                            ['Kiểu lắp đặt', 'Cắm đế DIN-Rail tháo lắp nhanh, có đèn báo trạng thái tùy mã']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'HRL-4LZD2 - Relay trung gian Hanyoung HRL-4LZD2 - Rơ le 14 chân 4 cực 12A 24VDC'],
+                            ['Hãng sản xuất', 'Hanyoung NUX (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'Hanyoung Relay Series'],
+                            ['Điện áp cuộn dây / Định mức', '24VDC | 12A'],
+                            ['Chức năng chính', 'Chuyển mạch tín hiệu điều khiển, cách ly mạch PLC với tải trung gian trong tủ điện'],
+                            ['Kiểu lắp đặt', 'Cắm đế DIN-Rail tháo lắp nhanh, có đèn báo trạng thái tùy mã']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'HS-BRACKET-01 - Bát kẹp rơ le Hanyoung HS-BRACKET-01'],
+                            ['Hãng sản xuất', 'Hanyoung NUX (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'Hanyoung Relay Series'],
+                            ['Điện áp cuộn dây / Định mức', 'Theo thông số tiêu chuẩn của mã thiết bị | Theo dòng định mức mã HS-BRACKET-01'],
+                            ['Chức năng chính', 'Chuyển mạch tín hiệu điều khiển, cách ly mạch PLC với tải trung gian trong tủ điện'],
+                            ['Kiểu lắp đặt', 'Cắm đế DIN-Rail tháo lắp nhanh, có đèn báo trạng thái tùy mã']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'HSR-2A202R - Rơ le bán dẫn Hanyoung HSR-2A202R'],
+                            ['Hãng sản xuất', 'Hanyoung NUX (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'Hanyoung Relay Series'],
+                            ['Điện áp cuộn dây / Định mức', 'Theo thông số tiêu chuẩn của mã thiết bị | Theo dòng định mức mã HSR-2A202R'],
+                            ['Chức năng chính', 'Chuyển mạch tín hiệu điều khiển, cách ly mạch PLC với tải trung gian trong tủ điện'],
+                            ['Kiểu lắp đặt', 'Cắm đế DIN-Rail tháo lắp nhanh, có đèn báo trạng thái tùy mã']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'HSR-2A502Z - Rơ le bán dẫn Hanyoung HSR-2A502Z'],
+                            ['Hãng sản xuất', 'Hanyoung NUX (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'Hanyoung Relay Series'],
+                            ['Điện áp cuộn dây / Định mức', 'Theo thông số tiêu chuẩn của mã thiết bị | Theo dòng định mức mã HSR-2A502Z'],
+                            ['Chức năng chính', 'Chuyển mạch tín hiệu điều khiển, cách ly mạch PLC với tải trung gian trong tủ điện'],
+                            ['Kiểu lắp đặt', 'Cắm đế DIN-Rail tháo lắp nhanh, có đèn báo trạng thái tùy mã']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'HSR-2A702Z - Rơ le bán dẫn Hanyoung HSR-2A702Z'],
+                            ['Hãng sản xuất', 'Hanyoung NUX (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'Hanyoung Relay Series'],
+                            ['Điện áp cuộn dây / Định mức', 'Theo thông số tiêu chuẩn của mã thiết bị | Theo dòng định mức mã HSR-2A702Z'],
+                            ['Chức năng chính', 'Chuyển mạch tín hiệu điều khiển, cách ly mạch PLC với tải trung gian trong tủ điện'],
+                            ['Kiểu lắp đặt', 'Cắm đế DIN-Rail tháo lắp nhanh, có đèn báo trạng thái tùy mã']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'HSR-2D204R - Rơ le bán dẫn Hanyoung HSR-2D204R'],
+                            ['Hãng sản xuất', 'Hanyoung NUX (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'Hanyoung Relay Series'],
+                            ['Điện áp cuộn dây / Định mức', 'Theo thông số tiêu chuẩn của mã thiết bị | Theo dòng định mức mã HSR-2D204R'],
+                            ['Chức năng chính', 'Chuyển mạch tín hiệu điều khiển, cách ly mạch PLC với tải trung gian trong tủ điện'],
+                            ['Kiểu lắp đặt', 'Cắm đế DIN-Rail tháo lắp nhanh, có đèn báo trạng thái tùy mã']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'HSR-3D704R - Rơ le bán dẫn Hanyoung HSR-3D704R'],
+                            ['Hãng sản xuất', 'Hanyoung NUX (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'Hanyoung Relay Series'],
+                            ['Điện áp cuộn dây / Định mức', 'Theo thông số tiêu chuẩn của mã thiết bị | Theo dòng định mức mã HSR-3D704R'],
+                            ['Chức năng chính', 'Chuyển mạch tín hiệu điều khiển, cách ly mạch PLC với tải trung gian trong tủ điện'],
+                            ['Kiểu lắp đặt', 'Cắm đế DIN-Rail tháo lắp nhanh, có đèn báo trạng thái tùy mã']
+                        ]
+                    ]
+                },
+                // --- Relay-TrungGian - Hanyoung - HRM Series ---
+                'RELAYTG_HANYOUNG_HRM Series': {
+                    images: [
+                        'Picture/Relay-TrungGian/Hanyoung/HRM Series/HRM-2LZA1.jpg',
+                        'Picture/Relay-TrungGian/Hanyoung/HRM Series/HRM-2LZA2.jpg',
+                        'Picture/Relay-TrungGian/Hanyoung/HRM Series/HRM-2LZD1.jpg',
+                        'Picture/Relay-TrungGian/Hanyoung/HRM Series/HRM-2LZD2.jpg',
+                        'Picture/Relay-TrungGian/Hanyoung/HRM Series/HRM-4LZA1.jpg',
+                        'Picture/Relay-TrungGian/Hanyoung/HRM Series/HRM-4LZA2.jpg',
+                        'Picture/Relay-TrungGian/Hanyoung/HRM Series/HRM-4LZD1.jpg',
+                        'Picture/Relay-TrungGian/Hanyoung/HRM Series/HRM-4LZD2.jpg'
+                    ],
+                    specs: [
+                        [
+                            ['Mã sản phẩm', 'HRM-2LZA1 - Relay trung gian Hanyoung HRM-2LZA1 - Rơ le 8 chân dẹt 110VAC 6.5A'],
+                            ['Hãng sản xuất', 'Hanyoung NUX (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'HRM Series'],
+                            ['Điện áp cuộn dây / Định mức', '110VAC | 6.5A'],
+                            ['Chức năng chính', 'Chuyển mạch tín hiệu điều khiển, cách ly mạch PLC với tải trung gian trong tủ điện'],
+                            ['Kiểu lắp đặt', 'Cắm đế DIN-Rail tháo lắp nhanh, có đèn báo trạng thái tùy mã']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'HRM-2LZA2 - Relay trung gian Hanyoung HRM-2LZA2 - Rơ le 8 chân dẹt 220VAC 6.5A'],
+                            ['Hãng sản xuất', 'Hanyoung NUX (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'HRM Series'],
+                            ['Điện áp cuộn dây / Định mức', '220VAC | 6.5A'],
+                            ['Chức năng chính', 'Chuyển mạch tín hiệu điều khiển, cách ly mạch PLC với tải trung gian trong tủ điện'],
+                            ['Kiểu lắp đặt', 'Cắm đế DIN-Rail tháo lắp nhanh, có đèn báo trạng thái tùy mã']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'HRM-2LZD1 - Relay trung gian Hanyoung HRM-2LZD1 - Rơ le 8 chân dẹt 12VDC 6.5A'],
+                            ['Hãng sản xuất', 'Hanyoung NUX (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'HRM Series'],
+                            ['Điện áp cuộn dây / Định mức', '12VDC | 6.5A'],
+                            ['Chức năng chính', 'Chuyển mạch tín hiệu điều khiển, cách ly mạch PLC với tải trung gian trong tủ điện'],
+                            ['Kiểu lắp đặt', 'Cắm đế DIN-Rail tháo lắp nhanh, có đèn báo trạng thái tùy mã']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'HRM-2LZD2 - Relay trung gian Hanyoung HRM-2LZD2 - Rơ le 8 chân dẹt 24VDC 6.5A'],
+                            ['Hãng sản xuất', 'Hanyoung NUX (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'HRM Series'],
+                            ['Điện áp cuộn dây / Định mức', '24VDC | 6.5A'],
+                            ['Chức năng chính', 'Chuyển mạch tín hiệu điều khiển, cách ly mạch PLC với tải trung gian trong tủ điện'],
+                            ['Kiểu lắp đặt', 'Cắm đế DIN-Rail tháo lắp nhanh, có đèn báo trạng thái tùy mã']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'HRM-4LZA1 - Relay trung gian Hanyoung HRM-4LZA1 - Rơ le 14 chân có đèn 110VAC 5A'],
+                            ['Hãng sản xuất', 'Hanyoung NUX (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'HRM Series'],
+                            ['Điện áp cuộn dây / Định mức', '110VAC | 5A'],
+                            ['Chức năng chính', 'Chuyển mạch tín hiệu điều khiển, cách ly mạch PLC với tải trung gian trong tủ điện'],
+                            ['Kiểu lắp đặt', 'Cắm đế DIN-Rail tháo lắp nhanh, có đèn báo trạng thái tùy mã']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'HRM-4LZA2 - Relay trung gian Hanyoung HRM-4LZA2 - Rơ le 14 chân có đèn 220VAC 5A'],
+                            ['Hãng sản xuất', 'Hanyoung NUX (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'HRM Series'],
+                            ['Điện áp cuộn dây / Định mức', '220VAC | 5A'],
+                            ['Chức năng chính', 'Chuyển mạch tín hiệu điều khiển, cách ly mạch PLC với tải trung gian trong tủ điện'],
+                            ['Kiểu lắp đặt', 'Cắm đế DIN-Rail tháo lắp nhanh, có đèn báo trạng thái tùy mã']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'HRM-4LZD1 - Relay trung gian Hanyoung HRM-4LZD1 - Rơ le 14 chân có đèn 12VDC 5A'],
+                            ['Hãng sản xuất', 'Hanyoung NUX (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'HRM Series'],
+                            ['Điện áp cuộn dây / Định mức', '12VDC | 5A'],
+                            ['Chức năng chính', 'Chuyển mạch tín hiệu điều khiển, cách ly mạch PLC với tải trung gian trong tủ điện'],
+                            ['Kiểu lắp đặt', 'Cắm đế DIN-Rail tháo lắp nhanh, có đèn báo trạng thái tùy mã']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'HRM-4LZD2 - Relay trung gian Hanyoung HRM-4LZD2 - Rơ le 14 chân có đèn 24VDC 5A'],
+                            ['Hãng sản xuất', 'Hanyoung NUX (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'HRM Series'],
+                            ['Điện áp cuộn dây / Định mức', '24VDC | 5A'],
+                            ['Chức năng chính', 'Chuyển mạch tín hiệu điều khiển, cách ly mạch PLC với tải trung gian trong tủ điện'],
+                            ['Kiểu lắp đặt', 'Cắm đế DIN-Rail tháo lắp nhanh, có đèn báo trạng thái tùy mã']
+                        ]
+                    ]
+                },
+                // --- Relay-TrungGian - KOINO - KH-TDR Series ---
+                'RELAYTG_KOINO_KH-TDR Series': {
+                    images: [
+                        'Picture/Relay-TrungGian/KOINO/KH-TDR Series/KH-103-2CL-AC220V.jpg',
+                        'Picture/Relay-TrungGian/KOINO/KH-TDR Series/KH-103-2CL-DC24V.jpg',
+                        'Picture/Relay-TrungGian/KOINO/KH-TDR Series/KH-103-4CL-AC220V.jpg',
+                        'Picture/Relay-TrungGian/KOINO/KH-TDR Series/KH-103-4CL-DC24V.jpg',
+                        'Picture/Relay-TrungGian/KOINO/KH-TDR Series/KH-103-H2CL-AC220V.jpg',
+                        'Picture/Relay-TrungGian/KOINO/KH-TDR Series/KH-103-H2CL-DC24V.jpg',
+                        'Picture/Relay-TrungGian/KOINO/KH-TDR Series/KH-RS-14S.jpg',
+                        'Picture/Relay-TrungGian/KOINO/KH-TDR Series/KH-RS-14S-8.jpg',
+                        'Picture/Relay-TrungGian/KOINO/KH-TDR Series/KH-RS-H2CS.jpg',
+                        'Picture/Relay-TrungGian/KOINO/KH-TDR Series/KH-TDR-R8.jpg'
+                    ],
+                    specs: [
+                        [
+                            ['Mã sản phẩm', 'KH-103-2CL-AC220V - Rơ le trung gian KOINO KH-103-2CL-AC220V 2 cực'],
+                            ['Hãng sản xuất', 'KOINO / Kun Hung Electric (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'KH-TDR Series'],
+                            ['Điện áp cuộn dây / Định mức', '220V | Theo dòng định mức mã KH-103-2CL-AC220V'],
+                            ['Chức năng chính', 'Chuyển mạch tín hiệu điều khiển, cách ly mạch PLC với tải trung gian trong tủ điện'],
+                            ['Kiểu lắp đặt', 'Cắm đế DIN-Rail tháo lắp nhanh, có đèn báo trạng thái tùy mã']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'KH-103-2CL-DC24V - Rơ le trung gian KOINO KH-103-2CL-DC24V 2 cực'],
+                            ['Hãng sản xuất', 'KOINO / Kun Hung Electric (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'KH-TDR Series'],
+                            ['Điện áp cuộn dây / Định mức', '24V | Theo dòng định mức mã KH-103-2CL-DC24V'],
+                            ['Chức năng chính', 'Chuyển mạch tín hiệu điều khiển, cách ly mạch PLC với tải trung gian trong tủ điện'],
+                            ['Kiểu lắp đặt', 'Cắm đế DIN-Rail tháo lắp nhanh, có đèn báo trạng thái tùy mã']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'KH-103-4CL-AC220V - Rơ le trung gian KOINO KH-103-4CL-AC220V 4 cực'],
+                            ['Hãng sản xuất', 'KOINO / Kun Hung Electric (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'KH-TDR Series'],
+                            ['Điện áp cuộn dây / Định mức', '220V | Theo dòng định mức mã KH-103-4CL-AC220V'],
+                            ['Chức năng chính', 'Chuyển mạch tín hiệu điều khiển, cách ly mạch PLC với tải trung gian trong tủ điện'],
+                            ['Kiểu lắp đặt', 'Cắm đế DIN-Rail tháo lắp nhanh, có đèn báo trạng thái tùy mã']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'KH-103-4CL-DC24V - Rơ le trung gian KOINO KH-103-4CL-DC24V 4 cực'],
+                            ['Hãng sản xuất', 'KOINO / Kun Hung Electric (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'KH-TDR Series'],
+                            ['Điện áp cuộn dây / Định mức', '24V | Theo dòng định mức mã KH-103-4CL-DC24V'],
+                            ['Chức năng chính', 'Chuyển mạch tín hiệu điều khiển, cách ly mạch PLC với tải trung gian trong tủ điện'],
+                            ['Kiểu lắp đặt', 'Cắm đế DIN-Rail tháo lắp nhanh, có đèn báo trạng thái tùy mã']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'KH-103-H2CL-AC220V - Rơ le trung gian KOINO KH-103-H2CL-AC220V 2 cực'],
+                            ['Hãng sản xuất', 'KOINO / Kun Hung Electric (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'KH-TDR Series'],
+                            ['Điện áp cuộn dây / Định mức', '220V | Theo dòng định mức mã KH-103-H2CL-AC220V'],
+                            ['Chức năng chính', 'Chuyển mạch tín hiệu điều khiển, cách ly mạch PLC với tải trung gian trong tủ điện'],
+                            ['Kiểu lắp đặt', 'Cắm đế DIN-Rail tháo lắp nhanh, có đèn báo trạng thái tùy mã']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'KH-103-H2CL-DC24V - Rơ le trung gian KOINO KH-103-H2CL-DC24V 2 cực'],
+                            ['Hãng sản xuất', 'KOINO / Kun Hung Electric (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'KH-TDR Series'],
+                            ['Điện áp cuộn dây / Định mức', '24V | Theo dòng định mức mã KH-103-H2CL-DC24V'],
+                            ['Chức năng chính', 'Chuyển mạch tín hiệu điều khiển, cách ly mạch PLC với tải trung gian trong tủ điện'],
+                            ['Kiểu lắp đặt', 'Cắm đế DIN-Rail tháo lắp nhanh, có đèn báo trạng thái tùy mã']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'KH-RS-14S - Đế rơ le KOINO KH-RS-14S 14 chân M3'],
+                            ['Hãng sản xuất', 'KOINO / Kun Hung Electric (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'KH-TDR Series'],
+                            ['Điện áp cuộn dây / Định mức', 'Theo thông số tiêu chuẩn của mã thiết bị | Theo dòng định mức mã KH-RS-14S'],
+                            ['Chức năng chính', 'Chuyển mạch tín hiệu điều khiển, cách ly mạch PLC với tải trung gian trong tủ điện'],
+                            ['Kiểu lắp đặt', 'Cắm đế DIN-Rail tháo lắp nhanh, có đèn báo trạng thái tùy mã']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'KH-RS-14S-8 - Đế rơ le KOINO KH-RS-14S-8 8 chân M3'],
+                            ['Hãng sản xuất', 'KOINO / Kun Hung Electric (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'KH-TDR Series'],
+                            ['Điện áp cuộn dây / Định mức', 'Theo thông số tiêu chuẩn của mã thiết bị | Theo dòng định mức mã KH-RS-14S-8'],
+                            ['Chức năng chính', 'Chuyển mạch tín hiệu điều khiển, cách ly mạch PLC với tải trung gian trong tủ điện'],
+                            ['Kiểu lắp đặt', 'Cắm đế DIN-Rail tháo lắp nhanh, có đèn báo trạng thái tùy mã']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'KH-RS-H2CS - Đế rơ le KOINO KH-RS-H2CS 8 chân M3.5'],
+                            ['Hãng sản xuất', 'KOINO / Kun Hung Electric (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'KH-TDR Series'],
+                            ['Điện áp cuộn dây / Định mức', 'Theo thông số tiêu chuẩn của mã thiết bị | Theo dòng định mức mã KH-RS-H2CS'],
+                            ['Chức năng chính', 'Chuyển mạch tín hiệu điều khiển, cách ly mạch PLC với tải trung gian trong tủ điện'],
+                            ['Kiểu lắp đặt', 'Cắm đế DIN-Rail tháo lắp nhanh, có đèn báo trạng thái tùy mã']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'KH-TDR-R8 - Đế rơ le trung gian KOINO KH-TDR-R8'],
+                            ['Hãng sản xuất', 'KOINO / Kun Hung Electric (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'KH-TDR Series'],
+                            ['Điện áp cuộn dây / Định mức', 'Theo thông số tiêu chuẩn của mã thiết bị | Theo dòng định mức mã KH-TDR-R8'],
+                            ['Chức năng chính', 'Chuyển mạch tín hiệu điều khiển, cách ly mạch PLC với tải trung gian trong tủ điện'],
+                            ['Kiểu lắp đặt', 'Cắm đế DIN-Rail tháo lắp nhanh, có đèn báo trạng thái tùy mã']
+                        ]
+                    ]
+                },
+                // --- Servo - LS - L7P Series ---
+                'SERVO_DRIVER_LS_L7P Series': {
+                    images: [
+                        'Picture/Servo/LS/BoDieuKhien/L7P Series/L7PA008U.jpg',
+                        'Picture/Servo/LS/BoDieuKhien/L7P Series/L7PA010U.jpg',
+                        'Picture/Servo/LS/BoDieuKhien/L7P Series/L7PA020U.jpg',
+                        'Picture/Servo/LS/BoDieuKhien/L7P Series/L7PA035U.jpg',
+                        'Picture/Servo/LS/BoDieuKhien/L7P Series/L7PA050U.jpg',
+                        'Picture/Servo/LS/BoDieuKhien/L7P Series/L7PA075U.jpg',
+                        'Picture/Servo/LS/BoDieuKhien/L7P Series/L7PA150U.jpg',
+                        'Picture/Servo/LS/BoDieuKhien/L7P Series/L7PB010U.jpg',
+                        'Picture/Servo/LS/BoDieuKhien/L7P Series/L7PB020U.jpg',
+                        'Picture/Servo/LS/BoDieuKhien/L7P Series/L7PB035U.jpg',
+                        'Picture/Servo/LS/BoDieuKhien/L7P Series/L7PB050U.jpg',
+                        'Picture/Servo/LS/BoDieuKhien/L7P Series/L7PB075U.jpg',
+                        'Picture/Servo/LS/BoDieuKhien/L7P Series/L7PB150U.jpg'
+                    ],
+                    specs: [
+                        [
+                            ['Mã sản phẩm', 'L7PA008U - Servo drive LS L7PA008U'],
+                            ['Hãng sản xuất', 'LS Electric (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'L7P Series'],
+                            ['Chủng loại thiết bị', 'Bộ điều khiển AC Servo (Servo Drive / Amplifier)'],
+                            ['Công suất / Đặc tính', 'Theo công suất định mức dòng L7P Series | Độ chính xác điều khiển vị trí, tốc độ & mô-men xoắn cao'],
+                            ['Ứng dụng tiêu biểu', 'Máy CNC, cánh tay robot, máy đóng gói, hệ thống định vị chính xác cao']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'L7PA010U - Servo drive LS L7PA010U'],
+                            ['Hãng sản xuất', 'LS Electric (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'L7P Series'],
+                            ['Chủng loại thiết bị', 'Bộ điều khiển AC Servo (Servo Drive / Amplifier)'],
+                            ['Công suất / Đặc tính', 'Theo công suất định mức dòng L7P Series | Độ chính xác điều khiển vị trí, tốc độ & mô-men xoắn cao'],
+                            ['Ứng dụng tiêu biểu', 'Máy CNC, cánh tay robot, máy đóng gói, hệ thống định vị chính xác cao']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'L7PA020U - Servo drive LS L7PA020U'],
+                            ['Hãng sản xuất', 'LS Electric (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'L7P Series'],
+                            ['Chủng loại thiết bị', 'Bộ điều khiển AC Servo (Servo Drive / Amplifier)'],
+                            ['Công suất / Đặc tính', 'Theo công suất định mức dòng L7P Series | Độ chính xác điều khiển vị trí, tốc độ & mô-men xoắn cao'],
+                            ['Ứng dụng tiêu biểu', 'Máy CNC, cánh tay robot, máy đóng gói, hệ thống định vị chính xác cao']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'L7PA035U - Servo drive LS L7PA035U'],
+                            ['Hãng sản xuất', 'LS Electric (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'L7P Series'],
+                            ['Chủng loại thiết bị', 'Bộ điều khiển AC Servo (Servo Drive / Amplifier)'],
+                            ['Công suất / Đặc tính', 'Theo công suất định mức dòng L7P Series | Độ chính xác điều khiển vị trí, tốc độ & mô-men xoắn cao'],
+                            ['Ứng dụng tiêu biểu', 'Máy CNC, cánh tay robot, máy đóng gói, hệ thống định vị chính xác cao']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'L7PA050U - Servo drive LS L7PA050U'],
+                            ['Hãng sản xuất', 'LS Electric (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'L7P Series'],
+                            ['Chủng loại thiết bị', 'Bộ điều khiển AC Servo (Servo Drive / Amplifier)'],
+                            ['Công suất / Đặc tính', 'Theo công suất định mức dòng L7P Series | Độ chính xác điều khiển vị trí, tốc độ & mô-men xoắn cao'],
+                            ['Ứng dụng tiêu biểu', 'Máy CNC, cánh tay robot, máy đóng gói, hệ thống định vị chính xác cao']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'L7PA075U - Servo drive LS L7PA075U'],
+                            ['Hãng sản xuất', 'LS Electric (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'L7P Series'],
+                            ['Chủng loại thiết bị', 'Bộ điều khiển AC Servo (Servo Drive / Amplifier)'],
+                            ['Công suất / Đặc tính', 'Theo công suất định mức dòng L7P Series | Độ chính xác điều khiển vị trí, tốc độ & mô-men xoắn cao'],
+                            ['Ứng dụng tiêu biểu', 'Máy CNC, cánh tay robot, máy đóng gói, hệ thống định vị chính xác cao']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'L7PA150U - Servo drive LS L7PA150U'],
+                            ['Hãng sản xuất', 'LS Electric (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'L7P Series'],
+                            ['Chủng loại thiết bị', 'Bộ điều khiển AC Servo (Servo Drive / Amplifier)'],
+                            ['Công suất / Đặc tính', 'Theo công suất định mức dòng L7P Series | Độ chính xác điều khiển vị trí, tốc độ & mô-men xoắn cao'],
+                            ['Ứng dụng tiêu biểu', 'Máy CNC, cánh tay robot, máy đóng gói, hệ thống định vị chính xác cao']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'L7PB010U - Servo drive LS L7PB010U'],
+                            ['Hãng sản xuất', 'LS Electric (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'L7P Series'],
+                            ['Chủng loại thiết bị', 'Bộ điều khiển AC Servo (Servo Drive / Amplifier)'],
+                            ['Công suất / Đặc tính', 'Theo công suất định mức dòng L7P Series | Độ chính xác điều khiển vị trí, tốc độ & mô-men xoắn cao'],
+                            ['Ứng dụng tiêu biểu', 'Máy CNC, cánh tay robot, máy đóng gói, hệ thống định vị chính xác cao']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'L7PB020U - Servo drive LS L7PB020U'],
+                            ['Hãng sản xuất', 'LS Electric (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'L7P Series'],
+                            ['Chủng loại thiết bị', 'Bộ điều khiển AC Servo (Servo Drive / Amplifier)'],
+                            ['Công suất / Đặc tính', 'Theo công suất định mức dòng L7P Series | Độ chính xác điều khiển vị trí, tốc độ & mô-men xoắn cao'],
+                            ['Ứng dụng tiêu biểu', 'Máy CNC, cánh tay robot, máy đóng gói, hệ thống định vị chính xác cao']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'L7PB035U - Servo drive LS L7PB035U'],
+                            ['Hãng sản xuất', 'LS Electric (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'L7P Series'],
+                            ['Chủng loại thiết bị', 'Bộ điều khiển AC Servo (Servo Drive / Amplifier)'],
+                            ['Công suất / Đặc tính', 'Theo công suất định mức dòng L7P Series | Độ chính xác điều khiển vị trí, tốc độ & mô-men xoắn cao'],
+                            ['Ứng dụng tiêu biểu', 'Máy CNC, cánh tay robot, máy đóng gói, hệ thống định vị chính xác cao']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'L7PB050U - Servo drive LS L7PB050U'],
+                            ['Hãng sản xuất', 'LS Electric (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'L7P Series'],
+                            ['Chủng loại thiết bị', 'Bộ điều khiển AC Servo (Servo Drive / Amplifier)'],
+                            ['Công suất / Đặc tính', 'Theo công suất định mức dòng L7P Series | Độ chính xác điều khiển vị trí, tốc độ & mô-men xoắn cao'],
+                            ['Ứng dụng tiêu biểu', 'Máy CNC, cánh tay robot, máy đóng gói, hệ thống định vị chính xác cao']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'L7PB075U - Servo drive LS L7PB075U'],
+                            ['Hãng sản xuất', 'LS Electric (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'L7P Series'],
+                            ['Chủng loại thiết bị', 'Bộ điều khiển AC Servo (Servo Drive / Amplifier)'],
+                            ['Công suất / Đặc tính', 'Theo công suất định mức dòng L7P Series | Độ chính xác điều khiển vị trí, tốc độ & mô-men xoắn cao'],
+                            ['Ứng dụng tiêu biểu', 'Máy CNC, cánh tay robot, máy đóng gói, hệ thống định vị chính xác cao']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'L7PB150U - Servo drive LS L7PB150U'],
+                            ['Hãng sản xuất', 'LS Electric (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'L7P Series'],
+                            ['Chủng loại thiết bị', 'Bộ điều khiển AC Servo (Servo Drive / Amplifier)'],
+                            ['Công suất / Đặc tính', 'Theo công suất định mức dòng L7P Series | Độ chính xác điều khiển vị trí, tốc độ & mô-men xoắn cao'],
+                            ['Ứng dụng tiêu biểu', 'Máy CNC, cánh tay robot, máy đóng gói, hệ thống định vị chính xác cao']
+                        ]
+                    ]
+                },
+                // --- Servo - LS - L7S Series ---
+                'SERVO_DRIVER_LS_L7S Series': {
+                    images: [
+                        'Picture/Servo/LS/BoDieuKhien/L7S Series/L7SA001A.jpg',
+                        'Picture/Servo/LS/BoDieuKhien/L7S Series/L7SA001B.jpg',
+                        'Picture/Servo/LS/BoDieuKhien/L7S Series/L7SA002A.jpg',
+                        'Picture/Servo/LS/BoDieuKhien/L7S Series/L7SA002B.jpg',
+                        'Picture/Servo/LS/BoDieuKhien/L7S Series/L7SA004A.jpg',
+                        'Picture/Servo/LS/BoDieuKhien/L7S Series/L7SA004B.jpg',
+                        'Picture/Servo/LS/BoDieuKhien/L7S Series/L7SA008A.jpg',
+                        'Picture/Servo/LS/BoDieuKhien/L7S Series/L7SA008B.jpg',
+                        'Picture/Servo/LS/BoDieuKhien/L7S Series/L7SA010A.jpg',
+                        'Picture/Servo/LS/BoDieuKhien/L7S Series/L7SA010B.jpg',
+                        'Picture/Servo/LS/BoDieuKhien/L7S Series/L7SA020A.jpg',
+                        'Picture/Servo/LS/BoDieuKhien/L7S Series/L7SA020B.jpg',
+                        'Picture/Servo/LS/BoDieuKhien/L7S Series/L7SA035A.jpg',
+                        'Picture/Servo/LS/BoDieuKhien/L7S Series/L7SA035B.jpg',
+                        'Picture/Servo/LS/BoDieuKhien/L7S Series/L7SA050A.jpg',
+                        'Picture/Servo/LS/BoDieuKhien/L7S Series/L7SA050B.jpg',
+                        'Picture/Servo/LS/BoDieuKhien/L7S Series/L7SB010B.jpg',
+                        'Picture/Servo/LS/BoDieuKhien/L7S Series/L7SB020B.jpg',
+                        'Picture/Servo/LS/BoDieuKhien/L7S Series/L7SB035B.jpg',
+                        'Picture/Servo/LS/BoDieuKhien/L7S Series/L7SB050B.jpg',
+                        'Picture/Servo/LS/BoDieuKhien/L7S Series/L7SB075B.jpg',
+                        'Picture/Servo/LS/BoDieuKhien/L7S Series/L7SB150B.jpg'
+                    ],
+                    specs: [
+                        [
+                            ['Mã sản phẩm', 'L7SA001A - Servo drive LS L7SA001A'],
+                            ['Hãng sản xuất', 'LS Electric (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'L7S Series'],
+                            ['Chủng loại thiết bị', 'Bộ điều khiển AC Servo (Servo Drive / Amplifier)'],
+                            ['Công suất / Đặc tính', 'Theo công suất định mức dòng L7S Series | Độ chính xác điều khiển vị trí, tốc độ & mô-men xoắn cao'],
+                            ['Ứng dụng tiêu biểu', 'Máy CNC, cánh tay robot, máy đóng gói, hệ thống định vị chính xác cao']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'L7SA001B - Servo drive LS L7SA001B'],
+                            ['Hãng sản xuất', 'LS Electric (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'L7S Series'],
+                            ['Chủng loại thiết bị', 'Bộ điều khiển AC Servo (Servo Drive / Amplifier)'],
+                            ['Công suất / Đặc tính', 'Theo công suất định mức dòng L7S Series | Độ chính xác điều khiển vị trí, tốc độ & mô-men xoắn cao'],
+                            ['Ứng dụng tiêu biểu', 'Máy CNC, cánh tay robot, máy đóng gói, hệ thống định vị chính xác cao']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'L7SA002A - Servo drive LS L7SA002A'],
+                            ['Hãng sản xuất', 'LS Electric (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'L7S Series'],
+                            ['Chủng loại thiết bị', 'Bộ điều khiển AC Servo (Servo Drive / Amplifier)'],
+                            ['Công suất / Đặc tính', 'Theo công suất định mức dòng L7S Series | Độ chính xác điều khiển vị trí, tốc độ & mô-men xoắn cao'],
+                            ['Ứng dụng tiêu biểu', 'Máy CNC, cánh tay robot, máy đóng gói, hệ thống định vị chính xác cao']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'L7SA002B - Servo drive LS L7SA002B'],
+                            ['Hãng sản xuất', 'LS Electric (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'L7S Series'],
+                            ['Chủng loại thiết bị', 'Bộ điều khiển AC Servo (Servo Drive / Amplifier)'],
+                            ['Công suất / Đặc tính', 'Theo công suất định mức dòng L7S Series | Độ chính xác điều khiển vị trí, tốc độ & mô-men xoắn cao'],
+                            ['Ứng dụng tiêu biểu', 'Máy CNC, cánh tay robot, máy đóng gói, hệ thống định vị chính xác cao']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'L7SA004A - Servo drive LS L7SA004A'],
+                            ['Hãng sản xuất', 'LS Electric (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'L7S Series'],
+                            ['Chủng loại thiết bị', 'Bộ điều khiển AC Servo (Servo Drive / Amplifier)'],
+                            ['Công suất / Đặc tính', 'Theo công suất định mức dòng L7S Series | Độ chính xác điều khiển vị trí, tốc độ & mô-men xoắn cao'],
+                            ['Ứng dụng tiêu biểu', 'Máy CNC, cánh tay robot, máy đóng gói, hệ thống định vị chính xác cao']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'L7SA004B - Servo drive LS L7SA004B'],
+                            ['Hãng sản xuất', 'LS Electric (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'L7S Series'],
+                            ['Chủng loại thiết bị', 'Bộ điều khiển AC Servo (Servo Drive / Amplifier)'],
+                            ['Công suất / Đặc tính', 'Theo công suất định mức dòng L7S Series | Độ chính xác điều khiển vị trí, tốc độ & mô-men xoắn cao'],
+                            ['Ứng dụng tiêu biểu', 'Máy CNC, cánh tay robot, máy đóng gói, hệ thống định vị chính xác cao']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'L7SA008A - Servo drive LS L7SA008A'],
+                            ['Hãng sản xuất', 'LS Electric (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'L7S Series'],
+                            ['Chủng loại thiết bị', 'Bộ điều khiển AC Servo (Servo Drive / Amplifier)'],
+                            ['Công suất / Đặc tính', 'Theo công suất định mức dòng L7S Series | Độ chính xác điều khiển vị trí, tốc độ & mô-men xoắn cao'],
+                            ['Ứng dụng tiêu biểu', 'Máy CNC, cánh tay robot, máy đóng gói, hệ thống định vị chính xác cao']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'L7SA008B - Servo drive LS L7SA008B'],
+                            ['Hãng sản xuất', 'LS Electric (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'L7S Series'],
+                            ['Chủng loại thiết bị', 'Bộ điều khiển AC Servo (Servo Drive / Amplifier)'],
+                            ['Công suất / Đặc tính', 'Theo công suất định mức dòng L7S Series | Độ chính xác điều khiển vị trí, tốc độ & mô-men xoắn cao'],
+                            ['Ứng dụng tiêu biểu', 'Máy CNC, cánh tay robot, máy đóng gói, hệ thống định vị chính xác cao']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'L7SA010A - Servo drive LS L7SA010A'],
+                            ['Hãng sản xuất', 'LS Electric (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'L7S Series'],
+                            ['Chủng loại thiết bị', 'Bộ điều khiển AC Servo (Servo Drive / Amplifier)'],
+                            ['Công suất / Đặc tính', 'Theo công suất định mức dòng L7S Series | Độ chính xác điều khiển vị trí, tốc độ & mô-men xoắn cao'],
+                            ['Ứng dụng tiêu biểu', 'Máy CNC, cánh tay robot, máy đóng gói, hệ thống định vị chính xác cao']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'L7SA010B - Servo drive LS L7SA010B'],
+                            ['Hãng sản xuất', 'LS Electric (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'L7S Series'],
+                            ['Chủng loại thiết bị', 'Bộ điều khiển AC Servo (Servo Drive / Amplifier)'],
+                            ['Công suất / Đặc tính', 'Theo công suất định mức dòng L7S Series | Độ chính xác điều khiển vị trí, tốc độ & mô-men xoắn cao'],
+                            ['Ứng dụng tiêu biểu', 'Máy CNC, cánh tay robot, máy đóng gói, hệ thống định vị chính xác cao']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'L7SA020A - Servo drive LS L7SA020A'],
+                            ['Hãng sản xuất', 'LS Electric (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'L7S Series'],
+                            ['Chủng loại thiết bị', 'Bộ điều khiển AC Servo (Servo Drive / Amplifier)'],
+                            ['Công suất / Đặc tính', 'Theo công suất định mức dòng L7S Series | Độ chính xác điều khiển vị trí, tốc độ & mô-men xoắn cao'],
+                            ['Ứng dụng tiêu biểu', 'Máy CNC, cánh tay robot, máy đóng gói, hệ thống định vị chính xác cao']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'L7SA020B - Servo drive LS L7SA020B'],
+                            ['Hãng sản xuất', 'LS Electric (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'L7S Series'],
+                            ['Chủng loại thiết bị', 'Bộ điều khiển AC Servo (Servo Drive / Amplifier)'],
+                            ['Công suất / Đặc tính', 'Theo công suất định mức dòng L7S Series | Độ chính xác điều khiển vị trí, tốc độ & mô-men xoắn cao'],
+                            ['Ứng dụng tiêu biểu', 'Máy CNC, cánh tay robot, máy đóng gói, hệ thống định vị chính xác cao']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'L7SA035A - Servo drive LS L7SA035A'],
+                            ['Hãng sản xuất', 'LS Electric (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'L7S Series'],
+                            ['Chủng loại thiết bị', 'Bộ điều khiển AC Servo (Servo Drive / Amplifier)'],
+                            ['Công suất / Đặc tính', 'Theo công suất định mức dòng L7S Series | Độ chính xác điều khiển vị trí, tốc độ & mô-men xoắn cao'],
+                            ['Ứng dụng tiêu biểu', 'Máy CNC, cánh tay robot, máy đóng gói, hệ thống định vị chính xác cao']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'L7SA035B - Servo drive LS L7SA035B'],
+                            ['Hãng sản xuất', 'LS Electric (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'L7S Series'],
+                            ['Chủng loại thiết bị', 'Bộ điều khiển AC Servo (Servo Drive / Amplifier)'],
+                            ['Công suất / Đặc tính', 'Theo công suất định mức dòng L7S Series | Độ chính xác điều khiển vị trí, tốc độ & mô-men xoắn cao'],
+                            ['Ứng dụng tiêu biểu', 'Máy CNC, cánh tay robot, máy đóng gói, hệ thống định vị chính xác cao']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'L7SA050A - Servo drive LS L7SA050A'],
+                            ['Hãng sản xuất', 'LS Electric (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'L7S Series'],
+                            ['Chủng loại thiết bị', 'Bộ điều khiển AC Servo (Servo Drive / Amplifier)'],
+                            ['Công suất / Đặc tính', 'Theo công suất định mức dòng L7S Series | Độ chính xác điều khiển vị trí, tốc độ & mô-men xoắn cao'],
+                            ['Ứng dụng tiêu biểu', 'Máy CNC, cánh tay robot, máy đóng gói, hệ thống định vị chính xác cao']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'L7SA050B - Servo drive LS L7SA050B'],
+                            ['Hãng sản xuất', 'LS Electric (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'L7S Series'],
+                            ['Chủng loại thiết bị', 'Bộ điều khiển AC Servo (Servo Drive / Amplifier)'],
+                            ['Công suất / Đặc tính', 'Theo công suất định mức dòng L7S Series | Độ chính xác điều khiển vị trí, tốc độ & mô-men xoắn cao'],
+                            ['Ứng dụng tiêu biểu', 'Máy CNC, cánh tay robot, máy đóng gói, hệ thống định vị chính xác cao']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'L7SB010B - Servo drive LS L7SB010B'],
+                            ['Hãng sản xuất', 'LS Electric (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'L7S Series'],
+                            ['Chủng loại thiết bị', 'Bộ điều khiển AC Servo (Servo Drive / Amplifier)'],
+                            ['Công suất / Đặc tính', 'Theo công suất định mức dòng L7S Series | Độ chính xác điều khiển vị trí, tốc độ & mô-men xoắn cao'],
+                            ['Ứng dụng tiêu biểu', 'Máy CNC, cánh tay robot, máy đóng gói, hệ thống định vị chính xác cao']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'L7SB020B - Servo drive LS L7SB020B'],
+                            ['Hãng sản xuất', 'LS Electric (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'L7S Series'],
+                            ['Chủng loại thiết bị', 'Bộ điều khiển AC Servo (Servo Drive / Amplifier)'],
+                            ['Công suất / Đặc tính', 'Theo công suất định mức dòng L7S Series | Độ chính xác điều khiển vị trí, tốc độ & mô-men xoắn cao'],
+                            ['Ứng dụng tiêu biểu', 'Máy CNC, cánh tay robot, máy đóng gói, hệ thống định vị chính xác cao']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'L7SB035B - Servo drive LS L7SB035B'],
+                            ['Hãng sản xuất', 'LS Electric (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'L7S Series'],
+                            ['Chủng loại thiết bị', 'Bộ điều khiển AC Servo (Servo Drive / Amplifier)'],
+                            ['Công suất / Đặc tính', 'Theo công suất định mức dòng L7S Series | Độ chính xác điều khiển vị trí, tốc độ & mô-men xoắn cao'],
+                            ['Ứng dụng tiêu biểu', 'Máy CNC, cánh tay robot, máy đóng gói, hệ thống định vị chính xác cao']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'L7SB050B - Servo drive LS L7SB050B'],
+                            ['Hãng sản xuất', 'LS Electric (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'L7S Series'],
+                            ['Chủng loại thiết bị', 'Bộ điều khiển AC Servo (Servo Drive / Amplifier)'],
+                            ['Công suất / Đặc tính', 'Theo công suất định mức dòng L7S Series | Độ chính xác điều khiển vị trí, tốc độ & mô-men xoắn cao'],
+                            ['Ứng dụng tiêu biểu', 'Máy CNC, cánh tay robot, máy đóng gói, hệ thống định vị chính xác cao']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'L7SB075B - Servo drive LS L7SB075B'],
+                            ['Hãng sản xuất', 'LS Electric (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'L7S Series'],
+                            ['Chủng loại thiết bị', 'Bộ điều khiển AC Servo (Servo Drive / Amplifier)'],
+                            ['Công suất / Đặc tính', 'Theo công suất định mức dòng L7S Series | Độ chính xác điều khiển vị trí, tốc độ & mô-men xoắn cao'],
+                            ['Ứng dụng tiêu biểu', 'Máy CNC, cánh tay robot, máy đóng gói, hệ thống định vị chính xác cao']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'L7SB150B - Servo drive LS L7SB150B'],
+                            ['Hãng sản xuất', 'LS Electric (Hàn Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'L7S Series'],
+                            ['Chủng loại thiết bị', 'Bộ điều khiển AC Servo (Servo Drive / Amplifier)'],
+                            ['Công suất / Đặc tính', 'Theo công suất định mức dòng L7S Series | Độ chính xác điều khiển vị trí, tốc độ & mô-men xoắn cao'],
+                            ['Ứng dụng tiêu biểu', 'Máy CNC, cánh tay robot, máy đóng gói, hệ thống định vị chính xác cao']
+                        ]
+                    ]
+                },
+                // --- Servo - Wecon - VD2 Series ---
+                'SERVO_DONGCO_WECON_VD2 Series': {
+                    images: [
+                        'Picture/Servo/Wecon/DongCo/VD2 Series/VD2F-010SA1P-WD60M-04030S-A1F.jpg',
+                        'Picture/Servo/Wecon/DongCo/VD2 Series/VD2F-014SA1P-WD80M-075030S-A1F.jpg'
+                    ],
+                    specs: [
+                        [
+                            ['Mã sản phẩm', 'VD2F-010SA1P-WD60M-04030S-A1F - Servo Moto Wecon VD2F-010SA1P-WD60M-04030S-A1F công suất 400W'],
+                            ['Hãng sản xuất', 'Wecon Technology (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'VD2 Series'],
+                            ['Chủng loại thiết bị', 'Động cơ AC Servo (Servo Motor)'],
+                            ['Công suất / Đặc tính', '400W | Độ chính xác điều khiển vị trí, tốc độ & mô-men xoắn cao'],
+                            ['Ứng dụng tiêu biểu', 'Máy CNC, cánh tay robot, máy đóng gói, hệ thống định vị chính xác cao']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'VD2F-014SA1P-WD80M-075030S-A1F - Servo Moto Wecon VD2F-014SA1P-WD80M-075030S-A1F công suất 750W'],
+                            ['Hãng sản xuất', 'Wecon Technology (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'VD2 Series'],
+                            ['Chủng loại thiết bị', 'Động cơ AC Servo (Servo Motor)'],
+                            ['Công suất / Đặc tính', '750W | Độ chính xác điều khiển vị trí, tốc độ & mô-men xoắn cao'],
+                            ['Ứng dụng tiêu biểu', 'Máy CNC, cánh tay robot, máy đóng gói, hệ thống định vị chính xác cao']
+                        ]
+                    ]
+                },
+                // --- Timer - CHINT - JSZ Series ---
+                'TIMER_CHINT_JSZ Series': {
+                    images: [
+                        'Picture/Timer/CHINT/JSZ Series/AC220V.jpg',
+                        'Picture/Timer/CHINT/JSZ Series/AC380V.jpg',
+                        'Picture/Timer/CHINT/JSZ Series/JSZ3A-G.jpg',
+                        'Picture/Timer/CHINT/JSZ Series/JSZ3Y-60S-220AC.jpg'
+                    ],
+                    specs: [
+                        [
+                            ['Mã sản phẩm', 'AC220V - Rơ le thời gian CHINT JSZ3Y 30s AC220V'],
+                            ['Hãng sản xuất', 'CHINT Electric (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'JSZ Series'],
+                            ['Nguồn cấp định mức', '220V'],
+                            ['Chủng loại thiết bị', 'Bộ định thời / Rơ-le thời gian & Bộ đếm công nghiệp'],
+                            ['Ứng dụng tiêu biểu', 'Hẹn giờ đóng cắt mạch sao-tam giác, điều khiển tuần tự, đếm sản phẩm tự động']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'AC380V - Rơ le thời gian CHINT JSZ3Y 60s AC380V'],
+                            ['Hãng sản xuất', 'CHINT Electric (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'JSZ Series'],
+                            ['Nguồn cấp định mức', '380V'],
+                            ['Chủng loại thiết bị', 'Bộ định thời / Rơ-le thời gian & Bộ đếm công nghiệp'],
+                            ['Ứng dụng tiêu biểu', 'Hẹn giờ đóng cắt mạch sao-tam giác, điều khiển tuần tự, đếm sản phẩm tự động']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'JSZ3A-G - Rơ le thời gian CHINT JSZ3A-G AC220V'],
+                            ['Hãng sản xuất', 'CHINT Electric (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'JSZ Series'],
+                            ['Nguồn cấp định mức', '220V'],
+                            ['Chủng loại thiết bị', 'Bộ định thời / Rơ-le thời gian & Bộ đếm công nghiệp'],
+                            ['Ứng dụng tiêu biểu', 'Hẹn giờ đóng cắt mạch sao-tam giác, điều khiển tuần tự, đếm sản phẩm tự động']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'JSZ3Y-60S-220AC - Rơ le thời gian CHINT JSZ3Y-60S-220AC'],
+                            ['Hãng sản xuất', 'CHINT Electric (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'JSZ Series'],
+                            ['Nguồn cấp định mức', 'Theo thông số tiêu chuẩn của mã thiết bị'],
+                            ['Chủng loại thiết bị', 'Bộ định thời / Rơ-le thời gian & Bộ đếm công nghiệp'],
+                            ['Ứng dụng tiêu biểu', 'Hẹn giờ đóng cắt mạch sao-tam giác, điều khiển tuần tự, đếm sản phẩm tự động']
+                        ]
+                    ]
+                },
+                // --- Timer - CHINT - KG316T Digital Timer ---
+                'TIMER_CHINT_KG316T Digital Timer': {
+                    images: [
+                        'Picture/Timer/CHINT/KG316T Digital Timer/KG316T.jpg'
+                    ],
+                    specs: [
+                        [
+                            ['Mã sản phẩm', 'KG316T - Bộ định thời CHINT KG316T 3A 16-ON 16-OFF AC220V'],
+                            ['Hãng sản xuất', 'CHINT Electric (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'KG316T Digital Timer'],
+                            ['Nguồn cấp định mức', '220V'],
+                            ['Chủng loại thiết bị', 'Bộ định thời / Rơ-le thời gian & Bộ đếm công nghiệp'],
+                            ['Ứng dụng tiêu biểu', 'Hẹn giờ đóng cắt mạch sao-tam giác, điều khiển tuần tự, đếm sản phẩm tự động']
+                        ]
+                    ]
+                },
+                // --- Timer - CHINT - NJS Series ---
+                'TIMER_CHINT_NJS Series': {
+                    images: [
+                        'Picture/Timer/CHINT/NJS Series/NJS5-M1.jpg'
+                    ],
+                    specs: [
+                        [
+                            ['Mã sản phẩm', 'NJS5-M1 - Bộ định thời CHINT NJS5-M1 AC220V'],
+                            ['Hãng sản xuất', 'CHINT Electric (Trung Quốc)'],
+                            ['Dòng sản phẩm (Series)', 'NJS Series'],
+                            ['Nguồn cấp định mức', '220V'],
+                            ['Chủng loại thiết bị', 'Bộ định thời / Rơ-le thời gian & Bộ đếm công nghiệp'],
+                            ['Ứng dụng tiêu biểu', 'Hẹn giờ đóng cắt mạch sao-tam giác, điều khiển tuần tự, đếm sản phẩm tự động']
+                        ]
+                    ]
+                },
+                // --- Timer - GIC - GIC Digital & Analog Timer ---
+                'TIMER_GIC_GIC Digital & Analog Timer': {
+                    images: [
+                        'Picture/Timer/GIC/GIC Digital & Analog Timer/110-240V.jpg',
+                        'Picture/Timer/GIC/GIC Digital & Analog Timer/110-240VAC.jpg',
+                        'Picture/Timer/GIC/GIC Digital & Analog Timer/180-270VAC.jpg',
+                        'Picture/Timer/GIC/GIC Digital & Analog Timer/24-240V.jpg',
+                        'Picture/Timer/GIC/GIC Digital & Analog Timer/85-270VAC.jpg',
+                        'Picture/Timer/GIC/GIC Digital & Analog Timer/GICND32A.jpg',
+                        'Picture/Timer/GIC/GIC Digital & Analog Timer/J648B1.jpg',
+                        'Picture/Timer/GIC/GIC Digital & Analog Timer/LA21F1.jpg',
+                        'Picture/Timer/GIC/GIC Digital & Analog Timer/LA23F1.jpg',
+                        'Picture/Timer/GIC/GIC Digital & Analog Timer/LA25F1.jpg',
+                        'Picture/Timer/GIC/GIC Digital & Analog Timer/LD11F1.jpg',
+                        'Picture/Timer/GIC/GIC Digital & Analog Timer/LD13F1.jpg',
+                        'Picture/Timer/GIC/GIC Digital & Analog Timer/LD17F1.jpg',
+                        'Picture/Timer/GIC/GIC Digital & Analog Timer/NA51B-385.jpg',
+                        'Picture/Timer/GIC/GIC Digital & Analog Timer/QD11A.jpg',
+                        'Picture/Timer/GIC/GIC Digital & Analog Timer/QD21A.jpg',
+                        'Picture/Timer/GIC/GIC Digital & Analog Timer/QD22A.jpg',
+                        'Picture/Timer/GIC/GIC Digital & Analog Timer/SA51B-385.jpg',
+                        'Picture/Timer/GIC/GIC Digital & Analog Timer/SA52A.jpg',
+                        'Picture/Timer/GIC/GIC Digital & Analog Timer/SD31A-385.jpg',
+                        'Picture/Timer/GIC/GIC Digital & Analog Timer/V0DDTS1.jpg',
+                        'Picture/Timer/GIC/GIC Digital & Analog Timer/WT1SCDS.jpg',
+                        'Picture/Timer/GIC/GIC Digital & Analog Timer/WT2DCDS.jpg',
+                        'Picture/Timer/GIC/GIC Digital & Analog Timer/Z2221N0G2FT00.jpg',
+                        'Picture/Timer/GIC/GIC Digital & Analog Timer/Z2301N0G1FT00.jpg',
+                        'Picture/Timer/GIC/GIC Digital & Analog Timer/Z3301N0G2FT00.jpg',
+                        'Picture/Timer/GIC/GIC Digital & Analog Timer/Z71FBB.jpg',
+                        'Picture/Timer/GIC/GIC Digital & Analog Timer/ZJ1FBA.jpg',
+                        'Picture/Timer/GIC/GIC Digital & Analog Timer/ZJ1FBB.jpg',
+                        'Picture/Timer/GIC/GIC Digital & Analog Timer/ZJ2FBB.jpg'
+                    ],
+                    specs: [
+                        [
+                            ['Mã sản phẩm', '110-240V - Bộ định thời GIC V7DFTS3 kỹ thuật số 33 chức năng 110-240V AC 2 CO'],
+                            ['Hãng sản xuất', 'GIC - General Industrial Controls (Ấn Độ)'],
+                            ['Dòng sản phẩm (Series)', 'GIC Digital & Analog Timer'],
+                            ['Nguồn cấp định mức', '110-240V AC'],
+                            ['Chủng loại thiết bị', 'Bộ định thời / Rơ-le thời gian & Bộ đếm công nghiệp'],
+                            ['Ứng dụng tiêu biểu', 'Hẹn giờ đóng cắt mạch sao-tam giác, điều khiển tuần tự, đếm sản phẩm tự động']
+                        ],
+                        [
+                            ['Mã sản phẩm', '110-240VAC - Bộ định thời GIC V7DDSS3 kỹ thuật số 33 chức năng 110-240VAC 2 CO'],
+                            ['Hãng sản xuất', 'GIC - General Industrial Controls (Ấn Độ)'],
+                            ['Dòng sản phẩm (Series)', 'GIC Digital & Analog Timer'],
+                            ['Nguồn cấp định mức', '110-240VAC'],
+                            ['Chủng loại thiết bị', 'Bộ định thời / Rơ-le thời gian & Bộ đếm công nghiệp'],
+                            ['Ứng dụng tiêu biểu', 'Hẹn giờ đóng cắt mạch sao-tam giác, điều khiển tuần tự, đếm sản phẩm tự động']
+                        ],
+                        [
+                            ['Mã sản phẩm', '180-270VAC - Đồng hồ nhiệt GIC PIT200 ANALOG INPUT 180-270VAC'],
+                            ['Hãng sản xuất', 'GIC - General Industrial Controls (Ấn Độ)'],
+                            ['Dòng sản phẩm (Series)', 'GIC Digital & Analog Timer'],
+                            ['Nguồn cấp định mức', '180-270VAC'],
+                            ['Chủng loại thiết bị', 'Bộ định thời / Rơ-le thời gian & Bộ đếm công nghiệp'],
+                            ['Ứng dụng tiêu biểu', 'Hẹn giờ đóng cắt mạch sao-tam giác, điều khiển tuần tự, đếm sản phẩm tự động']
+                        ],
+                        [
+                            ['Mã sản phẩm', '24-240V - Bộ định thời GIC V0DDTS kỹ thuật số 8 chức năng 24-240V AC DC 1 CO'],
+                            ['Hãng sản xuất', 'GIC - General Industrial Controls (Ấn Độ)'],
+                            ['Dòng sản phẩm (Series)', 'GIC Digital & Analog Timer'],
+                            ['Nguồn cấp định mức', '24-240V AC'],
+                            ['Chủng loại thiết bị', 'Bộ định thời / Rơ-le thời gian & Bộ đếm công nghiệp'],
+                            ['Ứng dụng tiêu biểu', 'Hẹn giờ đóng cắt mạch sao-tam giác, điều khiển tuần tự, đếm sản phẩm tự động']
+                        ],
+                        [
+                            ['Mã sản phẩm', '85-270VAC - Đồng hồ nhiệt GIC PIB12C ANALOG I P 85-270VAC DC'],
+                            ['Hãng sản xuất', 'GIC - General Industrial Controls (Ấn Độ)'],
+                            ['Dòng sản phẩm (Series)', 'GIC Digital & Analog Timer'],
+                            ['Nguồn cấp định mức', '85-270VAC'],
+                            ['Chủng loại thiết bị', 'Bộ định thời / Rơ-le thời gian & Bộ đếm công nghiệp'],
+                            ['Ứng dụng tiêu biểu', 'Hẹn giờ đóng cắt mạch sao-tam giác, điều khiển tuần tự, đếm sản phẩm tự động']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'GICND32A - Bộ đếm GICND32A CR-26 DC 24V'],
+                            ['Hãng sản xuất', 'GIC - General Industrial Controls (Ấn Độ)'],
+                            ['Dòng sản phẩm (Series)', 'GIC Digital & Analog Timer'],
+                            ['Nguồn cấp định mức', '24V'],
+                            ['Chủng loại thiết bị', 'Bộ định thời / Rơ-le thời gian & Bộ đếm công nghiệp'],
+                            ['Ứng dụng tiêu biểu', 'Hẹn giờ đóng cắt mạch sao-tam giác, điều khiển tuần tự, đếm sản phẩm tự động']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'J648B1 - Bộ định thời GIC J648B1 thời gian thực 24h loại vặn cơ 240VAC'],
+                            ['Hãng sản xuất', 'GIC - General Industrial Controls (Ấn Độ)'],
+                            ['Dòng sản phẩm (Series)', 'GIC Digital & Analog Timer'],
+                            ['Nguồn cấp định mức', '240VAC'],
+                            ['Chủng loại thiết bị', 'Bộ định thời / Rơ-le thời gian & Bộ đếm công nghiệp'],
+                            ['Ứng dụng tiêu biểu', 'Hẹn giờ đóng cắt mạch sao-tam giác, điều khiển tuần tự, đếm sản phẩm tự động']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'LA21F1 - Đồng hồ đo giờ GIC LA21F1 viền chữ nhật 90-264 V AC'],
+                            ['Hãng sản xuất', 'GIC - General Industrial Controls (Ấn Độ)'],
+                            ['Dòng sản phẩm (Series)', 'GIC Digital & Analog Timer'],
+                            ['Nguồn cấp định mức', '1 v'],
+                            ['Chủng loại thiết bị', 'Bộ định thời / Rơ-le thời gian & Bộ đếm công nghiệp'],
+                            ['Ứng dụng tiêu biểu', 'Hẹn giờ đóng cắt mạch sao-tam giác, điều khiển tuần tự, đếm sản phẩm tự động']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'LA23F1 - Đồng hồ đo giờ GIC LA23F1 viền tròn 90-264 VAC'],
+                            ['Hãng sản xuất', 'GIC - General Industrial Controls (Ấn Độ)'],
+                            ['Dòng sản phẩm (Series)', 'GIC Digital & Analog Timer'],
+                            ['Nguồn cấp định mức', '1 v'],
+                            ['Chủng loại thiết bị', 'Bộ định thời / Rơ-le thời gian & Bộ đếm công nghiệp'],
+                            ['Ứng dụng tiêu biểu', 'Hẹn giờ đóng cắt mạch sao-tam giác, điều khiển tuần tự, đếm sản phẩm tự động']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'LA25F1 - Đồng hồ đo giờ GIC LA25F1 viền hình vuông 90-264 VAC'],
+                            ['Hãng sản xuất', 'GIC - General Industrial Controls (Ấn Độ)'],
+                            ['Dòng sản phẩm (Series)', 'GIC Digital & Analog Timer'],
+                            ['Nguồn cấp định mức', '1 v'],
+                            ['Chủng loại thiết bị', 'Bộ định thời / Rơ-le thời gian & Bộ đếm công nghiệp'],
+                            ['Ứng dụng tiêu biểu', 'Hẹn giờ đóng cắt mạch sao-tam giác, điều khiển tuần tự, đếm sản phẩm tự động']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'LD11F1 - Đồng hồ đo giờ GIC LD11F1 viền chữ nhật 10-80 VDC'],
+                            ['Hãng sản xuất', 'GIC - General Industrial Controls (Ấn Độ)'],
+                            ['Dòng sản phẩm (Series)', 'GIC Digital & Analog Timer'],
+                            ['Nguồn cấp định mức', '1 v'],
+                            ['Chủng loại thiết bị', 'Bộ định thời / Rơ-le thời gian & Bộ đếm công nghiệp'],
+                            ['Ứng dụng tiêu biểu', 'Hẹn giờ đóng cắt mạch sao-tam giác, điều khiển tuần tự, đếm sản phẩm tự động']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'LD13F1 - Đồng hồ đo giờ GIC LD13F1 viền tròn 10-80 VDC'],
+                            ['Hãng sản xuất', 'GIC - General Industrial Controls (Ấn Độ)'],
+                            ['Dòng sản phẩm (Series)', 'GIC Digital & Analog Timer'],
+                            ['Nguồn cấp định mức', '1 v'],
+                            ['Chủng loại thiết bị', 'Bộ định thời / Rơ-le thời gian & Bộ đếm công nghiệp'],
+                            ['Ứng dụng tiêu biểu', 'Hẹn giờ đóng cắt mạch sao-tam giác, điều khiển tuần tự, đếm sản phẩm tự động']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'LD17F1 - Đồng hồ đo giờ GIC LD17F1 viền hình vuông 10-80 VDC'],
+                            ['Hãng sản xuất', 'GIC - General Industrial Controls (Ấn Độ)'],
+                            ['Dòng sản phẩm (Series)', 'GIC Digital & Analog Timer'],
+                            ['Nguồn cấp định mức', '1 v'],
+                            ['Chủng loại thiết bị', 'Bộ định thời / Rơ-le thời gian & Bộ đếm công nghiệp'],
+                            ['Ứng dụng tiêu biểu', 'Hẹn giờ đóng cắt mạch sao-tam giác, điều khiển tuần tự, đếm sản phẩm tự động']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'NA51B-385 - Bộ đếm GIC NA51B-385 CR-26 AC 230 V50 60 Hz'],
+                            ['Hãng sản xuất', 'GIC - General Industrial Controls (Ấn Độ)'],
+                            ['Dòng sản phẩm (Series)', 'GIC Digital & Analog Timer'],
+                            ['Nguồn cấp định mức', '230 V'],
+                            ['Chủng loại thiết bị', 'Bộ định thời / Rơ-le thời gian & Bộ đếm công nghiệp'],
+                            ['Ứng dụng tiêu biểu', 'Hẹn giờ đóng cắt mạch sao-tam giác, điều khiển tuần tự, đếm sản phẩm tự động']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'QD11A - Bộ đếm GIC QD11A hình chữ nhật 12 VDC'],
+                            ['Hãng sản xuất', 'GIC - General Industrial Controls (Ấn Độ)'],
+                            ['Dòng sản phẩm (Series)', 'GIC Digital & Analog Timer'],
+                            ['Nguồn cấp định mức', '12 VDC'],
+                            ['Chủng loại thiết bị', 'Bộ định thời / Rơ-le thời gian & Bộ đếm công nghiệp'],
+                            ['Ứng dụng tiêu biểu', 'Hẹn giờ đóng cắt mạch sao-tam giác, điều khiển tuần tự, đếm sản phẩm tự động']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'QD21A - Bộ đếm GIC QD21A hình chữ nhật 24 VDC'],
+                            ['Hãng sản xuất', 'GIC - General Industrial Controls (Ấn Độ)'],
+                            ['Dòng sản phẩm (Series)', 'GIC Digital & Analog Timer'],
+                            ['Nguồn cấp định mức', '24 VDC'],
+                            ['Chủng loại thiết bị', 'Bộ định thời / Rơ-le thời gian & Bộ đếm công nghiệp'],
+                            ['Ứng dụng tiêu biểu', 'Hẹn giờ đóng cắt mạch sao-tam giác, điều khiển tuần tự, đếm sản phẩm tự động']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'QD22A - QD22A Bộ đếm GIC 24 VDC Rectangular 2 Hole Bezel'],
+                            ['Hãng sản xuất', 'GIC - General Industrial Controls (Ấn Độ)'],
+                            ['Dòng sản phẩm (Series)', 'GIC Digital & Analog Timer'],
+                            ['Nguồn cấp định mức', '24 VDC'],
+                            ['Chủng loại thiết bị', 'Bộ định thời / Rơ-le thời gian & Bộ đếm công nghiệp'],
+                            ['Ứng dụng tiêu biểu', 'Hẹn giờ đóng cắt mạch sao-tam giác, điều khiển tuần tự, đếm sản phẩm tự động']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'SA51B-385 - Bộ đếm GIC SA51B-385 Resettable Series CR-26 AC 230 V50 60 Hz'],
+                            ['Hãng sản xuất', 'GIC - General Industrial Controls (Ấn Độ)'],
+                            ['Dòng sản phẩm (Series)', 'GIC Digital & Analog Timer'],
+                            ['Nguồn cấp định mức', '230 V'],
+                            ['Chủng loại thiết bị', 'Bộ định thời / Rơ-le thời gian & Bộ đếm công nghiệp'],
+                            ['Ứng dụng tiêu biểu', 'Hẹn giờ đóng cắt mạch sao-tam giác, điều khiển tuần tự, đếm sản phẩm tự động']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'SA52A - Bộ đếm GIC SA52A Resettable Series CR-26 AC 230 V50 60 Hz'],
+                            ['Hãng sản xuất', 'GIC - General Industrial Controls (Ấn Độ)'],
+                            ['Dòng sản phẩm (Series)', 'GIC Digital & Analog Timer'],
+                            ['Nguồn cấp định mức', '230 V'],
+                            ['Chủng loại thiết bị', 'Bộ định thời / Rơ-le thời gian & Bộ đếm công nghiệp'],
+                            ['Ứng dụng tiêu biểu', 'Hẹn giờ đóng cắt mạch sao-tam giác, điều khiển tuần tự, đếm sản phẩm tự động']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'SD31A-385 - Bộ đếm GIC SD31A-385 Resettable Series CR-26 DC 24V'],
+                            ['Hãng sản xuất', 'GIC - General Industrial Controls (Ấn Độ)'],
+                            ['Dòng sản phẩm (Series)', 'GIC Digital & Analog Timer'],
+                            ['Nguồn cấp định mức', '24V'],
+                            ['Chủng loại thiết bị', 'Bộ định thời / Rơ-le thời gian & Bộ đếm công nghiệp'],
+                            ['Ứng dụng tiêu biểu', 'Hẹn giờ đóng cắt mạch sao-tam giác, điều khiển tuần tự, đếm sản phẩm tự động']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'V0DDTS1 - Bộ định thời GIC V0DDTS1 kỹ thuật số 18 chức năng 24-240V AC DC 1 CO'],
+                            ['Hãng sản xuất', 'GIC - General Industrial Controls (Ấn Độ)'],
+                            ['Dòng sản phẩm (Series)', 'GIC Digital & Analog Timer'],
+                            ['Nguồn cấp định mức', '24-240V AC'],
+                            ['Chủng loại thiết bị', 'Bộ định thời / Rơ-le thời gian & Bộ đếm công nghiệp'],
+                            ['Ứng dụng tiêu biểu', 'Hẹn giờ đóng cắt mạch sao-tam giác, điều khiển tuần tự, đếm sản phẩm tự động']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'WT1SCDS - Bộ định thời GIC WT1SCDS thời gian thực 24h 1 ngõ ra 50 chương trình'],
+                            ['Hãng sản xuất', 'GIC - General Industrial Controls (Ấn Độ)'],
+                            ['Dòng sản phẩm (Series)', 'GIC Digital & Analog Timer'],
+                            ['Nguồn cấp định mức', 'Theo thông số tiêu chuẩn của mã thiết bị'],
+                            ['Chủng loại thiết bị', 'Bộ định thời / Rơ-le thời gian & Bộ đếm công nghiệp'],
+                            ['Ứng dụng tiêu biểu', 'Hẹn giờ đóng cắt mạch sao-tam giác, điều khiển tuần tự, đếm sản phẩm tự động']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'WT2DCDS - Bộ định thời GIC WT2DCDS thời gian thực 24h 2 ngõ ra 50 chương trình'],
+                            ['Hãng sản xuất', 'GIC - General Industrial Controls (Ấn Độ)'],
+                            ['Dòng sản phẩm (Series)', 'GIC Digital & Analog Timer'],
+                            ['Nguồn cấp định mức', 'Theo thông số tiêu chuẩn của mã thiết bị'],
+                            ['Chủng loại thiết bị', 'Bộ định thời / Rơ-le thời gian & Bộ đếm công nghiệp'],
+                            ['Ứng dụng tiêu biểu', 'Hẹn giờ đóng cắt mạch sao-tam giác, điều khiển tuần tự, đếm sản phẩm tự động']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'Z2221N0G2FT00 - Bộ đếm kỹ thuật số GIC Z2221N0G2FT00 85-265V AC DC ngõ ra rơ le'],
+                            ['Hãng sản xuất', 'GIC - General Industrial Controls (Ấn Độ)'],
+                            ['Dòng sản phẩm (Series)', 'GIC Digital & Analog Timer'],
+                            ['Nguồn cấp định mức', '85-265V AC'],
+                            ['Chủng loại thiết bị', 'Bộ định thời / Rơ-le thời gian & Bộ đếm công nghiệp'],
+                            ['Ứng dụng tiêu biểu', 'Hẹn giờ đóng cắt mạch sao-tam giác, điều khiển tuần tự, đếm sản phẩm tự động']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'Z2301N0G1FT00 - Bộ đếm/ Bộ định thời GIC Z2301N0G1FT00 kỹ thuật số 9-30 VDC'],
+                            ['Hãng sản xuất', 'GIC - General Industrial Controls (Ấn Độ)'],
+                            ['Dòng sản phẩm (Series)', 'GIC Digital & Analog Timer'],
+                            ['Nguồn cấp định mức', '9-30 VDC'],
+                            ['Chủng loại thiết bị', 'Bộ định thời / Rơ-le thời gian & Bộ đếm công nghiệp'],
+                            ['Ứng dụng tiêu biểu', 'Hẹn giờ đóng cắt mạch sao-tam giác, điều khiển tuần tự, đếm sản phẩm tự động']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'Z3301N0G2FT00 - Bộ đếm GIC Z3301N0G2FT00 báo tổng số tỉ lệ 9-30 VDC ngõ ra rơ le'],
+                            ['Hãng sản xuất', 'GIC - General Industrial Controls (Ấn Độ)'],
+                            ['Dòng sản phẩm (Series)', 'GIC Digital & Analog Timer'],
+                            ['Nguồn cấp định mức', '9-30 VDC'],
+                            ['Chủng loại thiết bị', 'Bộ định thời / Rơ-le thời gian & Bộ đếm công nghiệp'],
+                            ['Ứng dụng tiêu biểu', 'Hẹn giờ đóng cắt mạch sao-tam giác, điều khiển tuần tự, đếm sản phẩm tự động']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'Z71FBB - Đồng hồ đếm giờ GIC Z71FBB kỹ thuật số 85-265 VAC model 24x48 BezeL'],
+                            ['Hãng sản xuất', 'GIC - General Industrial Controls (Ấn Độ)'],
+                            ['Dòng sản phẩm (Series)', 'GIC Digital & Analog Timer'],
+                            ['Nguồn cấp định mức', '85-265 VAC'],
+                            ['Chủng loại thiết bị', 'Bộ định thời / Rơ-le thời gian & Bộ đếm công nghiệp'],
+                            ['Ứng dụng tiêu biểu', 'Hẹn giờ đóng cắt mạch sao-tam giác, điều khiển tuần tự, đếm sản phẩm tự động']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'ZJ1FBA - Đồng hồ đếm giờ GIC ZJ1FBA kỹ thuật số 12-48 VAC DC model Round Bezel'],
+                            ['Hãng sản xuất', 'GIC - General Industrial Controls (Ấn Độ)'],
+                            ['Dòng sản phẩm (Series)', 'GIC Digital & Analog Timer'],
+                            ['Nguồn cấp định mức', '12-48 VAC'],
+                            ['Chủng loại thiết bị', 'Bộ định thời / Rơ-le thời gian & Bộ đếm công nghiệp'],
+                            ['Ứng dụng tiêu biểu', 'Hẹn giờ đóng cắt mạch sao-tam giác, điều khiển tuần tự, đếm sản phẩm tự động']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'ZJ1FBB - Đồng hồ đếm giờ GIC ZJ1FBB kỹ thuật số 12-48 VAC DC model 24x48 Bezel'],
+                            ['Hãng sản xuất', 'GIC - General Industrial Controls (Ấn Độ)'],
+                            ['Dòng sản phẩm (Series)', 'GIC Digital & Analog Timer'],
+                            ['Nguồn cấp định mức', '12-48 VAC'],
+                            ['Chủng loại thiết bị', 'Bộ định thời / Rơ-le thời gian & Bộ đếm công nghiệp'],
+                            ['Ứng dụng tiêu biểu', 'Hẹn giờ đóng cắt mạch sao-tam giác, điều khiển tuần tự, đếm sản phẩm tự động']
+                        ],
+                        [
+                            ['Mã sản phẩm', 'ZJ2FBB - Bộ đếm GIC ZJ2FBB kỹ thuật số 12-48V AC DC model'],
+                            ['Hãng sản xuất', 'GIC - General Industrial Controls (Ấn Độ)'],
+                            ['Dòng sản phẩm (Series)', 'GIC Digital & Analog Timer'],
+                            ['Nguồn cấp định mức', '12-48V AC'],
+                            ['Chủng loại thiết bị', 'Bộ định thời / Rơ-le thời gian & Bộ đếm công nghiệp'],
+                            ['Ứng dụng tiêu biểu', 'Hẹn giờ đóng cắt mạch sao-tam giác, điều khiển tuần tự, đếm sản phẩm tự động']
                         ]
                     ]
                 },
